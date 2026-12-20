@@ -34,6 +34,14 @@ jobs:
           python -m pip install -r requirements-paper.txt
           python -m unittest discover -s tests -p 'test_misis*.py'
           python -m scripts.misis --check
+          python -m scripts.misis_journal
+
+      - name: Upload journal manuscript
+        uses: actions/upload-artifact@v7
+        with:
+          path: build/journal/article.docx
+          if-no-files-found: error
+          archive: false
 
       - name: Recompute published results from saved predictions
         run: |

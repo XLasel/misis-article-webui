@@ -1,6 +1,6 @@
 # Данные WebUI
 
-[Скачать обе версии набора, ZIP, 265 МиБ](https://github.com/XLasel/misis-article-webui/releases/download/v1.0/WebUI-data.zip) · [Манифесты](manifests/) · [Статья](../paper/draft_ru.md)
+[Скачать обе версии набора, ZIP, 265 МиБ](https://github.com/XLasel/misis-article-webui/releases/download/v1.0/WebUI-data.zip) · [Манифесты](manifests/) · [Статья для МИСИС](../paper/draft_ru.md) · [Журнальная рукопись](../paper/journal/draft_ru.md)
 
 Две версии одного набора для проверки результатов по девяти классам. Основная версия исследования — **v2.2**. Версия v2.1 нужна для сопоставления правил разметки. Все изображения v2.2 есть в v2.1, поэтому объёмы выборок нельзя суммировать.
 

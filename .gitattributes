@@ -99,3 +99,5 @@ scripts/price_pages.py whitespace=-blank-at-eof
 results/r2/** -text
 results/paired/training/** -text
 results/final/*.json -text
+results/val-ranked/eval_ranked.json -text
+docs/history.csv text eol=lf

@@ -68,11 +68,18 @@ class SharedEvaluationTables(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.selected = read(RESULTS / "final/selection.json")["selected"]
-        paths = ["paper/draft_ru.md"]
-        # The standalone MISIS export omits both the exporter and the journal.
-        if (ROOT / "scripts/misis_dist.py").is_file():
-            paths.append("paper/journal/draft_ru.md")
+        paths = ["paper/draft_ru.md", "paper/journal/draft_ru.md"]
         cls.drafts = {path: list(tables(ROOT / path)) for path in paths}
+
+    def test_public_history_files(self):
+        with (ROOT / "docs/history.csv").open(encoding="utf-8", newline="") as stream:
+            rows = list(csv.DictReader(stream))
+        self.assertEqual(len(rows), 9)
+        self.assertEqual(len({r["path"] for r in rows}), len(rows))
+        for row in rows:
+            with self.subTest(path=row["path"]):
+                self.assertRegex(row["commit_sha"], r"^[0-9a-f]{40}$")
+                self.assertEqual(sha(ROOT / row["path"]), row["sha256"])
 
     def test_dataset_history(self):
         manifest = ROOT / "data/manifests/webui-v2.2.files.csv"
@@ -182,8 +189,7 @@ class SharedEvaluationTables(unittest.TestCase):
                 runs.append(counts)
             journal.append((description, *(" / ".join(col) for col in zip(*runs))))
         self.assertIn(Counter(study), self.drafts["paper/draft_ru.md"])
-        if "paper/journal/draft_ru.md" in self.drafts:
-            self.assertIn(Counter(journal), self.drafts["paper/journal/draft_ru.md"])
+        self.assertIn(Counter(journal), self.drafts["paper/journal/draft_ru.md"])
 
     def test_external_sites_and_paired_controls(self):
         hosts, kinds = set(), Counter()

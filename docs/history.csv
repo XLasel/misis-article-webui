@@ -1,0 +1,10 @@
+committed_msk,commit_sha,stage,path,sha256
+2026-11-08T15:16:43+03:00,0e14d61e3c74a685fc77a1b532955d0f6ea1c8fe,Разметка девяти классов в версии 2.2,data/manifests/webui-v2.2.snapshot.json,20f36b895893e7595a5a482fa476df9e4d68c64a507346ae5f3df5756d982030
+2026-11-10T14:43:01+03:00,0a56940cd4bae8eac78044ec4a8e833cccafd3bc,"Первое обучение, начатое 8 ноября",results/yolo26s_v2.2_960_s0/run.json,ba69d171bf05a3489ddc887911f1c8f53a8b5c09d872649d90bb372ef816c678
+2026-12-01T11:49:40+03:00,220dee71f2e85f561fba1a8922d399b8b9d8aaca,Повторная оценка детектора,results/r2/yolo26s_v2.2_960_s1/eval_val_t4.json,db572569c1ae1a807ca3c93d70e246574a128d95c98bc309e92b682df70cdb38
+2026-12-11T19:33:09+03:00,e99d27a5221da8e08e4c4eb2fd5a489e9c55b887,Выбор модели и порога,results/final/selection.json,acf0d40b684bf6a50e7a1fbf3f4a9c692362d30878570fd45e281fffe5c8e267
+2026-12-11T19:41:50+03:00,f3404c3f915c5b8f54fb3cced94401f8c8fa2bc7,Итоговая проверка на 294 снимках,results/final/eval_test_t4.json,d3abac5b70ad3ac3f98d2e8a2b5033fb2a4ee8e722c50d56b15febe326833166
+2026-12-12T18:39:44+03:00,13008d9275c744490de09abeb6d9787f82ad7175,Оценка прогнозов при двух вариантах границ,results/val-ranked/eval_ranked.json,139c5ced0896b1680047c69d9e231e9e1eef85f3398fd6af0db0fdc7f4c652f2
+2026-12-19T16:16:43+03:00,f918b761210688adf84c6879973b386a4354f439,Сдвиги и допустимые правки в 120 сценариях,results/paired/challenge.csv,c006032a422942ce03b327318c4b447a233a54de5556028d7f1df68f84e39da3
+2026-12-19T23:51:40+03:00,ac1b2a86337ca1769f770ced59941c367a1497ef,Свёрточная сеть для анализа надписей,scripts/line_net.py,37d1b55f9610fb4ed663fab0dbdadd0be1c38056683b1dd781650d0da4651176
+2026-12-20T01:13:52+03:00,6cc0ebaf79091dab3d2eb8fa50d45e9647e657ac,Проверка наложений текста на девяти сайтах,results/text-overlap/summary.json,6f512d6898a5be84bb5b726bdecc796c1b4f0df036abb46a16c71c55ea4c43d8
