@@ -1,0 +1,2064 @@
+{
+  "sites": 9,
+  "kinds": {
+    "overlap": 9
+  },
+  "counts": {
+    "legacy": {
+      "hit": 0,
+      "signal": 2,
+      "top3": 0,
+      "repeat": 0,
+      "both": 0,
+      "control": 2,
+      "stable": 0,
+      "reverse": 2,
+      "aligned": 0,
+      "neither": 0,
+      "minimum": 0,
+      "maximum": 0,
+      "strict": 0
+    },
+    "yolo": {
+      "hit": 0,
+      "signal": 9,
+      "top3": 1,
+      "repeat": 0,
+      "both": 0,
+      "control": 9,
+      "stable": 7,
+      "reverse": 7,
+      "aligned": 0,
+      "neither": 0,
+      "minimum": 0,
+      "maximum": 0,
+      "strict": 0
+    },
+    "match": {
+      "hit": 2,
+      "signal": 6,
+      "top3": 3,
+      "repeat": 2,
+      "both": 2,
+      "control": 4,
+      "stable": 0,
+      "reverse": 4,
+      "aligned": 2,
+      "neither": 2,
+      "minimum": 2,
+      "maximum": 2,
+      "strict": 1
+    },
+    "no_yolo": {
+      "hit": 6,
+      "signal": 8,
+      "top3": 7,
+      "repeat": 6,
+      "both": 6,
+      "control": 3,
+      "stable": 0,
+      "reverse": 2,
+      "aligned": 6,
+      "neither": 5,
+      "minimum": 4,
+      "maximum": 6,
+      "strict": 3
+    },
+    "full": {
+      "hit": 5,
+      "signal": 8,
+      "top3": 7,
+      "repeat": 5,
+      "both": 5,
+      "control": 3,
+      "stable": 0,
+      "reverse": 3,
+      "aligned": 4,
+      "neither": 3,
+      "minimum": 4,
+      "maximum": 5,
+      "strict": 3
+    },
+    "upper": {
+      "hit": 0,
+      "signal": 2,
+      "top3": 0,
+      "repeat": 0,
+      "both": 0,
+      "control": 0,
+      "stable": 0,
+      "reverse": 0,
+      "aligned": 0,
+      "neither": 0,
+      "minimum": 0,
+      "maximum": 0,
+      "strict": 0
+    },
+    "ordered_light": {
+      "hit": 6,
+      "signal": 8,
+      "top3": 7,
+      "repeat": 6,
+      "both": 6,
+      "control": 3,
+      "stable": 0,
+      "reverse": 2,
+      "aligned": 6,
+      "neither": 5,
+      "minimum": 4,
+      "maximum": 6,
+      "strict": 3
+    },
+    "ordered": {
+      "hit": 5,
+      "signal": 8,
+      "top3": 7,
+      "repeat": 5,
+      "both": 5,
+      "control": 3,
+      "stable": 0,
+      "reverse": 2,
+      "aligned": 5,
+      "neither": 4,
+      "minimum": 4,
+      "maximum": 5,
+      "strict": 3
+    },
+    "learned": {
+      "hit": 6,
+      "signal": 7,
+      "top3": 6,
+      "repeat": 6,
+      "both": 6,
+      "control": 0,
+      "stable": 0,
+      "reverse": 3,
+      "aligned": 4,
+      "neither": 4,
+      "minimum": 6,
+      "maximum": 6,
+      "strict": 3
+    },
+    "light": {
+      "hit": 4,
+      "signal": 5,
+      "top3": 5,
+      "repeat": 4,
+      "both": 4,
+      "control": 0,
+      "stable": 0,
+      "reverse": 2,
+      "aligned": 2,
+      "neither": 2,
+      "minimum": 4,
+      "maximum": 4,
+      "strict": 2
+    },
+    "retuned": {
+      "hit": 5,
+      "signal": 8,
+      "top3": 7,
+      "repeat": 5,
+      "both": 5,
+      "control": 2,
+      "stable": 0,
+      "reverse": 3,
+      "aligned": 4,
+      "neither": 3,
+      "minimum": 4,
+      "maximum": 5,
+      "strict": 3
+    }
+  },
+  "sites_detail": {
+    "oa_kitchen": {
+      "legacy": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "yolo": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 1,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "match": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "no_yolo": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 1,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 0,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "full": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 1,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 0,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "upper": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "ordered_light": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 1,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 0,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "ordered": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 1,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 0,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "learned": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "light": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "retuned": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 1,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 0,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      }
+    },
+    "oa_metalv": {
+      "legacy": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "yolo": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "match": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 0
+      },
+      "no_yolo": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 0
+      },
+      "full": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 0
+      },
+      "upper": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "ordered_light": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 0
+      },
+      "ordered": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 0
+      },
+      "learned": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 0
+      },
+      "light": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 0
+      },
+      "retuned": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 0
+      }
+    },
+    "ob_library": {
+      "legacy": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "yolo": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 1,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "match": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "no_yolo": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "full": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "upper": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "ordered_light": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "ordered": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "learned": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "light": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "retuned": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      }
+    },
+    "ob_media": {
+      "legacy": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "yolo": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 1,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "match": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "no_yolo": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "full": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "upper": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "ordered_light": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "ordered": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "learned": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "light": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "retuned": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      }
+    },
+    "ob_university": {
+      "legacy": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "yolo": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 1,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "match": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "no_yolo": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 0,
+        "maximum": 1,
+        "strict": 0
+      },
+      "full": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "strict": 0
+      },
+      "upper": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "ordered_light": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 0,
+        "maximum": 1,
+        "strict": 0
+      },
+      "ordered": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 0,
+        "maximum": 1,
+        "strict": 0
+      },
+      "learned": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 0
+      },
+      "light": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 0
+      },
+      "retuned": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 1,
+        "strict": 0
+      }
+    },
+    "ob_headlines": {
+      "legacy": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "yolo": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 1,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "match": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "no_yolo": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 0,
+        "maximum": 1,
+        "strict": 0
+      },
+      "full": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "upper": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "ordered_light": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 0,
+        "maximum": 1,
+        "strict": 0
+      },
+      "ordered": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "learned": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 0
+      },
+      "light": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "retuned": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      }
+    },
+    "oc_neptun": {
+      "legacy": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "yolo": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 1,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "match": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "no_yolo": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "full": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "upper": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "ordered_light": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "ordered": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "learned": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "light": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "retuned": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      }
+    },
+    "oc_baikalclear": {
+      "legacy": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "yolo": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 1,
+        "reverse": 1,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "match": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "no_yolo": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "full": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "upper": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "ordered_light": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "ordered": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "learned": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "light": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "retuned": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      }
+    },
+    "oc_sokfinal": {
+      "legacy": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "yolo": {
+        "hit": 0,
+        "signal": 1,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 1,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "match": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "no_yolo": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "full": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "upper": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "ordered_light": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "ordered": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      },
+      "learned": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "light": {
+        "hit": 0,
+        "signal": 0,
+        "top3": 0,
+        "repeat": 0,
+        "both": 0,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 0,
+        "neither": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "strict": 0
+      },
+      "retuned": {
+        "hit": 1,
+        "signal": 1,
+        "top3": 1,
+        "repeat": 1,
+        "both": 1,
+        "control": 0,
+        "stable": 0,
+        "reverse": 0,
+        "aligned": 1,
+        "neither": 1,
+        "minimum": 1,
+        "maximum": 1,
+        "strict": 1
+      }
+    }
+  },
+  "learned_minus": {
+    "legacy": {
+      "won": 6,
+      "lost": 0,
+      "tied": 3,
+      "sign": 0.03125,
+      "resampling": [
+        33.333333,
+        100.0
+      ]
+    },
+    "yolo": {
+      "won": 6,
+      "lost": 0,
+      "tied": 3,
+      "sign": 0.03125,
+      "resampling": [
+        33.333333,
+        100.0
+      ]
+    },
+    "match": {
+      "won": 4,
+      "lost": 0,
+      "tied": 5,
+      "sign": 0.125,
+      "resampling": [
+        11.111111,
+        77.777778
+      ]
+    },
+    "no_yolo": {
+      "won": 1,
+      "lost": 1,
+      "tied": 7,
+      "sign": 1.0,
+      "resampling": [
+        -33.333333,
+        33.333333
+      ]
+    },
+    "full": {
+      "won": 2,
+      "lost": 1,
+      "tied": 6,
+      "sign": 1.0,
+      "resampling": [
+        -22.222222,
+        44.444444
+      ]
+    },
+    "upper": {
+      "won": 6,
+      "lost": 0,
+      "tied": 3,
+      "sign": 0.03125,
+      "resampling": [
+        33.333333,
+        100.0
+      ]
+    },
+    "ordered_light": {
+      "won": 1,
+      "lost": 1,
+      "tied": 7,
+      "sign": 1.0,
+      "resampling": [
+        -33.333333,
+        33.333333
+      ]
+    },
+    "ordered": {
+      "won": 2,
+      "lost": 1,
+      "tied": 6,
+      "sign": 1.0,
+      "resampling": [
+        -22.222222,
+        44.444444
+      ]
+    },
+    "retuned": {
+      "won": 2,
+      "lost": 1,
+      "tied": 6,
+      "sign": 1.0,
+      "resampling": [
+        -22.222222,
+        44.444444
+      ]
+    },
+    "light": {
+      "won": 2,
+      "lost": 0,
+      "tied": 7,
+      "sign": 0.5,
+      "resampling": [
+        0.0,
+        55.555556
+      ]
+    }
+  },
+  "losses": {
+    "oa_kitchen": {
+      "learned": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "light": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "retuned": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "ordered_light": {
+        "valid": 3,
+        "passed": 1,
+        "stage": "hit"
+      },
+      "ordered": {
+        "valid": 3,
+        "passed": 3,
+        "stage": "hit"
+      }
+    },
+    "oa_metalv": {
+      "learned": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "light": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "retuned": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "ordered_light": {
+        "valid": 4,
+        "passed": 1,
+        "stage": "hit"
+      },
+      "ordered": {
+        "valid": 4,
+        "passed": 1,
+        "stage": "hit"
+      }
+    },
+    "ob_library": {
+      "learned": {
+        "raw_rank": 3,
+        "stage": "cut"
+      },
+      "light": {
+        "raw_rank": 3,
+        "stage": "lower"
+      },
+      "retuned": {
+        "raw_rank": 3,
+        "stage": "cut"
+      },
+      "ordered_light": {
+        "valid": 1,
+        "passed": 0,
+        "stage": "cut"
+      },
+      "ordered": {
+        "valid": 1,
+        "passed": 0,
+        "stage": "cut"
+      }
+    },
+    "ob_media": {
+      "learned": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "light": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "retuned": {
+        "raw_rank": 2,
+        "stage": "lower"
+      },
+      "ordered_light": {
+        "valid": 2,
+        "passed": 1,
+        "stage": "lower"
+      },
+      "ordered": {
+        "valid": 2,
+        "passed": 1,
+        "stage": "lower"
+      }
+    },
+    "ob_university": {
+      "learned": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "light": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "retuned": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "ordered_light": {
+        "valid": 4,
+        "passed": 2,
+        "stage": "hit"
+      },
+      "ordered": {
+        "valid": 4,
+        "passed": 2,
+        "stage": "hit"
+      }
+    },
+    "ob_headlines": {
+      "learned": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "light": {
+        "raw_rank": 1,
+        "stage": "cut"
+      },
+      "retuned": {
+        "raw_rank": 3,
+        "stage": "lower"
+      },
+      "ordered_light": {
+        "valid": 3,
+        "passed": 1,
+        "stage": "hit"
+      },
+      "ordered": {
+        "valid": 3,
+        "passed": 1,
+        "stage": "lower"
+      }
+    },
+    "oc_neptun": {
+      "learned": {
+        "raw_rank": 21,
+        "stage": "cut"
+      },
+      "light": {
+        "raw_rank": 31,
+        "stage": "cut"
+      },
+      "retuned": {
+        "raw_rank": 1,
+        "stage": "cut"
+      },
+      "ordered_light": {
+        "valid": 1,
+        "passed": 0,
+        "stage": "cut"
+      },
+      "ordered": {
+        "valid": 1,
+        "passed": 0,
+        "stage": "cut"
+      }
+    },
+    "oc_baikalclear": {
+      "learned": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "light": {
+        "raw_rank": 1,
+        "stage": "cut"
+      },
+      "retuned": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "ordered_light": {
+        "valid": 4,
+        "passed": 2,
+        "stage": "hit"
+      },
+      "ordered": {
+        "valid": 4,
+        "passed": 4,
+        "stage": "hit"
+      }
+    },
+    "oc_sokfinal": {
+      "learned": {
+        "raw_rank": 1,
+        "stage": "cut"
+      },
+      "light": {
+        "raw_rank": 1,
+        "stage": "cut"
+      },
+      "retuned": {
+        "raw_rank": 1,
+        "stage": "hit"
+      },
+      "ordered_light": {
+        "valid": 2,
+        "passed": 1,
+        "stage": "hit"
+      },
+      "ordered": {
+        "valid": 2,
+        "passed": 1,
+        "stage": "hit"
+      }
+    }
+  },
+  "coverage": {
+    "learned": {
+      "stages": {
+        "hit": 6,
+        "cut": 3
+      },
+      "unfiltered": 7
+    },
+    "light": {
+      "stages": {
+        "hit": 4,
+        "lower": 1,
+        "cut": 4
+      },
+      "unfiltered": 7
+    },
+    "retuned": {
+      "stages": {
+        "hit": 5,
+        "cut": 2,
+        "lower": 2
+      },
+      "unfiltered": 6
+    },
+    "ordered_light": {
+      "stages": {
+        "missing": 0,
+        "cut": 2,
+        "discarded": 0,
+        "lower": 1,
+        "hit": 6
+      }
+    },
+    "ordered": {
+      "stages": {
+        "missing": 0,
+        "cut": 2,
+        "discarded": 0,
+        "lower": 2,
+        "hit": 5
+      }
+    }
+  },
+  "median_boxes": 35,
+  "without_minus_with": {
+    "hit": {
+      "only_without": [
+        "ob_headlines"
+      ],
+      "only_with": [],
+      "tied": 8
+    },
+    "aligned": {
+      "only_without": [
+        "ob_headlines"
+      ],
+      "only_with": [],
+      "tied": 8
+    },
+    "reverse": {
+      "only_without": [],
+      "only_with": [],
+      "tied": 9
+    }
+  },
+  "identical_repeats": 4
+}

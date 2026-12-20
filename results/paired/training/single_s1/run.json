@@ -1,0 +1,97 @@
+{
+  "arm": "single",
+  "seed": 1,
+  "code": {
+    "commit": "175c958ab4f88ec823127b10befa9c2049228bc7",
+    "dirty": false,
+    "branch": "HEAD"
+  },
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "torch": "2.11.0+cu130",
+    "cuda_available": true,
+    "cuda_runtime": "13.0",
+    "cudnn": 92700,
+    "gpus": [
+      "Tesla T4"
+    ],
+    "gpu_capability": [
+      7,
+      5
+    ],
+    "mps_available": false,
+    "ultralytics": "8.4.207",
+    "albumentations": null
+  },
+  "settings": {
+    "imgsz": 960,
+    "epochs": 60,
+    "patience": 0,
+    "batch": 16,
+    "optimizer": "auto",
+    "deterministic": true,
+    "amp": true,
+    "mosaic": 0.0,
+    "close_mosaic": 0,
+    "mixup": 0.0,
+    "copy_paste": 0.0,
+    "hsv_h": 0.0,
+    "hsv_s": 0.0,
+    "hsv_v": 0.0,
+    "fliplr": 0.0,
+    "flipud": 0.0,
+    "degrees": 0.0,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "translate": 0.05,
+    "scale": 0.2,
+    "plots": false,
+    "workers": 2,
+    "cache": "ram",
+    "seed": 1,
+    "verbose": false,
+    "device": "0"
+  },
+  "manifest_sha256": "b45e9ff6dc110f81ffc62496f42e5ddb19cb42a2908ad10120aaa63edc2bf88c",
+  "pretrained_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "started": "2026-12-19T08:57:03+00:00",
+  "smoke": false,
+  "split": "val",
+  "test_evaluated": false,
+  "dataset": "webui-v2.2",
+  "initial_state_sha256": "9b0f6d963c66a9e9548cde55ed8986d89086a6a0c823ec035be950ce4aa5b01a",
+  "parameters": 2538350,
+  "training_seconds": 2304.9,
+  "weights_sha256": "645fb3fb2c77fd96f4d79b45b28fccc808612401a496c874bf72c02e97716b95",
+  "box": {
+    "map50_95": 0.42344026199621754,
+    "map50": 0.5391913285693898,
+    "per_class": {
+      "overlap": 0.2793769805676057,
+      "text_overflow": 0.49974458874458866,
+      "misalignment": 0.06411144578313253,
+      "broken_image": 0.9836137566137566,
+      "low_contrast": 0.6559696351723912,
+      "missing_content": 0.39416296823117747,
+      "distorted_image": 0.1762727272727273,
+      "clipped_content": 0.4477001926973455,
+      "style_inconsistency": 0.3100100628832332
+    }
+  },
+  "predict": {
+    "imgsz": 960,
+    "batch": 1,
+    "rect": true,
+    "device": "0",
+    "conf": 0.001,
+    "max_det": 300,
+    "augment": false,
+    "save": false,
+    "verbose": false
+  },
+  "finished": "2026-12-19T09:35:50+00:00",
+  "predictions_sha256": "076776e2caf3b3e634c14acd94c0bc78329961636da60ebfa73ec90bf5a512de",
+  "csv_sha256": "9f053a41fd651d7d41afd54b9f358645a9547552825816c6163ee86e79429b57"
+}

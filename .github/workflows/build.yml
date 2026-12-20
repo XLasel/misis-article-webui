@@ -1,0 +1,99 @@
+name: Build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  latex:
+    # Times New Roman и Courier New уже есть в образе Windows.
+    # На ubuntu-latest их нет, и класс уходит в запасной TeX Gyre.
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      PYTHONUTF8: '1'
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Check manuscript sources
+        run: |
+          python -m pip install -r requirements-paper.txt
+          python -m unittest discover -s tests -p 'test_misis*.py'
+          python -m scripts.misis --check
+
+      - name: Recompute published results from saved predictions
+        run: |
+          python scripts/score_ranked.py --check
+          python scripts/check_shift_tables.py
+          python scripts/check_price_tables.py
+          python scripts/factors_score.py --check
+          python scripts/local_pair_score.py --check
+          python scripts/local_confirm_score.py --check
+          python scripts/box_rank_score.py --check
+          python scripts/overlap_score.py --check
+
+      - uses: wtfjoke/setup-tectonic@v4
+        with:
+          tectonic-version: "0.17.0"
+
+      - name: Require Times New Roman and Courier New
+        run: |
+          mkdir -p .ci-fontcheck
+          cat > .ci-fontcheck/fontcheck.tex << 'EOF'
+          \documentclass{article}
+          \usepackage{fontspec}
+          \usepackage{polyglossia}
+          \setdefaultlanguage{russian}
+          \IfFontExistsTF{Times New Roman}{}{%
+            \PackageError{fontcheck}{Times New Roman is not installed}{}%
+          }
+          \IfFontExistsTF{Courier New}{}{%
+            \PackageError{fontcheck}{Courier New is not installed}{}%
+          }
+          \setmainfont{Times New Roman}[
+            Ligatures=TeX,
+            BoldFont={Times New Roman Bold},
+            ItalicFont={Times New Roman Italic},
+            BoldItalicFont={Times New Roman Bold Italic},
+          ]
+          \newfontfamily\cyrillicfont{Times New Roman}[
+            Ligatures=TeX,
+            BoldFont={Times New Roman Bold},
+            ItalicFont={Times New Roman Italic},
+            BoldItalicFont={Times New Roman Bold Italic},
+          ]
+          \newfontfamily\cyrillicfonttt{Courier New}
+          \begin{document}
+          Проверка \textbf{жирный} \textit{курсив} \texttt{абв}
+          \end{document}
+          EOF
+          tectonic -o .ci-fontcheck .ci-fontcheck/fontcheck.tex
+
+      - name: Build WebUI article
+        run: |
+          mkdir -p build
+          tectonic --keep-logs -o build article.tex
+          if grep -E 'Overfull \\[hv]box|Missing character:|There were undefined (references|citations)' build/article.log; then
+            exit 1
+          fi
+
+      - name: Upload article PDF
+        uses: actions/upload-artifact@v7
+        with:
+          path: build/article.pdf
+          if-no-files-found: error
+          archive: false

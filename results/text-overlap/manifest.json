@@ -1,0 +1,623 @@
+[
+  {
+    "id": "oa_kitchen",
+    "url": "https://saransk.marya.ru/price/",
+    "kind": "overlap",
+    "note": "При ширине 320 px заголовок «Компоновка кухни Доминика» перекрывает нижнюю строку с названием модели. При ширине 410 и 500 px между ними есть промежуток.",
+    "box": [
+      21,
+      556,
+      254,
+      29
+    ],
+    "repeat_box": [
+      21,
+      556,
+      254,
+      29
+    ],
+    "good_box": [
+      21,
+      409,
+      254,
+      50
+    ],
+    "ok_box": [
+      21,
+      312,
+      254,
+      50
+    ],
+    "selector": "section:nth-child(11)>div:nth-child(1)>div:nth-child(3)>div:nth-child(2)>div:nth-child(1)>ul:nth-child(1)>li:nth-child(10)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>a:nth-child(1)>div:nth-child(1), section:nth-child(11)>div:nth-child(1)>div:nth-child(3)>div:nth-child(2)>div:nth-child(1)>ul:nth-child(1)>li:nth-child(10)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 410,
+      "height": 900,
+      "scroll_y": 2810,
+      "sha256": "f13b59f5d512980528287f75e0cb89f692d9982e6315940c17936e155be59d47",
+      "utc": "2026-12-19T22:02:14.416757+00:00"
+    },
+    "bad": {
+      "width": 320,
+      "height": 900,
+      "scroll_y": 2810,
+      "sha256": "3806b81f7aab96b252c9b59feee0a8cc808dcdfd8313a653adcdaa4d0d970916",
+      "utc": "2026-12-19T22:01:59.606455+00:00"
+    },
+    "good2": {
+      "width": 410,
+      "height": 900,
+      "scroll_y": 2810,
+      "sha256": "d8418f7dba47b2137fe345e236d76bd833ddf10233bbc22de02390ed36d4afab",
+      "utc": "2026-12-19T22:04:54.662856+00:00"
+    },
+    "bad2": {
+      "width": 320,
+      "height": 900,
+      "scroll_y": 2810,
+      "sha256": "4c2844e59612406e21311d0fb29654a2fe3bd690bebd1cd7b68ae349ceb2a022",
+      "utc": "2026-12-19T22:03:00.783951+00:00"
+    },
+    "ok": {
+      "width": 500,
+      "height": 900,
+      "scroll_y": 2810,
+      "sha256": "35dfc7f7d9ba4c733a74176ee64c18559b8104fda57c9664d90069e18fc80d01",
+      "utc": "2026-12-19T22:02:39.843598+00:00"
+    }
+  },
+  {
+    "id": "oa_metalv",
+    "url": "https://armatura812.ru/price",
+    "kind": "overlap",
+    "note": "При ширине 1046 px подпись под логотипом «Металлобаза · СПб и ЛО» сливается с навигационной строкой «Главная / Прайс-лист». При ширине 1202 и 1358 px обе надписи читаются раздельно.",
+    "box": [
+      24,
+      130,
+      172,
+      23
+    ],
+    "repeat_box": [
+      24,
+      130,
+      172,
+      23
+    ],
+    "good_box": [
+      24,
+      87,
+      218,
+      64
+    ],
+    "ok_box": [
+      43,
+      87,
+      218,
+      64
+    ],
+    "selector": "header:nth-child(2)>div:nth-child(1)>a:nth-child(1)>span:nth-child(2)>span:nth-child(2), div:nth-child(3)>nav:nth-child(1)>a:nth-child(1), div:nth-child(3)>nav:nth-child(1)>span:nth-child(3)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1202,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "d1fbaa4a400e7bb80bf1e7db18902ee2be5f141311ca75fbcd924ddff8a7d9d0",
+      "utc": "2026-12-19T22:08:38.796687+00:00"
+    },
+    "bad": {
+      "width": 1046,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "52c887aa72505141b9ab91fb13b653f6031c7824a07c3b774478d363dc85e304",
+      "utc": "2026-12-19T22:08:35.116490+00:00"
+    },
+    "good2": {
+      "width": 1202,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "d1fbaa4a400e7bb80bf1e7db18902ee2be5f141311ca75fbcd924ddff8a7d9d0",
+      "utc": "2026-12-19T22:08:47.417763+00:00"
+    },
+    "bad2": {
+      "width": 1046,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "52c887aa72505141b9ab91fb13b653f6031c7824a07c3b774478d363dc85e304",
+      "utc": "2026-12-19T22:08:45.074190+00:00"
+    },
+    "ok": {
+      "width": 1358,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "ed700d8103aca33ec7382a8ad22bfa4b7ee75b93f83fb5abf91a453b23fadd68",
+      "utc": "2026-12-19T22:08:42.480952+00:00"
+    }
+  },
+  {
+    "id": "ob_library",
+    "url": "https://spbgik.ru/sveden/objects/",
+    "kind": "overlap",
+    "note": "При ширине 375 пикселей первая строка заголовка «Материально-» заходит на слова «институт культуры» в названии вуза. При 485 и 595 пикселях заголовок расположен ниже, обе строки читаются.",
+    "box": [
+      10,
+      113,
+      263,
+      35
+    ],
+    "repeat_box": [
+      10,
+      113,
+      263,
+      35
+    ],
+    "good_box": [
+      20,
+      189,
+      422,
+      59
+    ],
+    "ok_box": [
+      20,
+      189,
+      422,
+      78
+    ],
+    "selector": "body>main:nth-child(7)>div:nth-child(1)>h1:nth-child(2), body>header:nth-child(4)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>a:nth-child(2)>span:nth-child(2)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 485,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "b90cd47a3e31d05047d0fdc4ab20a5dbb6cfc848be436177884f3156c339d136",
+      "utc": "2026-12-19T22:03:56.224606+00:00"
+    },
+    "bad": {
+      "width": 375,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "556c3841ccabbf87e829328a41580707f75898090199027925d4d6f98d554876",
+      "utc": "2026-12-19T22:03:41.639569+00:00"
+    },
+    "good2": {
+      "width": 485,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "b90cd47a3e31d05047d0fdc4ab20a5dbb6cfc848be436177884f3156c339d136",
+      "utc": "2026-12-19T22:04:29.677414+00:00"
+    },
+    "bad2": {
+      "width": 375,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "556c3841ccabbf87e829328a41580707f75898090199027925d4d6f98d554876",
+      "utc": "2026-12-19T22:04:11.571604+00:00"
+    },
+    "ok": {
+      "width": 595,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "bc9ab61a20094f30884d97ac9ee2ed5c461f46f0b3b8bf2fa5b94845fd3b95cb",
+      "utc": "2026-12-19T22:04:44.584238+00:00"
+    }
+  },
+  {
+    "id": "ob_media",
+    "url": "https://www.kantiana.ru/",
+    "kind": "overlap",
+    "note": "При ширине 768 пикселей последняя «о» слова «Медиасообщество» сливается с «Р» соседней подписи «Работа в БФУ». На ширинах 820 и 872 пикселя между словами виден пробел.",
+    "box": [
+      285,
+      203,
+      392,
+      31
+    ],
+    "repeat_box": [
+      285,
+      203,
+      392,
+      31
+    ],
+    "good_box": [
+      302,
+      125,
+      409,
+      31
+    ],
+    "ok_box": [
+      320,
+      82,
+      426,
+      31
+    ],
+    "selector": "body>div:nth-child(5)>div:nth-child(3)>div:nth-child(10)>div:nth-child(2)>div:nth-child(1)>div:nth-child(3)>div:nth-child(1), body>div:nth-child(5)>div:nth-child(3)>div:nth-child(10)>div:nth-child(3)>div:nth-child(1)>div:nth-child(3)>div:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 820,
+      "height": 900,
+      "scroll_y": 6990,
+      "sha256": "2661accc73852cef4285a5e9980bfbfc140b2ee024c6593857d9da3ca3164f4d",
+      "utc": "2026-12-19T22:04:21.889439+00:00"
+    },
+    "bad": {
+      "width": 768,
+      "height": 900,
+      "scroll_y": 6990,
+      "sha256": "7e9f884c5f6a6215d2cb9cb7a337b2d19fdd509b310f7712f799a622e4936b86",
+      "utc": "2026-12-19T22:04:13.487473+00:00"
+    },
+    "good2": {
+      "width": 820,
+      "height": 900,
+      "scroll_y": 6990,
+      "sha256": "2661accc73852cef4285a5e9980bfbfc140b2ee024c6593857d9da3ca3164f4d",
+      "utc": "2026-12-19T22:04:40.116079+00:00"
+    },
+    "bad2": {
+      "width": 768,
+      "height": 900,
+      "scroll_y": 6990,
+      "sha256": "7e9f884c5f6a6215d2cb9cb7a337b2d19fdd509b310f7712f799a622e4936b86",
+      "utc": "2026-12-19T22:04:30.903711+00:00"
+    },
+    "ok": {
+      "width": 872,
+      "height": 900,
+      "scroll_y": 6990,
+      "sha256": "0a79f7d146444465641ddfbcb50edb91d2676c7d21366c24985b047234846323",
+      "utc": "2026-12-19T22:04:50.061597+00:00"
+    }
+  },
+  {
+    "id": "ob_university",
+    "url": "https://cfuv.ru/sveden/struct/",
+    "kind": "overlap",
+    "note": "В шапке сайта при ширине 1200 пикселей слово «Главная» накладывается на правую часть слова «ФЕДЕРАЛЬНЫЙ». При 1280 и 1360 пикселях пункт меню читается отдельно от названия.",
+    "box": [
+      128,
+      122,
+      131,
+      22
+    ],
+    "repeat_box": [
+      128,
+      122,
+      131,
+      22
+    ],
+    "good_box": [
+      128,
+      122,
+      193,
+      22
+    ],
+    "ok_box": [
+      128,
+      122,
+      232,
+      22
+    ],
+    "selector": "body>div:nth-child(5)>header:nth-child(3)>a:nth-child(1)>div:nth-child(2)>div:nth-child(1), body>div:nth-child(5)>header:nth-child(3)>nav:nth-child(4)>a:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1280,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "29d02903f545aee1901abb5ce8378b25d66cc25ba9ad65597a9a2beaee137427",
+      "utc": "2026-12-19T22:04:42.849826+00:00"
+    },
+    "bad": {
+      "width": 1200,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "c422c461487857f24e083d0819573c0a083c971838913ce0ea6f5410f7e08184",
+      "utc": "2026-12-19T22:04:18.566675+00:00"
+    },
+    "good2": {
+      "width": 1280,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "53c5f100c2b60ed8b164ed1933ada9d04887abaadf62e0d67afcb46390e209c9",
+      "utc": "2026-12-19T22:05:26.065473+00:00"
+    },
+    "bad2": {
+      "width": 1200,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "2c50906a9a9009218bf2f7ebd670a2fc29a96d35635f787a2b3509bb44e24fa2",
+      "utc": "2026-12-19T22:05:15.656608+00:00"
+    },
+    "ok": {
+      "width": 1360,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "1727aef9846af32fa71b3f1409bd3d3893f8046e9d4e49202a1a8a92f7d469de",
+      "utc": "2026-12-19T22:05:35.394446+00:00"
+    }
+  },
+  {
+    "id": "ob_headlines",
+    "url": "https://ndn.info/",
+    "kind": "overlap",
+    "note": "В правой карточке при ширине 930 пикселей слово «Новости» наложено на начало заголовка «Сибирский кот». При ширинах 1030 и 1130 пикселей рубрика и заголовок читаются на разных строках.",
+    "box": [
+      485,
+      202,
+      108,
+      18
+    ],
+    "repeat_box": [
+      485,
+      202,
+      108,
+      18
+    ],
+    "good_box": [
+      535,
+      351,
+      156,
+      70
+    ],
+    "ok_box": [
+      585,
+      351,
+      156,
+      70
+    ],
+    "selector": "body>div:nth-child(5)>div:nth-child(4)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(3)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>article:nth-child(1)>div:nth-child(1)>div:nth-child(2)>h3:nth-child(1)>a:nth-child(1), body>div:nth-child(5)>div:nth-child(4)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(3)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>article:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>span:nth-child(1)>a:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1030,
+      "height": 950,
+      "scroll_y": 305,
+      "sha256": "18071e7f6ab3749fbc3ff54ae19e1403c00cda88456680de8a628dbb80f03ea7",
+      "utc": "2026-12-19T22:08:03.419929+00:00"
+    },
+    "bad": {
+      "width": 930,
+      "height": 950,
+      "scroll_y": 305,
+      "sha256": "087663ae425685081807a8a62ced86b6bc864a54d6d26a13faa472525a860d39",
+      "utc": "2026-12-19T22:07:47.685657+00:00"
+    },
+    "good2": {
+      "width": 1030,
+      "height": 950,
+      "scroll_y": 305,
+      "sha256": "18071e7f6ab3749fbc3ff54ae19e1403c00cda88456680de8a628dbb80f03ea7",
+      "utc": "2026-12-19T22:08:35.382694+00:00"
+    },
+    "bad2": {
+      "width": 930,
+      "height": 950,
+      "scroll_y": 305,
+      "sha256": "296c5568c53b26a63040629d55e2edf421d2e1bfa89fc46c1d595fa45e4ea793",
+      "utc": "2026-12-19T22:08:18.593198+00:00"
+    },
+    "ok": {
+      "width": 1130,
+      "height": 950,
+      "scroll_y": 305,
+      "sha256": "3b43b1d1ff5b789e9fe753a0032133e7b93d305e0954bc83c7a632d335924462",
+      "utc": "2026-12-19T22:08:50.843494+00:00"
+    }
+  },
+  {
+    "id": "oc_neptun",
+    "url": "https://neptun-anapa.ru/ceny/",
+    "kind": "overlap",
+    "note": "При ширине 960 пикселей строка навигации «Главная / Цены» перекрывает начало заголовка «Цены на 2027 в санатории». На ширинах 1030 и 1100 пикселей строки разделены. Chrome заблокировал внешнюю таблицу стилей шрифта как смешанное содержимое на всех пяти загрузках.",
+    "box": [
+      135,
+      327,
+      537,
+      53
+    ],
+    "repeat_box": [
+      135,
+      327,
+      537,
+      53
+    ],
+    "good_box": [
+      50,
+      209,
+      870,
+      101
+    ],
+    "ok_box": [
+      85,
+      209,
+      870,
+      101
+    ],
+    "selector": "body>div:nth-child(2)>div:nth-child(2)>nav:nth-child(1)>div:nth-child(1)>ol:nth-child(1)>li:nth-child(1)>a:nth-child(2)>span:nth-child(1), body>div:nth-child(2)>div:nth-child(2)>nav:nth-child(1)>div:nth-child(1)>ol:nth-child(1)>li:nth-child(2), body>article:nth-child(4)>section:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>h1:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1030,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "d57aae8c574d0bffb10271e51e78d73b170e872af1c21c4ac20e846f5341631e",
+      "utc": "2026-12-19T22:01:33.853487+00:00"
+    },
+    "bad": {
+      "width": 960,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "22d4a4260f7a61f80e589fb506e1f7a9988289b8d40f95954c5f3dda9061faac",
+      "utc": "2026-12-19T22:01:24.946133+00:00"
+    },
+    "good2": {
+      "width": 1030,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "d57aae8c574d0bffb10271e51e78d73b170e872af1c21c4ac20e846f5341631e",
+      "utc": "2026-12-19T22:01:40.224201+00:00"
+    },
+    "bad2": {
+      "width": 960,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "22d4a4260f7a61f80e589fb506e1f7a9988289b8d40f95954c5f3dda9061faac",
+      "utc": "2026-12-19T22:01:37.245010+00:00"
+    },
+    "ok": {
+      "width": 1100,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "015086891ea4a301534d4cb0460557d8c5b0880e92dcc51debd2a30cd9d28df8",
+      "utc": "2026-12-19T22:01:43.515452+00:00"
+    }
+  },
+  {
+    "id": "oc_baikalclear",
+    "url": "https://baikal-nord.ru/search-tours/ekskursii",
+    "kind": "overlap",
+    "note": "При ширине 1024 пикселя на карточке «Легенды осени» слово «Ближайшие» наложено на конец слова «полюбоваться» в первой строке описания. При 1232 и 1440 пикселях между надписями есть зазор.",
+    "box": [
+      478,
+      581,
+      459,
+      21
+    ],
+    "repeat_box": [
+      478,
+      581,
+      459,
+      21
+    ],
+    "good_box": [
+      564,
+      539,
+      581,
+      21
+    ],
+    "ok_box": [
+      661,
+      539,
+      628,
+      21
+    ],
+    "selector": "body>main:nth-child(5)>div:nth-child(4)>div:nth-child(1)>div:nth-child(6)>div:nth-child(2)>div:nth-child(3)>div:nth-child(2)>a:nth-child(3)>span:nth-child(1), body>main:nth-child(5)>div:nth-child(4)>div:nth-child(1)>div:nth-child(6)>div:nth-child(2)>div:nth-child(3)>div:nth-child(4)>div:nth-child(1)>p:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1232,
+      "height": 960,
+      "scroll_y": 830,
+      "sha256": "da62072a66e0d9eb15125e34abebe3400dcec6e3364aaa235df835ae55beb05c",
+      "utc": "2026-12-19T22:06:44.401185+00:00"
+    },
+    "bad": {
+      "width": 1024,
+      "height": 960,
+      "scroll_y": 830,
+      "sha256": "e95f3a921693454e887dd016b3e6fbc9051701d05def2f8843e46e491c23b266",
+      "utc": "2026-12-19T22:05:57.478521+00:00"
+    },
+    "good2": {
+      "width": 1232,
+      "height": 960,
+      "scroll_y": 830,
+      "sha256": "bcf922856680c4e31d034d788e564deef9a798847fb6d75d851fc48190673ab8",
+      "utc": "2026-12-19T22:06:51.696656+00:00"
+    },
+    "bad2": {
+      "width": 1024,
+      "height": 960,
+      "scroll_y": 830,
+      "sha256": "c12044be5ace15db5f011acfeb125b1b679681b6492f22d2822d46791e1e975a",
+      "utc": "2026-12-19T22:06:06.189954+00:00"
+    },
+    "ok": {
+      "width": 1440,
+      "height": 960,
+      "scroll_y": 830,
+      "sha256": "9a646860866c25ac12960ac13de2f4dc6b0dd27b6cee60d06ec4060b22cec026",
+      "utc": "2026-12-19T22:06:55.991686+00:00"
+    }
+  },
+  {
+    "id": "oc_sokfinal",
+    "url": "https://sok-hotel.ru/",
+    "kind": "overlap",
+    "note": "При ширине 920 пикселей ссылка «Главная» накладывается на название «СОК» в шапке сайта гостиницы. На ширинах 1100 и 1280 пикселей название и ссылка разделены.",
+    "box": [
+      52,
+      18,
+      74,
+      28
+    ],
+    "repeat_box": [
+      52,
+      18,
+      74,
+      28
+    ],
+    "good_box": [
+      52,
+      18,
+      126,
+      28
+    ],
+    "ok_box": [
+      116,
+      18,
+      152,
+      28
+    ],
+    "selector": "body>header:nth-child(4)>div:nth-child(1)>a:nth-child(1)>span:nth-child(2), body>header:nth-child(4)>div:nth-child(1)>nav:nth-child(2)>a:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1100,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "e07d0cc0e440b7d478d9999ef74265f2aa24106e3027f052394389e828ba3544",
+      "utc": "2026-12-19T22:08:04.544367+00:00"
+    },
+    "bad": {
+      "width": 920,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "36babdb6ec646e024fc2c509e24778053c32fcb588406207869b3b75722f7b9d",
+      "utc": "2026-12-19T22:07:59.653604+00:00"
+    },
+    "good2": {
+      "width": 1100,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "67cda36f93763a4fcb06a02a55f8c0b2b4d353b4304239dea173237a2706b90f",
+      "utc": "2026-12-19T22:08:14.480713+00:00"
+    },
+    "bad2": {
+      "width": 920,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "c7f68d28cf96b99f4d6bc938be6ac2333ffb6ddfe8cb91ea5812ef92239f8784",
+      "utc": "2026-12-19T22:08:09.171805+00:00"
+    },
+    "ok": {
+      "width": 1280,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "1e6526765398940adc671f73ec4ecb73ef0de9b5c93424bb5ccdf8edebc3a53d",
+      "utc": "2026-12-19T22:08:23.418693+00:00"
+    }
+  }
+]

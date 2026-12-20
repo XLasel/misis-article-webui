@@ -1,0 +1,458 @@
+[
+  {
+    "site": 7,
+    "frame": 0,
+    "box": [
+      738,
+      607,
+      38,
+      14
+    ],
+    "axis": "y",
+    "digits": "1500",
+    "native": "grid",
+    "cuts": [
+      0,
+      7,
+      19
+    ],
+    "source": "bcdf5248988ed7658889629d3e235aa26de55afe5bcd73b706d89e55bbb92ddc"
+  },
+  {
+    "site": 17,
+    "frame": 1,
+    "box": [
+      124,
+      741,
+      37,
+      13
+    ],
+    "axis": "x",
+    "digits": "1600",
+    "native": "free",
+    "cuts": [
+      0,
+      7,
+      18
+    ],
+    "source": "7a24ea10da048da6cf93d04cea4b0662a3996768602f3d8a439c210eac435031"
+  },
+  {
+    "site": 18,
+    "frame": 1,
+    "box": [
+      1017,
+      186,
+      25,
+      11
+    ],
+    "axis": "x",
+    "digits": "200",
+    "native": "grid",
+    "cuts": [
+      0,
+      8,
+      17
+    ],
+    "source": "c59eb960b4e1a18ae5a7c8dcc7aa0abcc25e5cb2401739d42722b8257054b1b4"
+  },
+  {
+    "site": 23,
+    "frame": 0,
+    "box": [
+      1141,
+      426,
+      48,
+      14
+    ],
+    "axis": "x",
+    "digits": "2000",
+    "native": "free",
+    "cuts": [
+      0,
+      11,
+      24
+    ],
+    "source": "e68103f75197ebb4604989e97d50eb88e174fcea4f721e4aaa8f2fc1429c3933"
+  },
+  {
+    "site": 35,
+    "frame": 2,
+    "box": [
+      1093,
+      282,
+      37,
+      12
+    ],
+    "axis": "x",
+    "digits": "3000",
+    "native": "grid",
+    "cuts": [
+      0,
+      9,
+      19
+    ],
+    "source": "503b09ffa1e564d61fcbfcbcdcada3757e5db661fd8c7f64405b64d44754c52f"
+  },
+  {
+    "site": 37,
+    "frame": 0,
+    "box": [
+      495,
+      453,
+      23,
+      11
+    ],
+    "axis": "x",
+    "digits": "400",
+    "native": "grid",
+    "cuts": [
+      0,
+      8,
+      16
+    ],
+    "source": "fa2605cb5ade6d6213c4319e45333c962366bdce4ed076467967eaad3a7a020a"
+  },
+  {
+    "site": 38,
+    "frame": 1,
+    "box": [
+      536,
+      726,
+      22,
+      10
+    ],
+    "axis": "x",
+    "digits": "400",
+    "native": "grid",
+    "cuts": [
+      0,
+      7,
+      15
+    ],
+    "source": "9c4d6f5bd980056530acaab3f6358ff6089903ac4728c3fb370ea9dfcf8564fe"
+  },
+  {
+    "site": 43,
+    "frame": 1,
+    "box": [
+      282,
+      396,
+      25,
+      12
+    ],
+    "axis": "x",
+    "digits": "500",
+    "native": "free",
+    "cuts": [
+      0,
+      8,
+      17
+    ],
+    "source": "c9b253edf233d44999a412c857d7360f3decc952e725084382eb674b13b66cdd"
+  },
+  {
+    "site": 49,
+    "frame": 3,
+    "box": [
+      107,
+      357,
+      109,
+      28
+    ],
+    "axis": "x",
+    "digits": "18480",
+    "native": "free",
+    "cuts": [
+      0,
+      16,
+      43
+    ],
+    "source": "4cac58579ad6d809249f8cbf7ba3391b8331fd11b89af00be4dbfd3ca32270b7"
+  },
+  {
+    "site": 52,
+    "frame": 1,
+    "box": [
+      834,
+      803,
+      42,
+      18
+    ],
+    "axis": "x",
+    "digits": "600",
+    "native": "free",
+    "cuts": [
+      0,
+      14,
+      28
+    ],
+    "source": "18c6099d170f1eaacc7c62b1c29c0d705967975dce719a7ddd09021d29e5c35c"
+  },
+  {
+    "site": 57,
+    "frame": 1,
+    "box": [
+      837,
+      271,
+      20,
+      10
+    ],
+    "axis": "x",
+    "digits": "100",
+    "native": "grid",
+    "cuts": [
+      0,
+      5,
+      13
+    ],
+    "source": "437f7c6c2f5081573d2ec5922e5be83d98ed1c9b60e1329695f48c870f05ae4e"
+  },
+  {
+    "site": 64,
+    "frame": 0,
+    "box": [
+      433,
+      486,
+      21,
+      13
+    ],
+    "axis": "x",
+    "digits": "90",
+    "native": "grid",
+    "cuts": [
+      0,
+      10,
+      21
+    ],
+    "source": "e3bf99ed5e53ddcedf675641bb2d69069bbce2353f9c6f9bf5e45c711c8d30e8"
+  },
+  {
+    "site": 72,
+    "frame": 0,
+    "box": [
+      564,
+      733,
+      55,
+      12
+    ],
+    "axis": "y",
+    "digits": "38000",
+    "native": "grid",
+    "cuts": [
+      0,
+      10,
+      22
+    ],
+    "source": "52254eed4940294e2708407b04ee40bdb567518b28460f9857ae47ad4c1e83a6"
+  },
+  {
+    "site": 73,
+    "frame": 3,
+    "box": [
+      727,
+      258,
+      54,
+      14
+    ],
+    "axis": "x",
+    "digits": "32000",
+    "native": "free",
+    "cuts": [
+      0,
+      10,
+      22
+    ],
+    "source": "db9b3b00f61171bd1f2d37edc40e72d2dd9c4ec32e56bdf387ad43a7612db442"
+  },
+  {
+    "site": 78,
+    "frame": 1,
+    "box": [
+      798,
+      208,
+      25,
+      12
+    ],
+    "axis": "x",
+    "digits": "500",
+    "native": "grid",
+    "cuts": [
+      0,
+      8,
+      17
+    ],
+    "source": "0915b1e092fd0c137dd84ccf75af6653bc0ff40f60306df98a94343cc8716a8d"
+  },
+  {
+    "site": 79,
+    "frame": 0,
+    "box": [
+      884,
+      691,
+      36,
+      10
+    ],
+    "axis": "x",
+    "digits": "47400",
+    "native": "free",
+    "cuts": [
+      0,
+      7,
+      15
+    ],
+    "source": "1c91da04e6fe0577acae94b9ffb06500c62aa54cd47fbd71dfd990e370b33afe"
+  },
+  {
+    "site": 81,
+    "frame": 2,
+    "box": [
+      67,
+      172,
+      33,
+      15
+    ],
+    "axis": "x",
+    "digits": "240",
+    "native": "free",
+    "cuts": [
+      0,
+      10,
+      22
+    ],
+    "source": "8a9abad7c71247bb0be7294370acbf03e1bf2de176be148a7604665dde928374"
+  },
+  {
+    "site": 88,
+    "frame": 0,
+    "box": [
+      726,
+      543,
+      37,
+      17
+    ],
+    "axis": "y",
+    "digits": "500",
+    "native": "free",
+    "cuts": [
+      0,
+      12,
+      25
+    ],
+    "source": "0b549bcc201f2b426ada4e8d9e2c9f5da9adbdf8ef5d86490a85eeed1f1f4f64"
+  },
+  {
+    "site": 90,
+    "frame": 0,
+    "box": [
+      723,
+      781,
+      31,
+      13
+    ],
+    "axis": "x",
+    "digits": "350",
+    "native": "free",
+    "cuts": [
+      0,
+      10,
+      21
+    ],
+    "source": "c700c9509c0a71f1f69fad02a8621fe867210ca0c08035ff396733f0ece34e80"
+  },
+  {
+    "site": 98,
+    "frame": 0,
+    "box": [
+      360,
+      535,
+      29,
+      11
+    ],
+    "axis": "x",
+    "digits": "2800",
+    "native": "grid",
+    "cuts": [
+      0,
+      7,
+      14
+    ],
+    "source": "44043c2cd4357b9b23add0b209405a5117b9e2063dd5909d8911a207dc59b23c"
+  },
+  {
+    "site": 103,
+    "frame": 0,
+    "box": [
+      176,
+      586,
+      69,
+      20
+    ],
+    "axis": "x",
+    "digits": "1800",
+    "native": "free",
+    "cuts": [
+      0,
+      13,
+      35
+    ],
+    "source": "52cb27b620e65b357de64f19ec4b78765db84ed92d4a4c705dda4a7a8a3073c0"
+  },
+  {
+    "site": 104,
+    "frame": 1,
+    "box": [
+      764,
+      856,
+      52,
+      18
+    ],
+    "axis": "x",
+    "digits": "9800",
+    "native": "free",
+    "cuts": [
+      0,
+      13,
+      27
+    ],
+    "source": "57bb28f804baedb049cdd56b2b9e5fbdb42558fc3c62f392d78665731e9ddf31"
+  },
+  {
+    "site": 105,
+    "frame": 1,
+    "box": [
+      302,
+      349,
+      31,
+      13
+    ],
+    "axis": "x",
+    "digits": "700",
+    "native": "free",
+    "cuts": [
+      0,
+      9,
+      20
+    ],
+    "source": "99b936ce1f3a674cf74e454de1972f85ee126f54878148b06cdc3504b2457b7c"
+  },
+  {
+    "site": 111,
+    "frame": 0,
+    "box": [
+      629,
+      889,
+      26,
+      13
+    ],
+    "axis": "x",
+    "digits": "400",
+    "native": "free",
+    "cuts": [
+      0,
+      9,
+      18
+    ],
+    "source": "1dd7b3ed08ed0c6d561038a026bdcce467ddff34ae955359d4268923533b9069"
+  }
+]

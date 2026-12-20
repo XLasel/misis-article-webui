@@ -1,0 +1,62 @@
+{
+  "kazan": [
+    "https://kazantransport.ru/fare/rates/",
+    "p",
+    "Казань, городской транспорт"
+  ],
+  "moscow": [
+    "https://mosmuseum.ru/visitors/tikets/",
+    "td",
+    "Музей Москвы"
+  ],
+  "perm": [
+    "https://dusshor-kirovec.ru/basseyn-startovaya/perechen-uslug/tseny-prays/",
+    "td",
+    "Пермь, бассейн спортшколы"
+  ],
+  "sport": [
+    "https://startrek24.ru/bassejn-solnechnyj/",
+    "#complex p.sr-price",
+    "Спортивный комплекс Startrek"
+  ],
+  "yar": [
+    "https://mukmig.yaroslavl.ru/visitors/price/",
+    "td > span",
+    "Музей истории Ярославля"
+  ],
+  "tyres": [
+    "https://autopodkova.ru/shinomontazh.html",
+    "#ap-working-price-2026 td",
+    "Автоподкова, шиномонтаж"
+  ],
+  "kremlin": [
+    "https://kazan-kremlin.ru/prices-and-benefits",
+    "strong",
+    "Казанский Кремль"
+  ],
+  "thermal": [
+    "https://pterm.ru/price",
+    "strong",
+    "Павлинские термы"
+  ],
+  "metal": [
+    "https://techprofservice.ru/price.html",
+    "td",
+    "ТехПрофСервис"
+  ],
+  "laser": [
+    "https://lazernaya-rezka.ru/ceny/",
+    "table td",
+    "Лазерная резка"
+  ],
+  "bike": [
+    "https://bikelevel.ru/prokat/",
+    "#rental-catalog .bkl-category__bottom strong",
+    "Прокат велосипедов Bikelevel"
+  ],
+  "toys": [
+    "https://you-toy.ru/catalog/derevyannye_igrushki/",
+    "span.price",
+    "Магазин игрушек"
+  ]
+}

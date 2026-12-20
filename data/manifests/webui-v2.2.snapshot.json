@@ -1,0 +1,63 @@
+{
+  "dataset_id": "webui-v2.2",
+  "parent": "webui-v2.1",
+  "source_manifest_sha256": "540df578c58043a937bbab05d9266cfaaf3a44efb8a78d59fe32f699362ae126",
+  "manifest_sha256": "b45e9ff6dc110f81ffc62496f42e5ddb19cb42a2908ad10120aaa63edc2bf88c",
+  "files": 4493,
+  "rules": {
+    "pix_thresh": 24,
+    "min_frac": 0.01,
+    "doc": "docs/DATA_RULES_v2.2.md"
+  },
+  "excluded_pairs": {
+    "p0019": "train",
+    "p0155": "train",
+    "p0172": "train",
+    "p0190": "train",
+    "p0198": "train",
+    "p0216": "train",
+    "p0248": "train",
+    "p0302": "train",
+    "p0312": "train",
+    "p0331": "train",
+    "p0483": "train",
+    "p0496": "train",
+    "p0507": "train",
+    "p0568": "train",
+    "p0572": "train",
+    "p0598": "train",
+    "p0620": "train",
+    "p0622": "train",
+    "p0693": "train",
+    "p0886": "train",
+    "p0977": "train",
+    "p0527": "val",
+    "p0663": "val",
+    "p0737": "val",
+    "p0964": "val",
+    "p0082": "test",
+    "p0525": "test"
+  },
+  "images": 2242,
+  "boxes": 1690,
+  "changes": {
+    "R3_clipped_box_full_element": 229,
+    "R1_box_removed": 71,
+    "R2_pair_excluded": 54
+  },
+  "status": "invisible_boxes_removed_manual_review_pending",
+  "split_counts": {
+    "train": {
+      "normal": 978,
+      "anomalous": 678
+    },
+    "val": {
+      "normal": 146,
+      "anomalous": 146
+    },
+    "test": {
+      "normal": 147,
+      "anomalous": 147
+    }
+  }
+}

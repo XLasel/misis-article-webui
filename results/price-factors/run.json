@@ -1,0 +1,39 @@
+{
+  "commit": "55db6990d399008030cd2d4b0b54c0a563faf796",
+  "utc": "2026-12-20T14:02:39.806517+00:00",
+  "python": "3.12.15",
+  "platform": "macOS-26.7.1-arm64-arm-64bit",
+  "cpu": "arm64",
+  "hardware": "arm",
+  "opencv": "5.0.0",
+  "numpy": "2.5.4",
+  "threads": 1,
+  "weights": null,
+  "seed": null,
+  "agreement": false,
+  "methods": [
+    "text",
+    "block"
+  ],
+  "offset_order": "factors_design.offsets",
+  "sha256": {
+    "experiments/price-factors/README.md": "e2af5e8bd73c319b45b8628f752343147605c099041c91dfba490a56af5ee33f",
+    "experiments/price-factors/sites.json": "8e81c363af45255a1ce40faf664b3e6a611fcd06e96978a283f0ae3ff12ea553",
+    "experiments/price-factors/reserve.json": "7aeb1076db4d7d1f16608ebb72765c81740b7a5a68fb88856188131fbc8624f8",
+    "scripts/localize_price.py": "eff7a3211ecd2edb509fed6281f9a07be2a4d8474093e42c4666fb7404fc5463",
+    "scripts/screen_methods.py": "9acb642405deec33ac4540841d04d55a7e22233c4dc98fe8d53a403fb41a3185",
+    "scripts/ru_methods.py": "f5ea7b2ad82b35a9a415f4d8dae2569cd7226b28fb03abc40d133cfea548803d",
+    "scripts/shift_baseline.py": "ea9fefc4d0bd042de9655f8b146620e5f7510590834ab5507f29c139767842eb",
+    "scripts/factors_design.py": "97c105d576cce48d769984e09753e21c3bbc4b65f21259991359153472615bcd",
+    "scripts/factors_capture.py": "675976f4aba563a14dfcb0b0bf1ee67175b594c6f8a36358b317107a00f67350",
+    "scripts/factors_retry.py": "e4e8be7aefe47a7b37595e5bc0e0b4a93eed619e89c09d5974cba3c36dab0c61",
+    "scripts/factors_trial.py": "183bc0fd95e54d2f37ef7547294b56a7705c3f77eaad0be67a7fb9e3a30a762d",
+    "scripts/factors_score.py": "9f84ec8701303264a2158bf928db7952c5a6bc789599826e8e8a9a31752a231f",
+    "scripts/screen_compat.py": "913a0518f0e5018f9c5f0ff97ba1e041e0e5f78ac0048a629385df44e1d35809",
+    "scripts/ru_score.py": "b8229a9ca0bb9c0e158e5cbd259e165e2d1f7d31d075d4921f7b3db3015c477f",
+    "scripts/screen_pairs.py": "2868a308fbcf45d9e57a616c5f4d09bc80ed3e5ae589de6f234af13eca8fb71b",
+    "results/price-factors/manifest.json": "5681e2eadad8006da62432f01fe142008603b94a7363c4ec00c88b9a957fe11e",
+    "results/price-factors/capture.json": "6ca999f1296e91202abf27d08c6b79d59fdea7ec82eef453545530594783af3a",
+    "results/price-factors/rows.json": "5b43286494e333f1437846b6de22c94e7fd676dc11bd1121b0d663d6c6ac4952"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "dataset_id": "webui-v2.1",
+  "source_manifest_sha256": "77051962db54d28e7550a013c667d64f059177bff8d04942413953b61aa8f2a2",
+  "manifest_sha256": "540df578c58043a937bbab05d9266cfaaf3a44efb8a78d59fe32f699362ae126",
+  "files": 4601,
+  "excluded_pairs": [
+    "p0245",
+    "p0774"
+  ],
+  "images": 2296,
+  "boxes": 1761,
+  "status": "known_contradictions_excluded_manual_review_pending",
+  "split_counts": {
+    "train": {
+      "normal": 999,
+      "anomalous": 699
+    },
+    "val": {
+      "normal": 150,
+      "anomalous": 150
+    },
+    "test": {
+      "normal": 149,
+      "anomalous": 149
+    }
+  }
+}

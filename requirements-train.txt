@@ -1,0 +1,5 @@
+# Training/evaluation dependencies. Tested on macOS (smoke test) 2026-11-08; torch/CUDA come from the platform on Kaggle.
+ultralytics==8.4.207
+pyyaml==6.0.3
+numpy
+pillow

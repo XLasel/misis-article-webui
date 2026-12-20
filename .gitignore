@@ -1,0 +1,16 @@
+/build/
+/.ci-fontcheck/
+/.venv*/
+/data/processed/
+/data/raw/
+/runs/
+/reports/
+__pycache__/
+*.pyc
+*.pt
+*.onnx
+*.zip
+.DS_Store
+/article.pdf
+/article.log
+/article.aux

@@ -1,0 +1,3106 @@
+[
+  {
+    "url": "https://loncin-vrn.ru/shinomontazh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:03.158045+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:09.687175+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:31:20.178601+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://vet.mokryinos.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:14.660392+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:09.689903+00:00",
+        "error": "TimeoutError"
+      },
+      {
+        "utc": "2026-12-20T13:31:20.179883+00:00",
+        "error": "TimeoutError",
+        "reason": "Page.screenshot: Timeout 12000ms exceeded."
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://dentalmed60.ru/prajs/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:02.287461+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:09.690791+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:31:20.180617+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://www.sportrm.ru/czenyi.html",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:31.665495+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:09.691268+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:31:33.149423+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://museumgorkogo.ru/kupit-bilet/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:33.105715+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:09.691829+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:31:33.150152+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://tsiryulnik-parikmaherskaya.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:15.514222+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:22.715925+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:31:36.779253+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://solex-service-vrn.ru/services/shinomontazh-balansirovka.html",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:31:37.055617+00:00",
+    "frames": [
+      "bcdf5248988ed7658889629d3e235aa26de55afe5bcd73b706d89e55bbb92ddc",
+      "7b6e1d0c51ea74e3ff92f62a2bfaf1c1bc69cff040219557c2acb8931d5ae6f6",
+      "4c298f83851798fe73b17f86b818ec3bbeb70e4ec7c153f821b23e345d633ca7"
+    ],
+    "status": 200,
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:22.716994+00:00",
+        "error": "Error"
+      }
+    ],
+    "review": "included"
+  },
+  {
+    "url": "https://darvin54.ru/veterinarnye-uslugi",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:47.725515+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:22.722710+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:31:45.058656+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://stomatologia-pskov.ru/price.html",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:57.548976+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:22.900591+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:31:45.952786+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://urban-detailing.ru/price-list/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:30:23.162248+00:00",
+    "frames": [
+      "52c20d3f493bbbec81ad68bbc2644e341d2dbb2d53b4f38dea66c4de065d3b54",
+      "5f761ec8196f52ae9672afc4d821ed106399e48142e582d732da017ed265b8f2",
+      "96a525acadbc9e37fdc5649c6df19b024e9f5d277de3a75c7a2d03d01663132c",
+      "84537c8f75fad1c26b5fc817ea43d01afad271a1e58c0fa5c04e31053b72a6d0"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "no eligible visible amount found"
+  },
+  {
+    "url": "https://nn-park.ru/promotions/allmuseumsnn/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:59.256902+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:26.773169+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:31:45.953954+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://shypshyna.ru/komp/professional-voronezh",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:30:30.105864+00:00",
+    "frames": [
+      "26003381e4c211e34aefd7927afe795a86d36cc6e3d24212fdc276d9f8e59e6b",
+      "4ba014b06654c72a2df23ee4b41959d3608dcf838bd85ac7cef57348e9437314",
+      "30ba08a0b725d631aca980fc86a7e1bc2cf04ede78153d7af9e8ab615d318be2",
+      "6ff6005dda9dec5c71e4f2bf13428114e28f51ae3824a79ac9be00c50fa614a8"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "no eligible visible amount found"
+  },
+  {
+    "url": "https://www.vetdoctor54.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:22.329263+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:30.845541+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:31:57.658627+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://gscavangard.ru/prices/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:24.952981+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:35.610915+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:31:58.919696+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://supermancut.ru/omsk",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:23.642453+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:35.612200+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:31:58.920335+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://pokatushkin.ru/services/prokat-konkov/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:46.846404+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:37.862272+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:32:10.627332+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://sibvetcentr.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:30:39.406623+00:00",
+    "frames": [
+      "243fc6494e90ec52293b6a300c35fb3775a2440948282632a7e663c153938c65",
+      "7a24ea10da048da6cf93d04cea4b0662a3996768602f3d8a439c210eac435031",
+      "8e2825df11b1e0c1c4cd2bfb21e3ba4b65d9e45d8cfb5ad595688839ae201e57",
+      "c13d74ace8dce19dad5286ac386c0e6d7a2f5e8e208d1c034ca1f5bc882a4f2c"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://media-prof.ru/vizitki",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:30:44.034463+00:00",
+    "frames": [
+      "694b1c2604543a46b32642290851566d1ba817ee9cbe22b557ff78fc4efce620",
+      "c59eb960b4e1a18ae5a7c8dcc7aa0abcc25e5cb2401739d42722b8257054b1b4",
+      "a20bccd17a75a8c934664f3a185ea035c1fa0fca250c6173d957b507e9479cf6"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://www.m-dental.ru/prejskurant/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:48.044167+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:47.227968+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:32:12.424754+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://mgps51.ru/page/30/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:30:48.567687+00:00",
+    "frames": [
+      "cab4d7cca2f12e8af60b5a20860d3e2b9de3a1bee153d2c24b70e047f64985fc",
+      "6ec8d5ee7af3a74a2800576764778c66e188a38b6228771e605086a6257b629b",
+      "b12edf652ead465f1d6144918523aef0edd4968630f57ba4af4d0a3c2817ee00",
+      "b47b97d0d68b5146bc356d6de9238ad35c69aa1de84cad144073705556db204c"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "no eligible visible amount found"
+  },
+  {
+    "url": "https://lamanovamuseumnn.ru/price",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:30:48.568881+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "blank"
+  },
+  {
+    "url": "https://vegapets.ru/services/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:49.526811+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:51.468665+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:32:12.425546+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://dentalcenter-pskov.ru/price_lechenie/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:30:51.836659+00:00",
+    "frames": [
+      "e68103f75197ebb4604989e97d50eb88e174fcea4f721e4aaa8f2fc1429c3933",
+      "dc915b47a7107f835807562cd24adab21674fb7c4f2116ad3cfdfa10dd1bf223"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://aquaport116.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:02.117482+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:57.205134+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:32:23.263807+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://murmanout.ru/places/nord-star",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:11.562923+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:59.647604+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:32:25.033100+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://d-doc.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:12.460297+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:30:59.800943+00:00",
+        "error": "TimeoutError"
+      },
+      {
+        "utc": "2026-12-20T13:32:25.077865+00:00",
+        "error": "TimeoutError",
+        "reason": "Page.screenshot: Timeout 12000ms exceeded."
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://visit-imandra.ru/what-to-do/activies/pokatatsya-na-lyizhax-ili-snouborde.html",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:28.703144+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:04.901243+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:32:36.099137+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://pro-barbershop.ru/omsk/hairurg-226962918603",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:35.921416+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:09.722221+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:32:37.468077+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://prmira.ru/news/2026-12-10/gde-pokatatsya-zimoy-na-konkah-v-krasnoyarske-mesta-i-tseny-5753354",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:42.866891+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:12.054788+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:32:41.768264+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://sibvetclinic.ru/%D0%B2%D0%B5%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B0%D1%80%D0%BD%D1%8B%D0%B5-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8-%D1%86%D0%B5%D0%BD%D1%8B-%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:00.311670+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:14.387289+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:32:49.484043+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://dentist-profi.ru/price.html",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:05.335102+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:16.381426+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:32:50.573239+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://bck-lab.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:07.371484+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:17.429512+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:32:54.592466+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://ngiamz.ru/afisha/obzornaya-ekskursiya",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:13.361486+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:22.263595+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:33:07.057030+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://vetflex.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:31:24.761006+00:00",
+    "frames": [],
+    "status": 503,
+    "error": "status",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://copycentro.ru/catalog/izgotovlenie_vizitok/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:17.565112+00:00",
+    "frames": [
+      "401ec638d174ffe5aa1c165d266e7494876fa06e97bccc1cbc9260b1ff3290a6",
+      "6c921b1ab03f5c0126b934b04e178c49cc5e3bc3fac0661644616d4031904774",
+      "503b09ffa1e564d61fcbfcbcdcada3757e5db661fd8c7f64405b64d44754c52f",
+      "cff1eaa268930cabbb93e8b91390640c47f7458521286114c6650ea093e0eec1"
+    ],
+    "status": 200,
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:25.803959+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:33:15.627723+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "included"
+  },
+  {
+    "url": "https://stomapsk.ru/prices",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:19.560483+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:26.909610+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:33:19.768618+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://marsport.ru/rent/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:28.241894+00:00",
+    "frames": [
+      "fa2605cb5ade6d6213c4319e45333c962366bdce4ed076467967eaad3a7a020a",
+      "12f6f1304b8e799c841deaaf268ee0e13646461a5633db7de301387548e1856a",
+      "c0c3c0b41db79274ba6f346752378f896614ce06026da29577cf4141137eb82e",
+      "138fcd7bf1cf3e849cff9a8a40b918df1b92c9022a1f49a24baf3e25d4d0850c"
+    ],
+    "status": 200,
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:29.154529+00:00",
+        "error": "Error"
+      }
+    ],
+    "review": "included"
+  },
+  {
+    "url": "https://www.sormovopark.ru/rink",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:31:30.015561+00:00",
+    "frames": [
+      "cb4a06239c3fbb3e027ee5bd9e5bfb4788d1b78f7db7f4c5759f6ca05390f4c5",
+      "9c4d6f5bd980056530acaab3f6358ff6089903ac4728c3fb370ea9dfcf8564fe",
+      "30a61d1db2947e89ed2337e034bcc171a6c6e2e11a1a062e9f3e81724dbbf0fc"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://www.xn----7sbihstmojw.xn--p1ai/uslugi/ofsetnaya-pechat/pechat-vizitok/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:25.642490+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:34.776462+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:33:35.521876+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://semiya-stomatologia.ru/lechenie-zubov/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:32.047733+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:38.124583+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:33:43.849520+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://www.urmanka54.ru/price",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:31:38.573229+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "blank"
+  },
+  {
+    "url": "https://dobstom.ru/services/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:34.174700+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:40.150575+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:33:45.277538+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://www.opennov.ru/articles/kultura/nizhegorodskiy-muzey-menyaet-stoimost-uslug.html",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:31:41.903498+00:00",
+    "frames": [
+      "e810126e51fa87fc1e0c29b4007d5ba53172d5199e32822c779cd10cc7c2b6f0",
+      "c9b253edf233d44999a412c857d7360f3decc952e725084382eb674b13b66cdd",
+      "2180d6c241db925ab6b81cb410edb7468f566c3398b1bc41ed14d89ec8f4c114",
+      "41fcf88f21a625b96e6f6d7b1284cd632d1182f82f23f48bdee70c7a53ed7ba4"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://tipografiya-ekb.ru/production/pechat-vizitok/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:41.130965+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:47.444243+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:34:00.205264+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://diagnocenter.ru/dentist/pskov/stomideal-1173732914",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:44.286884+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:49.995938+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:34:10.143103+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://homestudia.ru/price.html",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:46.413517+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:50.712019+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:34:11.465434+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://www.spravka053.ru/post/print?id=445#page=1",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:37.917973+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:53.022989+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:33:56.023270+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://ozon-servis.ru/shinomontazh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:53.342862+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:31:53.217548+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:34:12.411800+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://transprof.ru/krasnodarskiy/ekskavator-secipaz",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:31:56.675452+00:00",
+    "frames": [
+      "d0bda754342c05bf8bdbfaa386196177ae428dd9915f948682b471bef95c39d5",
+      "7d81d734d42958611df5fade247a4d53f44427dc889cfe89b5bd1fd6004ec9c5",
+      "ef78abb0a6a74d345ae7dc1d563d3031abf57e8fd11cb2180b983044fc833550",
+      "4cac58579ad6d809249f8cbf7ba3391b8331fd11b89af00be4dbfd3ca32270b7"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://yuumpk.ru/pricelist/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:56.542814+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:01.045067+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:34:34.558498+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://www.yamskie.ru/ceny/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:58.642174+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:03.062501+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:34:35.822466+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://blackzone-barbers.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:32:04.149922+00:00",
+    "frames": [
+      "e6b02ebc06f8150ac7977f2c008a5a91fbac00946290363efd103f2675ddce5c",
+      "18c6099d170f1eaacc7c62b1c29c0d705967975dce719a7ddd09021d29e5c35c",
+      "8e184f2ddf39aac10d3db10fd5f1747809652809bfd7fe6fed1ef84c7c89fb27",
+      "4e0ec1a9967dfc4217afdb07bff0d261027747834cb4804e054cb3a4da7e68e3"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://avtotor-arena.ru/price/plavatelnyj-bassejn/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:05.965992+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:04.732975+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:34:37.295248+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://xn--80aaaa1ak2adebjb6akm3g.xn--p1ai/%D1%86%D0%B5%D0%BD%D1%8B/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:32:07.291281+00:00",
+    "frames": [
+      "3265f21be2599e6469e1641d599c17e0bcba40a66ffc70ce856ac91f74f4a2a3",
+      "2e0a09a076d3fd1bafa52d9c50d95253d82b64d00ebf8320af6391d96db48ba8"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "no eligible visible amount found"
+  },
+  {
+    "url": "https://yuumk.ru/prices/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:32:12.092228+00:00",
+    "frames": [
+      "04e75189cccc56d1399157a56cd7da1eb642cad7a5bb26ed294b1bc6311105f0",
+      "cb7a9acf9038ab6052aa9e910741d9001466125c35c3244cde1b000ec46f3705",
+      "11861f9acddc60d0e4e805f72019c30e15ed0b13b877e683ae3a788ed5f67cf0"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "no eligible visible amount found"
+  },
+  {
+    "url": "https://xn--72-6kcdj6dl5a6i.xn--p1ai/price",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:32:14.292454+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "blank"
+  },
+  {
+    "url": "https://skyunost.ru/tsenyi/dopolnitelnyie-uslugi/prokat-velosipedov",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:32:14.527218+00:00",
+    "frames": [
+      "37024211855b21c508c777e54f56b635a539d4303f7a2ba964891870b9e676ef",
+      "437f7c6c2f5081573d2ec5922e5be83d98ed1c9b60e1329695f48c870f05ae4e",
+      "ff7474033bad96d05a947a816b577452e433a9008581271b3b9d39733f7a0b3e",
+      "8645dece6e0f7d6800d68bb365de5abb24b6d1c2cde9619581a6917ada71a0ca"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://spa.k8.ru/calc",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:32:15.832748+00:00",
+    "frames": [
+      "47014831a2b7cf197e85250dbbd1fac7184ebf4fe9b01b85b6b418ededa74869"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "blank"
+  },
+  {
+    "url": "https://shinoremont-samara.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:08.820860+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:17.352552+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:34:59.328574+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://chelyabinsk.23met.ru/plist/mcchel",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:12.010532+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:19.996565+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:35:00.216989+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://batbani.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:18.211704+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:28.409641+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:35:14.375654+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://snow-rent.ru/arenda-velosipedov",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:21.636916+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:28.509239+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:35:23.746465+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://baden39.ru/calc",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:24.215907+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:29.904310+00:00",
+        "error": "TimeoutError"
+      },
+      {
+        "utc": "2026-12-20T13:35:26.664074+00:00",
+        "error": "TimeoutError",
+        "reason": "Page.screenshot: Timeout 12000ms exceeded."
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://www.mobitopsam.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:32:30.031234+00:00",
+    "frames": [
+      "e3bf99ed5e53ddcedf675641bb2d69069bbce2353f9c6f9bf5e45c711c8d30e8",
+      "5b509a798edbd90572f7ce1ba7682ede4bf797ac7975c68d65e432d6ac5fadae",
+      "390614f500fb9f5aa533bf5db0d98c8eaad587458806cbab70a383e66a7a2d17",
+      "de890e2bf84dd5b3013df1b53fab96c7f960509bab0ab1948280a56b0414807e"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://www.akvapark35.ru/uslugi-i-stoimost/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:32:32.765026+00:00",
+    "frames": [
+      "978f820ba6e4bc01bc257c1d9bdbff9e4994813bc49941a292a886804978e256"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "overlay"
+  },
+  {
+    "url": "https://www.rentech-vl.ru/krasnodar/ekskavator",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:32:37.646764+00:00",
+    "frames": [],
+    "status": 200,
+    "error": "redirect",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://metallotorg.su/metallobaza/chelyabinsk.html",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:30.408423+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:38.536506+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:35:40.925199+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://balt-bani.ru/obshchestvennyj-razryad/otdeleniya-i-razryada",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:33.849218+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:41.311009+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:35:48.113098+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://polyanabike.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:21.503308+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:41.312036+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:35:26.549008+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://bvr39.ru/pool",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:40.458783+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:42.336526+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:35:53.137128+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://www.autoclick63.ru/shinomontazh",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:42.600262+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [
+      {
+        "utc": "2026-12-20T13:32:43.788781+00:00",
+        "error": "Error"
+      },
+      {
+        "utc": "2026-12-20T13:35:55.201536+00:00",
+        "error": "Error",
+        "reason": "Page.goto: net::ERR_CONNECTION_CLOSED"
+      }
+    ],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://met-chel.ru/prajs",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:32:46.464937+00:00",
+    "frames": [
+      "52254eed4940294e2708407b04ee40bdb567518b28460f9857ae47ad4c1e83a6",
+      "e9cd0533cf59dadb22891978bc83b0e8bc4cd337f1c6a6c1d1ac58585584e194",
+      "5b69ae4ea010c0f1d2007c5642d8de781a4f4b4e03f0afeda0e8c4f7ca538c0d",
+      "74a8860764744cb8f2b3f007b02509538472842774786cce3a1ed71b5a10e116"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://www.aviasales.ru/psgr/article/bani-peterburga",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:14.447734+00:00",
+    "frames": [
+      "f22317c6fc9bb158b5ad5a9266795f4351b2e6f7e915b1d69acd10894a26a4ac",
+      "bf1c58701402ee8a47515fa4beaddc4feebf3b64cac074afc9c118c1186f9ee8",
+      "6a476500276dc1a86960daef6ec46afc05750ef1bea747bd0637cb3562486f83",
+      "db9b3b00f61171bd1f2d37edc40e72d2dd9c4ec32e56bdf387ad43a7612db442"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://shinko.ru/uslugi/shinomontazh",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:14.451630+00:00",
+    "frames": [
+      "3d702d3f2de1e14d421be3d75d19a92f15bd94bca8da7e0965f378af4ad56e86"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "overlay"
+  },
+  {
+    "url": "https://anmet74.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:14.452280+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://yvelo.ru/prokat_velosipedov/prokat_velosipedov_v_sochi.html",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:14.452777+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://pokoleniekids-aquaclub.ru/branches",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:14.453199+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "blank"
+  },
+  {
+    "url": "https://www.gamble-samara.ru/avtoservis/obsluzhivanie/shinomontazh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:14.453667+00:00",
+    "frames": [
+      "36a75ca148fd4f521909efde9fa274f7c958ef5746de5a0932d14a30ea48ffdf",
+      "0915b1e092fd0c137dd84ccf75af6653bc0ff40f60306df98a94343cc8716a8d",
+      "3fc4f49b9e5b5883b5f33eef252bc2ab5644ba675996a9bdc90c1931670087bf",
+      "c4533eaa6740f7682558dffb9074c20218a981f27376ab24c7c41a5c4fd52454"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://metalltorgbaza.ru/%D0%BF%D1%80%D0%B0%D0%B9%D1%81-%D0%BB%D0%B8%D1%81%D1%82.html?fil=9cb4b2383f3d29aa6a29cab01eaf38c8&p_name=0&razmer=0",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:22.196656+00:00",
+    "frames": [
+      "1c91da04e6fe0577acae94b9ffb06500c62aa54cd47fbd71dfd990e370b33afe",
+      "e32682506015e8537dc606b1d1004ab04f77e0151df873bad98e7864865a9fb1",
+      "a4ee6e4a252e9648fcbe058b8ec06de4576074af1376c4a2964beb8d60e2c9e4",
+      "a750987110ef17a8ec35a8b218ee127209ee78f3a50cbfd3cc2337ef57700573"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://otium.spb.ru/?page_id=915",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:22.417416+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "blank"
+  },
+  {
+    "url": "https://xn--23-6kcatf0dfikc.xn--p1ai/prokat-velosipedov",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:23.149719+00:00",
+    "frames": [
+      "850c5f58bf6684aec8e9b743cfcbd6ed6feb9ce0932e07f8429669be140ee2c8",
+      "af94edb301da6ec85844bda729b2dbc8090fceec1f4f4c2b47ac500cb30a14be",
+      "8a9abad7c71247bb0be7294370acbf03e1bf2de176be148a7604665dde928374",
+      "97f632e643bde4c57cbfbe845f1017437fa3ebbdccf4f69b11f81ec3897b2d32"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://xn--39-6kcajtuuvp.xn--p1ai/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:27.738927+00:00",
+    "frames": [
+      "347ab89a5b1c60338f007b5aa830ef5de64021c3d2ca8ebd345fe017a8089b8d",
+      "5135caf40667c7456b2a8b7f50c45cfda530df8826e64c61d3d7caf12c5a49c9",
+      "9e3d70de4a85f69910175bc82ef15dec3a6dcc439efcdb052ee6034c45e7b527",
+      "51f9b18aa5a2b9c4bc0e251250c5304c8d95f386fe3fb6199535082564ca5841"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "no eligible visible amount found"
+  },
+  {
+    "url": "https://samara.avtoshina24.ru/shinomontazh",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:27.740259+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://www.aquasuzdal.ru/tarifyi/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:29.525145+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://www.mtt74.ru/CHernyj-metalloprokat/Sortovoj-prokat/Armatura",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:30.179445+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://avto-dor.ru/services/shinomontazh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:30.508946+00:00",
+    "frames": [
+      "45cb5628a6031df510302a5fcc1e9a7818674ba111dd41dbb5ee0b64287dc76d",
+      "fc350f574a0156ca2406bbac4b0568bd2ca9c1e3223020c6dfcb08c14a390841",
+      "d2850529be6029fc74680bf67333576a11f22a45b45b563c480bacb4577b5e95",
+      "e3afcdbc642ef3e8fa643e04efd486c46de87539f89d8d9cd05b1774a6e3f2f9"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "no eligible visible amount found"
+  },
+  {
+    "url": "https://oksgem.ru/akvapark/tseny",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:36.119369+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://sochi.iceni.ru/kupit/prokat-velosipedov-v-adlere/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:37.355250+00:00",
+    "frames": [
+      "0b549bcc201f2b426ada4e8d9e2c9f5da9adbdf8ef5d86490a85eeed1f1f4f64",
+      "b2ed43dfb93226035d64ca9dcb2f5bb4ed013c4518afeb772ddcad7d4891286d",
+      "b80fba3fc0111af2ae4d01e42f46032e24d62507fad35af52cdec1bad51594a8",
+      "320b8322dcfbff7e046d52ebe9483afbf6ce2d435f2eb89c80b4e3664343ccf2"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://xn--63-6kcipa0dfvpbd0bo.xn--p1ai/shunomontazh",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:40.183641+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://aqua-mag.ru/?page_id=969",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:40.390821+00:00",
+    "frames": [
+      "c700c9509c0a71f1f69fad02a8621fe867210ca0c08035ff396733f0ece34e80",
+      "98afaee5636017a07e6af32e0e852541abe3473189fffe4e531ae2170493ed56",
+      "3e82767e68dd4ebab700c305ac880a57ea5eb1ccee9540d25dc060270beb21c7",
+      "a8e375657dd75d022687ea24426d4cbc4d812cfe4bc78a5f04de55137286ef2a"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://xn--80aaaxdqc5cb.xn--p1ai/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:41.778250+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://www.tripadvisor.ru/Attraction_Review-g298536-d12850703-Reviews-Flex_Rent-Sochi_Greater_Sochi_Krasnodar_Krai_Southern_District.html",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:42.859651+00:00",
+    "frames": [],
+    "status": 403,
+    "reason": "status",
+    "error": "status",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://www.cto-bs.ru/Prise",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:43.228111+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://svod.polyanaski.ru/file/download?info=inline&name=market%2Frules%2Fcombi%2F%D0%9F%D0%A0%D0%90%D0%92%D0%98%D0%9B%D0%90_%D0%9F%D0%A0%D0%98%D0%9E%D0%91%D0%A0%D0%95%D0%A2%D0%95%D0%9D%D0%98%D0%AF_%D0%9A%D0%94_%D0%90%D0%BA%D0%B2%D0%B0%D0%BF%D0%B0%D1%80%D0%BA2026#page=1",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:46.618153+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://beton-lodejnoe-pole.ru/api/pricelists/15/pdf#page=1",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:47.821866+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://bani-na-yaroslavskom.ru/s-bassejnom",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:48.432060+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "blank"
+  },
+  {
+    "url": "https://beton-gulkevichi.ru/api/pricelists/15/pdf#page=1",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:55.551007+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://service.cx27.ru/services/shinomontazh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:56.546582+00:00",
+    "frames": [
+      "44043c2cd4357b9b23add0b209405a5117b9e2063dd5909d8911a207dc59b23c",
+      "e76606987395d834217af966a40c5bc38663559ff562f4fa4ca9210c93d28041",
+      "baacb21cccd7bbdbf1b24644ae99a4d5e0266fbb67055a9fde3edae1413b7630",
+      "41a4b11770cd0b79c66e18647812a113846604c5620eeb0dd22f630688129880"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://volgamed34.ru/price",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:58.047385+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://poliklinika20kzn.ru/paid-services/specialists",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:33:59.116364+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://cmd.spb.ru/ceny/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:00.206625+00:00",
+    "frames": [
+      "c9fecddfd2f05e6664c44cb90008533e7ac75c90db7325cc668a30d88bc8c997",
+      "121d9e4e8b20fe7c06faffe1a7e5a0704571078c0851e9f809c3abc3d00c4ef9",
+      "cd1b56b0f1ff7974437137bbbb377c5a984a4659eb871f894d3b577ff75dfbdb",
+      "ca295fc52a8bddcb439af7bd6ba6bf656023b77f267baab12d937009e6e1d2a2"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "no eligible visible amount found"
+  },
+  {
+    "url": "https://piter.pizzahut.ru/menu/pitstsa",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:04.100817+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://kateenglish.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:07.456989+00:00",
+    "frames": [
+      "52cb27b620e65b357de64f19ec4b78765db84ed92d4a4c705dda4a7a8a3073c0",
+      "be852b0104927dcd9c274efe4bb9015b0523d0d97cc195ee69eecc324c2cfa36",
+      "5ec4851a024a52bcb0f551b01f9550cd482ffaecddef363780eee41792e899b9"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://www.planetiphone.ru/service/repair_iphone/zamena-displeya-iphone.html",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:07.871384+00:00",
+    "frames": [
+      "54cd674e313edd039f57056caa1b60ee27c29f26d085c6945a7d2f1520fa251d",
+      "57bb28f804baedb049cdd56b2b9e5fbdb42558fc3c62f392d78665731e9ddf31",
+      "11e85051d7371a19c8b28a00d049c8aec230d16543312c6e7f48fdff598b95c8",
+      "54c4674aa72aa2b15c3c9fe55afd6ed3cc8e5a457888b0bf3f3013facb9068e3"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://ekazoo.ru/zoo/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:10.620822+00:00",
+    "frames": [
+      "8bb803ff07e60fed1754a6952f251623fcf7f974e5f12fcb9df5a08ae56c6605",
+      "99b936ce1f3a674cf74e454de1972f85ee126f54878148b06cdc3504b2457b7c",
+      "79261f7ab84ce8f6b5115af7f8b5a9b76d87799c1f014e8ba6e0b19e5c279776",
+      "911686557b49e27c24b804dce3bc461a39b4de92ef3973530723b0f8cc5540a7"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://czdetstvo.ru/services/ultrazvukovaya-diagnostika/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:11.472053+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://gym-s.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:14.087637+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://www.skynsk.ru/bowling",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:14.724741+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://soberembuket.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:15.581348+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://migomsushi.ru/catalog/sets/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:16.643768+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "no pixels"
+  },
+  {
+    "url": "https://houseprokat.ru/prokat-konkov/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:23.793762+00:00",
+    "frames": [
+      "1dd7b3ed08ed0c6d561038a026bdcce467ddff34ae955359d4268923533b9069",
+      "9bcadff4aaefa4e7b7018b05ccf2ccfcb670ff2ce96ebf15605634fd80d2a4ea",
+      "21c6d474538a81d62c3274e5888511661d8b7127f8afeb0bee24132b83e4c772",
+      "c299a38fa99b6cf26aad1cceb47cf41c347e83be4dc0a62e48f40145550da1e6"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "included"
+  },
+  {
+    "url": "https://mox-photostudio.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:24.219473+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://grafkolesov.ru/uslugi/shinomontazh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:27.291058+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.mc-afina.ru/tseny",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:27.883605+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://cmp.icdc.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:28.901789+00:00",
+    "frames": [
+      "b6a153c47facb5401fb8d7913426a2892664027b894ce9d80be09d02d1ab47ea",
+      "18e2f997cda191ae5049221952dab9ac7e7d147ef793534833591bfec6f91bc3",
+      "edcd012f0ce56f58e14b4848ea45f4186dff63d73b58128007abc31651fa4388"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://podoprof.ru/service/massazh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:31.093206+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://smart-krd.ru/ceny/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:31.983713+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://pedant.ru/remont-apple/iphone",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:36.518292+00:00",
+    "frames": [
+      "e79be0c92f0061fbf5e1575f3cf111abf9e4cef389f2915dbe5a03afe6a1e01f",
+      "0724f5c16eac61cdd6c861f1485129508b9e202dbc4c807a4f3b3118e2b63ba4",
+      "ce36dc91483f5878087005406d73aedfba78bc51b9ecd3731f313932b62e9c88",
+      "203b721f76b8c62eacbc35a0079da4b12cc54522fd372345c52e177e2ebf8972"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.ekzoopark.ru/bilety/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:36.825379+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://tjumen.ultraflowers.ru/tcat/rozy/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:39.628704+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://setsetych.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:40.190200+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://dinamit.spb.ru/services/ledovaya_arena_dinamit/528/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:43.630623+00:00",
+    "frames": [
+      "48fe21f18e05fe9ebaebb96f05f6902b80a42b8de8db2a55f55893eb4822d75a",
+      "4d5ec779492577437a64333ee0a458b177fe046f16bfb8e2a7f6a73d6f5de480",
+      "a09119f989db823ae1edcf83cd25911fbc64e13fe5134b89129ecc7955271001"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://nasokinaphoto.ru/purephoto/rules",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:44.013608+00:00",
+    "frames": [
+      "4004e91122b21efaa816259eac05cd59226208e0f11ec21cffaf69f84bda49d8",
+      "a2e4596a6ee896a8d80539dd3e84454e915df57cab490b2ae58ae95767162725",
+      "042ed90162cc05e8aac6888c93e4a4b1625edce7490c10fdde50c624fe38925b",
+      "c24dd009e141fd663b24609c67120496a0bd956fe13b7db20f75771d402917d3"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://nsk.kassy.ru/events/ehkskursiya/2-51488/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:44.582101+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://lesnoj-zheleznovodsk-knz.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:49.176194+00:00",
+    "frames": [
+      "f3a0a353c3deb2d84dd1612bb86f45ae6ae1693ee86d54a2e17e270c8844cb27",
+      "0d99da56c5295309847baf7aafdee2b654c397ecad4fe0d59aacc19eb812a086",
+      "6e79dfc8fcfdd3e5618d2b48c99f81c1d48da469bb0fcc22ac3c7a496bb339e5",
+      "857ea3b729dc50edbea936e6ba95d8066ef2c6691cdd9790451f33563e9e7ce0"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://pit-stops.ru/moskva/prays",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:51.782223+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://mc-aybolit.ru/uslugi/vrach_obshchey_praktiki_vop/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:51.952310+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.med157.ru/therapy/massage",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:52.256739+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://circus-tula.ru/shows/index/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:56.578962+00:00",
+    "frames": [
+      "a4c40a19eef891d4bb33984c3d37959e0201710fba15f15f341597b5a157761b",
+      "cd902708919445b35906110de565724c5a40f8067743b0555ab09edf8e68696c",
+      "05889dc43692c4679208931e01bb37d92023ea8b790416e83c446c085582d4dd",
+      "a638fd187ea9894d0c88ed9188e2012be2eba49fb4ba96ae0cee9d598ca3e83e"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://dodopizza.ru/peterburg",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:56.831546+00:00",
+    "frames": [],
+    "status": 403,
+    "reason": "status",
+    "error": "status",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://skyeng.ru/programs/krasnodar/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:56.971531+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e",
+      "2b12d0a4428302ccda1b0bf3595c260fa010cac34ec1421b640e65e2d28c1a37",
+      "480f423c4b3f3fbf46b7560e93fa606b10f906663ba7a4cd6da0e0048f7d880d",
+      "839ba7f13061607f554f7e39435a6c45c4a2df61ae1bc73f4ed488eb2666a37c"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://iphones-repair.ru/remont-ekrana",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:34:57.082687+00:00",
+    "frames": [
+      "331fd86c929112999a89443bd7a1111c5245d25923a02b639e7146e9091e2f93",
+      "b619f2e589bb432bebbc1e08489bc0438aa00f4426745b9da927b62626737cdd",
+      "2c16ace014278fea7250552098fa5b5d66116c050c4f0220dc27893fe2ce1c69",
+      "d6d9303b0cbb8a862d6902a36885896c02ed29684a16dfdcd0218b0ba7b7f899"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://kldzoo.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:04.058645+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://ti-o-ty.ru/remont-obuvi",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:04.241452+00:00",
+    "frames": [
+      "c4d1d64dbdae07e952ff7852ae8376d710877cdb992a0dec1b4d251988429ea6"
+    ],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://terkinsk.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:04.660759+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.flowers-provans.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:06.035110+00:00",
+    "frames": [
+      "2d904785bebb28d039d2522c183d664fde477bb58a0a8161da336e989cf58527",
+      "826e90db796ac254eec31f77153de2de66a3bb60bdadc61fec58c7df121c6dda",
+      "73bb8ac8874ec204ee451923e288b2741de9729476d4224ce12d89d58f98548b",
+      "0e0381b115c34ad3a249139c70b1b6020044b5d4f66140d0f41afae912ccb1a4"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.spb-rio.ru/shop-card/katok",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:10.731834+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://bestmemories.ru/lektoriy",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:13.978615+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.welcome-novosibirsk.ru/excursions/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:16.327038+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://vitanova34.ru/therapy",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:19.230940+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://mcgevdi.ru/services/meditsinskiy-massazh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:23.047037+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://papajohns.ru/sankt-peterburg",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:28.705522+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://mikango.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:30.366572+00:00",
+    "frames": [
+      "c700dbc053525051d160d09b5e94b81632ace7f307a6e64acade96cdbe10b475",
+      "74b76c99ef4f4d101a7026a068906f3bd652996ce1879d8494f75eb63f340796",
+      "9c25b11a61a0924ea791e7fdc79bd68963e2e8f8fd3d746bd5042d314fe288a2",
+      "5145e5e46a2675aedbf8fc0a358585aaa188469f2ea87e5e7269ef3f5a724670"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://villazoo.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:30.572036+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://cbuspb.ru/ceny/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:30.653193+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://bigwood.ru/spa/hibiny-fitnes/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:35.351579+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://novosib.bouling1.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:39.307967+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://cvetik72.ru/catalog/rozy.html",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:40.726697+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://dalnaya.ru/prais",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:40.956161+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e",
+      "18c00d74bc996c4f160915b21b13ac00fbb9ec14fafb7665f02377b0939b1140"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://centr-mobil.ru/stoimost",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:42.951491+00:00",
+    "frames": [
+      "00fb68a0579b0ed0c426cfc445d18ccc32d8287386e56f3fcbdf051f1fd6d355",
+      "2272ca47f7af5fcf8f971f63d84c19a640a4ddd11edd0fb19da321ab8751bb1f",
+      "34b1be5b47979e38cde6e7330ccba41c47cdb8b3e14b341a0aa4d4b29fb078d9",
+      "25b1226418ba8ab3d08953ec081d67411b1451573b923c30ca5ff49e1742a6a9"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://volgazdravnica.ru/prajs/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:44.883715+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://ksm-kazan.ru/consultation",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:50.285675+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://med-provita.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:51.562162+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://privetenglish.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:53.024644+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.gadgetfix.ru/product/remont-apple/iphone/zamena-displeya/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:55.653369+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://nnzoo.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:55.654617+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://poliklinika-vitamed.yell.ru/services/974-uzi",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:56.305381+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://razvlekis-kirov.ru/catalog/health_and_beauty/zvyezdnyy_kirov/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:35:57.171893+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://zimaleto72.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:03.855979+00:00",
+    "frames": [
+      "bd91a8bf1fd8fee17655c315e212dbb2cc242d932819176b9a6adb2bfc4a5676",
+      "c2d835fd2ae6ed9805ea7dc7b18fdd26b5bd4c116caef19af48c45d9a2b146c7",
+      "daa784cd8c545db52c1cf40d8f96ceb3ddff616ac5a92210b142f910d6b56099",
+      "eb629a0eacd0c524a09147cdbd9638841f438b41b4691a631dc2a1e312293f86"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://skakatok.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:08.090228+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://8shin.ru/mounting-price",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:08.091272+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://medexpert-kazan.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:08.527280+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://grantimed.ru/services/vzrosloe-otdelenie/massazh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:09.352133+00:00",
+    "frames": [
+      "2653edbc18a21b2087dffb067db78860c951775b7b4e6b099ce00f8070695b94",
+      "f9188b5d6fafb01f8618be8e16fc16412d25a741d83192e87dae704f84572eed",
+      "2b6d0897882696bf3f66b688e578f3b423e4159e83f67d6d4b6aa296774b9c1a",
+      "f735ff5252de2f831720949c30a093408b83ac3f2f9ef96517283838738e61cb"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.tokyo-city.ru/spb/catalogue/picca",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:09.504194+00:00",
+    "frames": [
+      "2fe8b67e3a8e9ecbee6b99ebdb2cebc9c23c8a67611ea329121f7f40b6c7ca9a",
+      "26570b6563d2a5348eb3fa6d324698a71276cfdbf4612d214d5ccb6c184523ab",
+      "bdd92bf1b6a6e980a64b89afe4df488f98813e09b7241150a0977a8c10081ef4",
+      "9cccbfae316b035fc0f60041e3cdc060b55405842a42437b31798da6189db88b"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://ifix-it.ru/remont-iphone",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:10.955520+00:00",
+    "frames": [
+      "6facf5165472891f641cce0f8ff6d88f1eac2c4666b9eba84f24f9356709ec09",
+      "db48a8389760c92c9dd66499a924f72ed3847af10a8e551b40cd687a12314e8a",
+      "ce09044c505b65115041ea056eec692b66a1a53cce516e228535714fc29a5cba",
+      "d0895d425ee38bdf4b1c525b4e418747ff0be5a7d9c205aea81424018c68c397"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://malina-flowers72.ru/catalog/rozy",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:11.624318+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://dominternet.ru/yaroslavl/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:16.967583+00:00",
+    "frames": [],
+    "status": 403,
+    "reason": "status",
+    "error": "status",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://brusnitsyn.spb.ru/icerink",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:17.100980+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://shina-mobile.ru/tseny/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:17.318929+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://klinika-zdorovya.ru/uslugi-i-ceny",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:18.692595+00:00",
+    "frames": [],
+    "status": 404,
+    "reason": "status",
+    "error": "status",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.medicine-spb.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:19.698985+00:00",
+    "frames": [
+      "1dbcc39dacc07c954d62db492079565e6b8e912cf1aa245b575d48c863ef8350",
+      "bbbb772e7f50ed4c7703a36684912be46ce0e4b8310f18b663d75b87338db1ce",
+      "0cea8167fcf4db8bba68eb3071c7e45301a5d011523728f3b4affce70a2c881d",
+      "0649f426890dc546606a8cdf3e031879adc9f08290ac4f8a375c3bfcd85168ae"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://krasnodar.london-express.ru/kursy/feel-free/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:20.503692+00:00",
+    "frames": [
+      "cc3327470e981ff5c39d217295038b6fca2a18e4a9db74eeb5eaaf470b93d3a9",
+      "9890383a994852e35ce8e59002b73f30813e0ef8424645470f88828584d3bf70",
+      "e101bad7f747119a881fdb6db4eacfb753eb5ba4d8bfc5d8d1e6dc6af34e595c",
+      "e85668278814947a614bcb4b47f12f4b045b95458333894d666f7f2f0026c13e"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://rabit.ru/smartphones/iphone/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:20.811227+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://zoo48.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:28.009435+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://mnami.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:28.288170+00:00",
+    "frames": [
+      "3593e0c14daa92fd3bef95b74489a36a1f0fca8cbe19bfd0de48b39fe986f61f",
+      "b8b39b3cd26e826267ceee37e0651c05aea92fa12b3602f638a4e901ff2dfffc",
+      "4e7c370a17bbdb1823192cf6ea96d22287c09c188bb30cf767e1bac97115a100",
+      "67a271872c1d308ead01a634ce19a883033abeb96347ef675270f5e96d11d2ed"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://tarifgid.ru/internet/region/yaroslavl/yaroslavl",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:29.762759+00:00",
+    "frames": [
+      "d4154dc5933c5e7f8bb9f4f226536cbc66a6e903a5c5b8bdf5fdf05f561a8cc2",
+      "e0584f1941877470894be0dd153c74ae80aada05105f939c325b7cfff4d49b10",
+      "8d8a77b066c93dda03a74dff803f7c23b6eb81eba9204a744c2f97f5eb0f3ecf",
+      "7afc6c2380cc94c5711315b89e44aa08c9cb7595a3e695336bb5386abe9e189f"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.foodziyama.ru/menu",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:29.899047+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CERT_COMMON_NAME_INVALID",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.ice-bogatyr.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:30.516676+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://c9studio.ru/fotostudiya-na-vdnh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:33.118261+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://mak-clinic.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:33.371731+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://danimed.spb.ru/massazh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:36.090815+00:00",
+    "frames": [
+      "21de0b9043552f716431fd1df7e9b0c9e1f76390a1f3f7596aa8b10bb66fb88e",
+      "4b29db3d9ca1022166a3ff8a30a772bde86199005244a31b41c796697324b5d5",
+      "cb2c4c1b2e9bbbd440456d964c23499716e4a8a91ed2ba06e50210d1db43b7fc",
+      "57caeb56c25e4272f7d9311f079e2f49630d25bc1a6a402d6f75556349bda88c"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://tonkosti.ru/%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D1%86%D0%B8%D1%80%D0%BA",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:40.380390+00:00",
+    "frames": [
+      "f40159bac2c527f6d81a8c2304107142f505609cfacec21fcc6ef01b2ed5189a",
+      "8b7a0fa86dcf91541f5924d184f64cc7ef8d7b34c85ccb7f7d8f66f55a6ef1da",
+      "a8a7d1140fc539114d6d79ce70ed131d562fa4312d2e6b4acc7792d23470435b",
+      "b8da714c15dec7e4e5659e42162655944eeeebf1fccff9a03c6df2271895b468"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://servisgadget.ru/price",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:43.411655+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://doktor-tver.ru/services",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:43.586761+00:00",
+    "frames": [
+      "95fe3f7793114404e2112605a8782667c02d5bbaea7f513eb15e1555f5835da4",
+      "f132715a3b014ccfd9adc4b2357dbbe688d3888e3f78cb946d8501999ad82461",
+      "4a19e5df1819259521c8fe26e87bb56c55f8a060464c1c49b6216b491fcb72b3",
+      "681d2ba07f5e87807493bd5330a41f141959dc8ff2b4aa57bb4cd2fb72966bfe"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://photo-etude.ru/czeny/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:45.392079+00:00",
+    "frames": [
+      "3747e57d00355d16b000a1e43b6ca12bae2b16228ea6bb0d75440ad609767f63",
+      "49aea91337b9a5a5d1d080f784e270b78a2dcc3be17731b0b798a8cbc5cbe466",
+      "8ed48b07d839ff97e8ce653cdca31efe6dc845e25ebc937d8a3b16c5e426cf52",
+      "22e0eb5357bf0d4ad8f1d08811b96cb73141d6f054eaeab8e01b0958b6f06e33"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://regkurort.ru/hotels",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:45.946396+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://xn------8cdiblf2acwcfmjgqidy5agjd9e3h.xn--p1ai/%D1%88%D0%B8%D0%BD%D0%BE%D0%BC%D0%BE%D0%BD%D1%82%D0%B0%D0%B6",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:47.475898+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://volgograd.medis-ins.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:50.644094+00:00",
+    "frames": [
+      "3e8cba13a51b47d0c8f62b968607256b0da58b3a9969f28d3d40c84b262bd29f",
+      "6a611524cb3566c12141c58d4bfd117ab0272c883633ddff387ad7f40e94822f",
+      "2dba70deb548553374051576a0988c6d73f1724640149349ee70dd29d50a6b4a",
+      "ef973842054949f3bbba66ab37d173b701467ad9d95af5c5d59f522da30adc4b"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://kazan.temed.ru/prices/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:51.015546+00:00",
+    "frames": [
+      "f5b950bb768b4351cb030b5f45e63bd819f859eb53bc9088c4e7f1effcf6b094",
+      "0e5a242928a75ef27841b8e86376cb6ddaacc2726d8dfc65f4b4502e915b2aeb",
+      "1a7ba5263717f738e5ab43e6a7ba51bb65c35e537e1fc7fcf89cf204ac35f03b",
+      "f309cda17e25b0547026e475a384e6a7b0fadead29c2eeb15f398252c6a5f563"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://shakhmetova.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:53.380262+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://msk.chefapple.ru/iphone/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:55.796433+00:00",
+    "frames": [
+      "88eb2defe11af8c85e86c820738e83bdf97f12aaec7ea44dd44f3e621b26e662",
+      "8934c0343c114e8e97f9a3744be73e61ccb78bb4e82a689b5053efd95e05202d",
+      "609fc84cd23a8d286ab9e3382f1cbc55dc33caaff8fcb215255718a0b6250b33",
+      "c038913fdf4f3ebbed46c9593f39cb1af803b33cb9716c455a1b556d54be382e"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.spbzoo.ru/posetitelyam/news/izmenenie-stoimosti-biletov/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:58.381531+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://newlab-med.ru/services/uzi",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:58.658639+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://nepp.ru/pricelist",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:36:59.075043+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://tyumen.buketprosto.ru/bukety/rozovye-bukety/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:00.022463+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.parkskazokspb.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:03.181651+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://m-shin.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:06.018463+00:00",
+    "frames": [
+      "84a127f752f3f419635f8dc2e0fe9e9f6455aaf4a8259c3a3985db54c18ac0e5",
+      "6e932c11a755d42717df850105ef0fc0b49ddd0e5cb36f5993fd577de23f0004",
+      "efaab16eafc309001884f162db5b744ac320c851f6d949caa29e818c5e231458",
+      "57ff0cdf0f359a87675e56d9941b3673522796d9cabba922ae756d0c7a31fe7a"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://drcito.ru/prays",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:12.051727+00:00",
+    "frames": [
+      "3881d2dea6a11ce90e3ad0055d2473214305eb5a45db07bc70f20a5c7a102a0e"
+    ],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://bodyestetic.ru/catalog/massazh/medicinskiy-massazh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:12.054742+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://testov-spb.ru/dostavka-po-spb/dostavka-piccy/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:12.327932+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://irepair.ru/catalog/remont-iphone/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:13.601618+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://lavtver.ru/price/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:16.981289+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://tjumen.loveflowers.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:24.494230+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.clinic-sl.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:24.675225+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://spb.medsi.ru/services/meditsinskiy-massazh/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:25.065361+00:00",
+    "frames": [
+      "6d1fa2346554ac9d67b372037a889e8e42fef4299c0a5b0aaa0d44d02ceac06a",
+      "755fd557fecc4154663fbb92fabea06cb7389400127ac8ddb72c5a0ad000f5ff",
+      "20382e13b9cbd4d40f05d5f600af6155a0f029e070f63cf2ca1f34baf35a80ca",
+      "a53cb02d3cf3191906b600ad5842cdb865df2d2e18f0db20865494dfbe174316"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://modmac.ru/services/iphone/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:25.897241+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://spb.dva-brata.ru/remont-obuvi",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:29.355650+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://clinica-sfera.ru/prices/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:32.842093+00:00",
+    "frames": [
+      "d74bd6304f9e99902d2ed5866ff821701cc1227bcf61e7a1b6fad79543a1d95d",
+      "16b2f98c19d69f5dfb7f3a46fdc6dc36ac755abacc091e0a1b0feeaa3425a848",
+      "67736bc1a033a4cc40682396ddcbb2312b0f7ed4b6e0efbb9dbf4dc3c8705a0e",
+      "aec4ec7475107e030167c160aafa8d302abb59a590bf4865b06654a4f7e38346"
+    ],
+    "status": 200,
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://longavitas.ru/obschiy-massazh-tela",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:36.754445+00:00",
+    "frames": [],
+    "status": 200,
+    "reason": "Page.screenshot: Timeout 12000ms exceeded.",
+    "error": "TimeoutError",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://amapple.ru/",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:36.964378+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://chelzoo.ru/news/2026/02/26/izmenenie-cen-na-uslugi",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:38.114504+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  },
+  {
+    "url": "https://www.dynamitsport.ru/ledovaja-arena",
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "utc": "2026-12-20T13:37:38.219744+00:00",
+    "frames": [],
+    "reason": "Page.goto: net::ERR_CONNECTION_CLOSED",
+    "error": "Error",
+    "empty_attempts": [],
+    "review": "after quota"
+  }
+]

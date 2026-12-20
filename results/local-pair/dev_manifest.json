@@ -1,0 +1,596 @@
+[
+  {
+    "id": "dance",
+    "url": "https://d-motion.ru/",
+    "kind": "clip",
+    "note": "В таблице аренды залов край блока отсекает часть последней цифры и знак рубля у цены 250 ₽. Обрезка повторяется и в следующих строках. На ширине 433 px первые пять цен видны полностью, следующие строки частично перекрывает уведомление о cookie.",
+    "box": [
+      373,
+      369,
+      30,
+      21
+    ],
+    "repeat_box": [
+      373,
+      369,
+      30,
+      21
+    ],
+    "selector": "body>main:nth-child(2)>section:nth-child(17)>div:nth-child(1)>div:nth-child(2)>div:nth-child(14)>table:nth-child(2)>tbody:nth-child(1)>tr:nth-child(1)>td:nth-child(2)>span:nth-child(1)",
+    "locator": "Раздел «Аренда залов», правый столбец, первая цена",
+    "selector_other": null,
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "profile": "prices",
+    "bad": {
+      "width": 403,
+      "height": 800,
+      "scroll_y": 8390,
+      "sha256": "664d7b79d03426175201d513264d32376a645b831c740fe071f96c39325c02a4",
+      "utc": "2026-12-19T20:29:09.652219+00:00"
+    },
+    "good": {
+      "width": 433,
+      "height": 800,
+      "scroll_y": 8390,
+      "sha256": "69e343a6be3448d6fb2206083224a65ec958eee568e6f25fac55d81a640f597b",
+      "utc": "2026-12-19T20:29:17.003183+00:00"
+    },
+    "bad2": {
+      "width": 403,
+      "height": 800,
+      "scroll_y": 8390,
+      "sha256": "88d83927b6fa095c50427200f328e1b88b3b9819df3f9e17319bde2e6c5791f0",
+      "utc": "2026-12-19T20:29:24.195246+00:00"
+    },
+    "good2": {
+      "width": 433,
+      "height": 800,
+      "scroll_y": 8390,
+      "sha256": "87be273f53aac3d4128ad2c7fdee23f89a3853b146ab9d8e11108257e08ec024",
+      "utc": "2026-12-19T20:29:35.523368+00:00"
+    },
+    "ok": {
+      "width": 463,
+      "height": 800,
+      "scroll_y": 8390,
+      "utc": "2026-12-19T20:51:40.519980+00:00",
+      "sha256": "c01ae1955795fc1b9bccdbacc6d5ca6ca6c63f937cbfe628e003d22f416239c6"
+    }
+  },
+  {
+    "id": "paddle",
+    "url": "https://prokat-sapov.ru/",
+    "kind": "overlap",
+    "note": "Номер телефона в верхней панели перекрывает слово «АРЕНДА» в заголовке тарифа на прокат сапбордов. При ширине 550 px заголовок расположен ниже телефона.",
+    "box": [
+      138,
+      75,
+      263,
+      58
+    ],
+    "repeat_box": [
+      138,
+      75,
+      263,
+      58
+    ],
+    "selector": "body>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>h1:nth-child(1)",
+    "locator": "Верхняя строка h1 и телефон в header",
+    "selector_other": "body>header:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(2)>h3:nth-child(2)>a:nth-child(2)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "profile": "prices",
+    "bad": {
+      "width": 539,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "1fa5541fa94ee4e9c0e3014338b2f1609bc13e7a57cbfcfa4f6234041ffcaaa1",
+      "utc": "2026-12-19T20:28:58.540334+00:00"
+    },
+    "good": {
+      "width": 550,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "1b4b24b9ce4f0bcb695cc18acb260f859b650bb4acbd1122a4b85148b6ee77ad",
+      "utc": "2026-12-19T20:29:03.440643+00:00"
+    },
+    "bad2": {
+      "width": 539,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "1fa5541fa94ee4e9c0e3014338b2f1609bc13e7a57cbfcfa4f6234041ffcaaa1",
+      "utc": "2026-12-19T20:29:08.661362+00:00"
+    },
+    "good2": {
+      "width": 550,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "1b4b24b9ce4f0bcb695cc18acb260f859b650bb4acbd1122a4b85148b6ee77ad",
+      "utc": "2026-12-19T20:29:14.223924+00:00"
+    },
+    "ok": {
+      "width": 561,
+      "height": 800,
+      "scroll_y": 0,
+      "utc": "2026-12-19T20:51:33.832978+00:00",
+      "sha256": "4495c70084beffca7f96f8633547a062665d321766f415685568fec3595b2468"
+    }
+  },
+  {
+    "id": "dental",
+    "url": "https://sgagarina.ru/uslugi-i-tseny/",
+    "kind": "clip",
+    "note": "В разделе «Наши цены» справа обрезан конец слова «Профессиональная» в заголовке колонки «Профессиональная чистка/отбеливание». Для полного слова нужна ширина около 980 px.",
+    "box": [
+      643,
+      227,
+      177,
+      22
+    ],
+    "repeat_box": [
+      643,
+      227,
+      177,
+      22
+    ],
+    "selector": "body>div:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(5)>div:nth-child(1)>div:nth-child(4)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>h4:nth-child(1)",
+    "locator": "Заголовок h4 справа над тарифами",
+    "selector_other": null,
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "profile": "prices",
+    "bad": {
+      "width": 820,
+      "height": 800,
+      "scroll_y": 680,
+      "sha256": "439965f48cc9e657915ed03eb654a21a337cfbe9cd660abc2eb79eeb62b684b1",
+      "utc": "2026-12-19T20:28:58.030420+00:00"
+    },
+    "good": {
+      "width": 980,
+      "height": 800,
+      "scroll_y": 680,
+      "sha256": "067058fc9d17936d14a5ca745ed794e50cc888571712892ac5c25226dfb58990",
+      "utc": "2026-12-19T20:29:02.691976+00:00"
+    },
+    "bad2": {
+      "width": 820,
+      "height": 800,
+      "scroll_y": 680,
+      "sha256": "439965f48cc9e657915ed03eb654a21a337cfbe9cd660abc2eb79eeb62b684b1",
+      "utc": "2026-12-19T20:29:08.234780+00:00"
+    },
+    "good2": {
+      "width": 980,
+      "height": 800,
+      "scroll_y": 680,
+      "sha256": "067058fc9d17936d14a5ca745ed794e50cc888571712892ac5c25226dfb58990",
+      "utc": "2026-12-19T20:29:13.010118+00:00"
+    },
+    "ok": {
+      "width": 1140,
+      "height": 800,
+      "scroll_y": 680,
+      "utc": "2026-12-19T20:51:33.558953+00:00",
+      "sha256": "66081c028dc5024ed6ecb9b41d523cb9165f381a1a484f7bc35273f3c3350f47"
+    }
+  },
+  {
+    "id": "horse",
+    "url": "https://horse-dzr.ru/ceny/",
+    "kind": "clip",
+    "note": "У заголовка индивидуальных занятий на странице цен за границу блока выходят последние буквы слова «Индивидуальные». Обрезка повторяется в строке про прогулки.",
+    "box": [
+      86,
+      354,
+      264,
+      41
+    ],
+    "repeat_box": [
+      86,
+      354,
+      264,
+      41
+    ],
+    "selector": "body>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>section:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>h1:nth-child(2)",
+    "locator": "Первое слово второго заголовка h1",
+    "selector_other": null,
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "profile": "prices",
+    "bad": {
+      "width": 350,
+      "height": 800,
+      "scroll_y": 220,
+      "sha256": "74fa72b81706cf66cffb6b8d27cde687790949038a1588f9d82ffb9c6158422b",
+      "utc": "2026-12-19T20:29:28.484220+00:00"
+    },
+    "good": {
+      "width": 380,
+      "height": 800,
+      "scroll_y": 220,
+      "sha256": "e8449ceb560a221a2edd0ed18eadeecedac466045c5c0bfe21ffdb6f7c0c16d2",
+      "utc": "2026-12-19T20:29:36.010059+00:00"
+    },
+    "bad2": {
+      "width": 350,
+      "height": 800,
+      "scroll_y": 220,
+      "sha256": "39229d73e4d5944d3525ba0f3b097b31f16e4623c5dbc1559df051685c59bd94",
+      "utc": "2026-12-19T20:29:46.779865+00:00"
+    },
+    "good2": {
+      "width": 380,
+      "height": 800,
+      "scroll_y": 220,
+      "sha256": "e8449ceb560a221a2edd0ed18eadeecedac466045c5c0bfe21ffdb6f7c0c16d2",
+      "utc": "2026-12-19T20:29:54.967028+00:00"
+    },
+    "ok": {
+      "width": 410,
+      "height": 800,
+      "scroll_y": 220,
+      "utc": "2026-12-19T20:51:42.270905+00:00",
+      "sha256": "66e27a35367f59a1b7e28212bb007416184fee7729eff38c8a5a3c27a817bd30"
+    }
+  },
+  {
+    "id": "giftmenu",
+    "url": "https://festivalshop.ru/product-category/buketyi/",
+    "kind": "clip",
+    "note": "В горизонтальном меню каталога справа обрезано слово «Подарки». Само меню не имеет горизонтальной прокрутки.",
+    "box": [
+      1001,
+      148,
+      39,
+      16
+    ],
+    "repeat_box": [
+      1001,
+      148,
+      39,
+      16
+    ],
+    "selector": "body>div:nth-child(3)>header:nth-child(3)>nav:nth-child(2)>div:nth-child(1)>div:nth-child(1)>ul:nth-child(1)>li:nth-child(9)>a:nth-child(1)",
+    "locator": "Ссылка «Подарки» справа от «Премиум»",
+    "selector_other": null,
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "profile": "prices",
+    "bad": {
+      "width": 1040,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "d7f2579869b9396d70f55b29f499d7d2b46ad8152038657734efb38c846c101a",
+      "utc": "2026-12-19T20:29:47.139450+00:00"
+    },
+    "good": {
+      "width": 1070,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "c6493447ad7f7456c90581682a3242f56208ca939fdd67e366633667ef33c3a8",
+      "utc": "2026-12-19T20:29:54.758820+00:00"
+    },
+    "bad2": {
+      "width": 1040,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "d7f2579869b9396d70f55b29f499d7d2b46ad8152038657734efb38c846c101a",
+      "utc": "2026-12-19T20:30:01.848644+00:00"
+    },
+    "good2": {
+      "width": 1070,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "c6493447ad7f7456c90581682a3242f56208ca939fdd67e366633667ef33c3a8",
+      "utc": "2026-12-19T20:30:10.504642+00:00"
+    },
+    "ok": {
+      "width": 1100,
+      "height": 800,
+      "scroll_y": 0,
+      "utc": "2026-12-19T20:51:41.325051+00:00",
+      "sha256": "b458b188121aff7d336779a435e74a760bdb7d7175b97fdde0415d3ed59604c0"
+    }
+  },
+  {
+    "id": "repair",
+    "url": "https://prodom-vologda.ru/czeny/",
+    "kind": "overlap",
+    "note": "Кнопка «Заказать звонок» закрывает верхнюю часть заголовка «Цены». При 620 px заголовок читаем, хотя шапка всё ещё имеет необычно крупные элементы. На странице анимированные снежинки.",
+    "box": [
+      0,
+      282,
+      113,
+      39
+    ],
+    "repeat_box": [
+      0,
+      282,
+      113,
+      39
+    ],
+    "selector": "body>main:nth-child(5)>section:nth-child(1)>div:nth-child(1)>div:nth-child(1)>h1:nth-child(2)",
+    "locator": "Заголовок h1 «Цены» и кнопка обратного звонка",
+    "selector_other": "body>header:nth-child(3)>div:nth-child(1)>div:nth-child(6)>button:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "profile": "prices",
+    "bad": {
+      "width": 600,
+      "height": 800,
+      "scroll_y": 780,
+      "sha256": "b851d09b1529ff6a78b667da7a2386b2950dd7e771fd4f28b5e29e66c6e58bd9",
+      "utc": "2026-12-19T20:32:08.113524+00:00"
+    },
+    "good": {
+      "width": 620,
+      "height": 800,
+      "scroll_y": 780,
+      "sha256": "5a8d5dfcca4f147237762eb6922b68e7d647d76623474464845d23d59a06f043",
+      "utc": "2026-12-19T20:32:27.304701+00:00"
+    },
+    "bad2": {
+      "width": 600,
+      "height": 800,
+      "scroll_y": 780,
+      "sha256": "da2722a0ce8854078ef5f842a980f192b67d2a9d479f881f27ecabd37a36514a",
+      "utc": "2026-12-19T20:32:16.607926+00:00"
+    },
+    "good2": {
+      "width": 620,
+      "height": 800,
+      "scroll_y": 780,
+      "sha256": "fec07adfaa4ffac787115d0309d33515485973859d6d73b27e06f3b408136a41",
+      "utc": "2026-12-19T20:32:31.501797+00:00"
+    },
+    "ok": {
+      "width": 640,
+      "height": 800,
+      "scroll_y": 780,
+      "utc": "2026-12-19T20:51:44.636101+00:00",
+      "sha256": "564b78bc93c5a19888799812b2dd59f08b1f73bb153ce5ebc36990b2c8c8cc65"
+    }
+  },
+  {
+    "id": "garden",
+    "url": "https://www.green-dvorik.ru/catalog/seedlings/sazhency-yabloni/",
+    "kind": "overlap",
+    "note": "Кнопка «Меню» перекрывает строку «ДЕРЕВЬЯ-КРУПНОМЕРЫ» в шапке каталога питомника. При 769 px надпись свободна, меню вынесено ниже.",
+    "box": [
+      274,
+      32,
+      205,
+      25
+    ],
+    "repeat_box": [
+      274,
+      32,
+      205,
+      25
+    ],
+    "selector": "body>div:nth-child(6)>header:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>a:nth-child(1)",
+    "locator": "Шапка, вторая строка названия и кнопка «Меню»",
+    "selector_other": "body>div:nth-child(6)>header:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(3)>div:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "profile": "prices",
+    "bad": {
+      "width": 768,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "80de2cbcf6d72065d4b6f38a64e7f1763e59b086f9b295c6a4e42ee05e387e0c",
+      "utc": "2026-12-19T20:29:55.045998+00:00"
+    },
+    "good": {
+      "width": 769,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "5f2320c15e48994229e0402d456a8aaab056bdba10dbe8d3477986786555eaed",
+      "utc": "2026-12-19T20:31:00.042136+00:00"
+    },
+    "bad2": {
+      "width": 768,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "80de2cbcf6d72065d4b6f38a64e7f1763e59b086f9b295c6a4e42ee05e387e0c",
+      "utc": "2026-12-19T20:31:44.894564+00:00"
+    },
+    "good2": {
+      "width": 769,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "2912079ec95e63ab208d3532a2b1ee494ba7ff254137ab0d3f1782cf8957ce04",
+      "utc": "2026-12-19T20:32:31.542316+00:00"
+    },
+    "ok": {
+      "width": 770,
+      "height": 800,
+      "scroll_y": 0,
+      "utc": "2026-12-19T20:52:04.143070+00:00",
+      "sha256": "2dce3935c53a7a8ecd5ff073004db046fbe3fc5462d0cfc243343410f05bd584"
+    }
+  },
+  {
+    "id": "public_perm",
+    "url": "https://edueias.iro.perm.ru/org/1370",
+    "kind": "overlap",
+    "note": "В разделе банковских реквизитов детской школы искусств первая цифра номера счёта наложена на окончание слова «Корреспондентский».",
+    "box": [
+      34,
+      583,
+      310,
+      40
+    ],
+    "repeat_box": [
+      34,
+      583,
+      310,
+      40
+    ],
+    "selector": ".col-xs-3, .col-xs-9 в строке «Корреспондентский счёт»",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "profile": "public",
+    "bad": {
+      "width": 570,
+      "height": 900,
+      "scroll_y": 860,
+      "sha256": "3338c5341c413c9048c6b2f3ac3408278ec70917c0730e0247633f4ca87b9289",
+      "utc": "2026-12-19T20:32:21.392357+00:00"
+    },
+    "good": {
+      "width": 610,
+      "height": 900,
+      "scroll_y": 860,
+      "sha256": "28298186abcac98cb5015f00cfc43ffba48684f13d0d71c28b30c6d13d3de132",
+      "utc": "2026-12-19T20:32:21.392885+00:00"
+    },
+    "bad2": {
+      "width": 570,
+      "height": 900,
+      "scroll_y": 860,
+      "sha256": "3338c5341c413c9048c6b2f3ac3408278ec70917c0730e0247633f4ca87b9289",
+      "utc": "2026-12-19T20:32:26.265664+00:00"
+    },
+    "good2": {
+      "width": 610,
+      "height": 900,
+      "scroll_y": 860,
+      "sha256": "28298186abcac98cb5015f00cfc43ffba48684f13d0d71c28b30c6d13d3de132",
+      "utc": "2026-12-19T20:32:31.894518+00:00"
+    },
+    "ok": {
+      "width": 650,
+      "height": 900,
+      "scroll_y": 860,
+      "utc": "2026-12-19T20:51:48.965918+00:00",
+      "sha256": "ccb1b9cdf2197adbd4973e1c51e87b68db0c333014f318cf821e4f9e23924891"
+    }
+  },
+  {
+    "id": "public_phil",
+    "url": "https://www.philharmonia.spb.ru/",
+    "kind": "clip",
+    "note": "Справа в третьей строке основного текста после «но» обрезана часть слова «это». Горизонтальная прокрутка отсутствует.",
+    "box": [
+      64,
+      714,
+      969,
+      19
+    ],
+    "repeat_box": [
+      64,
+      714,
+      969,
+      19
+    ],
+    "selector": "div._text в диалоге согласия на использование cookies",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "profile": "public",
+    "bad": {
+      "width": 1033,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "0b67b2de9991e878ca3ddfb5c1e7da12e81b009b704093067bdcd93310919591",
+      "utc": "2026-12-19T20:32:40.322237+00:00"
+    },
+    "good": {
+      "width": 1050,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "03e46707afdd919caccc2c383dd9e06d29f2c4dd36665b4afdaafde4c6c4ae8b",
+      "utc": "2026-12-19T20:32:40.322687+00:00"
+    },
+    "bad2": {
+      "width": 1033,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "9e62db77e5af245aa5d39bf4657a11e9df260e5650269ef93c686d679db3a752",
+      "utc": "2026-12-19T20:33:01.838899+00:00"
+    },
+    "good2": {
+      "width": 1050,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "1b88ed3b567c4d7f3d3ca38e3bcbe76e016a9437553d04f12e4255f7636dde13",
+      "utc": "2026-12-19T20:33:18.802101+00:00"
+    },
+    "ok": {
+      "width": 1067,
+      "height": 900,
+      "scroll_y": 0,
+      "utc": "2026-12-19T20:51:59.086473+00:00",
+      "sha256": "005352b5884ab4c5f5f35a14b001848eb41a7031d1c153e1f3fc48ea2187e928"
+    }
+  },
+  {
+    "id": "public_books",
+    "url": "https://www.libvrn.ru/",
+    "kind": "clip",
+    "note": "У первой полностью видимой карточки в разделе «Проекты» правая граница отсекает окончания слов «ЛИТЕРАТУРНЫЙ» и «СТУКАЛИНСКИЕ». При увеличении ширины видны обе надписи целиком.",
+    "box": [
+      117,
+      260,
+      126,
+      16
+    ],
+    "repeat_box": [
+      117,
+      260,
+      126,
+      16
+    ],
+    "selector": "«Проекты», первая карточка «Литературный фестиваль „Стукалинские чтения“»",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "profile": "public",
+    "bad": {
+      "width": 375,
+      "height": 900,
+      "scroll_y": 1350,
+      "sha256": "9ff6866ce3869206e71f9d93dc46c79e3a3e8abbaee9e2834df74bb4d727dfd0",
+      "utc": "2026-12-19T20:33:11.636651+00:00"
+    },
+    "good": {
+      "width": 420,
+      "height": 900,
+      "scroll_y": 1350,
+      "sha256": "6c3a75609d4afd2dbd2cabd3993f719b3e4b282a6c872c9bc52fa16047a08641",
+      "utc": "2026-12-19T20:33:11.637124+00:00"
+    },
+    "bad2": {
+      "width": 375,
+      "height": 900,
+      "scroll_y": 1350,
+      "sha256": "9ff6866ce3869206e71f9d93dc46c79e3a3e8abbaee9e2834df74bb4d727dfd0",
+      "utc": "2026-12-19T20:33:11.637506+00:00"
+    },
+    "good2": {
+      "width": 420,
+      "height": 900,
+      "scroll_y": 1350,
+      "sha256": "6c3a75609d4afd2dbd2cabd3993f719b3e4b282a6c872c9bc52fa16047a08641",
+      "utc": "2026-12-19T20:33:34.924424+00:00"
+    },
+    "ok": {
+      "width": 465,
+      "height": 900,
+      "scroll_y": 1350,
+      "utc": "2026-12-19T20:52:07.620110+00:00",
+      "sha256": "c1f9225cb369f56d771558a73059179486ba2c0c8e69aa6df9735fef9f6c6ca9"
+    }
+  }
+]

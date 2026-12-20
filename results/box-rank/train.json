@@ -1,0 +1,50 @@
+{
+  "code": {
+    "commit": "35c976acf827c63f1b88108b00d8346c36d52bba",
+    "dirty": false
+  },
+  "start": "2026-12-19T21:43:36.030662+00:00",
+  "finish": "2026-12-19T21:43:41.929208+00:00",
+  "sources": {
+    "scripts/box_rank.py": "c25e55ced5fcf180a9667975a82d49fa33ef9e7520e687e6acb6a202bd07c17e",
+    "scripts/box_rank_dev.py": "4e210923352b8ad355ff0e27cc7bd4d7b177290f5b72e57ac2549dc071e396a4",
+    "scripts/box_rank_train.py": "835b3fba6f190358b537a20e1b84c85aee4bf0213c0d959ccfd065e5d8a18033",
+    "scripts/local_pair_rank.py": "1d43e0024e696fedd71c90e2adeeadb24f84199253956f8c2b371ae519926042",
+    "scripts/ru_score.py": "b8229a9ca0bb9c0e158e5cbd259e165e2d1f7d31d075d4921f7b3db3015c477f",
+    "experiments/box-rank/README.md": "53f422ae9d78ca03a6ebbb387047392609524f5a2201d16efa292a0fda9e7212",
+    "results/box-rank/development.json": "8a8812173873d7c52c100029aa768d0f16304c43eac8a33a2ef8a69dac42dc94",
+    "results/local-pair/controls.json": "a1f8fde4a0322a9b2196df3c21dda7b7cb4654fdbbda99881ef45c60f3bda795",
+    "results/local-pair/dev_manifest.json": "c27746fd5946c1ee07f8c915d04a209f3b47e728a2bd526cd5acadadd80e6953",
+    "results/local-pair/dev_evidence.json": "59a481fdd17ec6fa44a33c997bb1fe96eafded7b126c0c8ccb8800f2f7c34c0c",
+    "results/local-pair/manifest.json": "fd9cab64d63da0adb7121969044fd1269a60b5c1fac1ae89197587e0c40ef14d",
+    "results/local-pair/evidence.json": "2aed133ce38ded56497b5fc489e91cb37130c1884602dbba228478c8e4fb9974",
+    "results/local-confirm/manifest.json": "d9741388766cf417eb1e4c51e28865ca5c9fe1958e1015effb9bedb372ad1257",
+    "results/local-confirm/evidence.json": "494e35fcf7f9fc036c2b542c4c9aa9df7841acaea7fc0695d190428efd4559da"
+  },
+  "model": "4c4123bdda648b40a8f62a8e9ff9fc71cd81d114d8c6fd90cd517256ec4ba16e",
+  "folds": "55d53e70eaaeb682669c91ef8e457368cd446144370cebcaa033e6447a2f5fad",
+  "environment": {
+    "python": "3.12.15",
+    "platform": "macOS-26.7.1-arm64-arm-64bit",
+    "cpu": "Apple M5",
+    "numpy": "2.5.4",
+    "threads": 1
+  },
+  "settings": {
+    "seed": null,
+    "initialization": "zeros",
+    "order": "manifest",
+    "optimizer": "Newton with backtracking",
+    "dtype": "float64",
+    "penalties": [
+      0.002,
+      0.01,
+      0.05,
+      0.25
+    ],
+    "positive": 0.5,
+    "rival": 0.3,
+    "control": "ok to good",
+    "split": "leave one site out"
+  }
+}

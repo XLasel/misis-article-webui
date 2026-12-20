@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1008" height="284" viewBox="0 0 1008 284">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="300" y="27" text-anchor="middle" font-family="Times New Roman" font-size="23" font-weight="bold" fill="#242321">Видимая часть элемента</text>
+<path d="M125 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
+<text x="125" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,38</text>
+<path d="M195 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
+<text x="195" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,40</text>
+<path d="M265 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
+<text x="265" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,42</text>
+<path d="M335 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
+<text x="335" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,44</text>
+<path d="M405 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
+<text x="405" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,46</text>
+<path d="M475 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
+<text x="475" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,48</text>
+<text x="98" y="78" text-anchor="end" font-family="Times New Roman" font-size="21" font-weight="normal" fill="#242321">Запуск 0</text>
+<path d="M431.9072288335005 71H277.0313443925486" stroke="#5e5a56" stroke-width="2"/>
+<circle cx="431.9072288335005" cy="71" r="7" stroke="#242321" stroke-width="3" fill="#ffffff"/>
+<rect x="269.0313443925486" y="63" width="16" height="16" fill="#792f3d"/>
+<text x="98" y="132" text-anchor="end" font-family="Times New Roman" font-size="21" font-weight="normal" fill="#242321">Запуск 1</text>
+<path d="M351.194216887791 125H135.83849146408306" stroke="#5e5a56" stroke-width="2"/>
+<circle cx="351.194216887791" cy="125" r="7" stroke="#242321" stroke-width="3" fill="#ffffff"/>
+<rect x="127.83849146408306" y="117" width="16" height="16" fill="#792f3d"/>
+<text x="98" y="186" text-anchor="end" font-family="Times New Roman" font-size="21" font-weight="normal" fill="#242321">Запуск 2</text>
+<path d="M391.7020464767447 179H283.23640956811016" stroke="#5e5a56" stroke-width="2"/>
+<circle cx="391.7020464767447" cy="179" r="7" stroke="#242321" stroke-width="3" fill="#ffffff"/>
+<rect x="275.23640956811016" y="171" width="16" height="16" fill="#792f3d"/>
+<text x="795" y="27" text-anchor="middle" font-family="Times New Roman" font-size="23" font-weight="bold" fill="#242321">Весь элемент</text>
+<path d="M620 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
+<text x="620" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,38</text>
+<path d="M690 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
+<text x="690" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,40</text>
+<path d="M760 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
+<text x="760" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,42</text>
+<path d="M830 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
+<text x="830" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,44</text>
+<path d="M900 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
+<text x="900" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,46</text>
+<path d="M970 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
+<text x="970" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,48</text>
+<text x="593" y="78" text-anchor="end" font-family="Times New Roman" font-size="21" font-weight="normal" fill="#242321">Запуск 0</text>
+<path d="M758.1466771733205 71H914.2400893657094" stroke="#5e5a56" stroke-width="2"/>
+<circle cx="758.1466771733205" cy="71" r="7" stroke="#242321" stroke-width="3" fill="#ffffff"/>
+<rect x="906.2400893657094" y="63" width="16" height="16" fill="#792f3d"/>
+<text x="593" y="132" text-anchor="end" font-family="Times New Roman" font-size="21" font-weight="normal" fill="#242321">Запуск 1</text>
+<path d="M683.1070414202999 125H765.9512870938258" stroke="#5e5a56" stroke-width="2"/>
+<circle cx="683.1070414202999" cy="125" r="7" stroke="#242321" stroke-width="3" fill="#ffffff"/>
+<rect x="757.9512870938258" y="117" width="16" height="16" fill="#792f3d"/>
+<text x="593" y="186" text-anchor="end" font-family="Times New Roman" font-size="21" font-weight="normal" fill="#242321">Запуск 2</text>
+<path d="M732.7359896011892 179H922.9742416753743" stroke="#5e5a56" stroke-width="2"/>
+<circle cx="732.7359896011892" cy="179" r="7" stroke="#242321" stroke-width="3" fill="#ffffff"/>
+<rect x="914.9742416753743" y="171" width="16" height="16" fill="#792f3d"/>
+<text x="14" y="270" text-anchor="start" font-family="Times New Roman" font-size="21" font-weight="normal" fill="#242321">mAP50–95</text>
+<circle cx="253" cy="263" r="7" stroke="#242321" stroke-width="3" fill="#ffffff"/>
+<text x="275" y="270" text-anchor="start" font-family="Times New Roman" font-size="21" font-weight="normal" fill="#242321">Обучение на версии 2.1</text>
+<rect x="566" y="255" width="16" height="16" fill="#792f3d"/>
+<text x="596" y="270" text-anchor="start" font-family="Times New Roman" font-size="21" font-weight="normal" fill="#242321">Обучение на версии 2.2</text>
+</svg>

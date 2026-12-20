@@ -1,0 +1,1901 @@
+{
+  "learned": {
+    "search": [
+      {
+        "reg": 0.002,
+        "rows": [
+          {
+            "id": "dance",
+            "positive": 10.46031298,
+            "correct": false,
+            "negative": 7.14724612
+          },
+          {
+            "id": "paddle",
+            "positive": 8.59170237,
+            "correct": true,
+            "negative": 7.30800233
+          },
+          {
+            "id": "dental",
+            "positive": 11.83888119,
+            "correct": true,
+            "negative": 9.23232749
+          },
+          {
+            "id": "horse",
+            "positive": 11.5665717,
+            "correct": true,
+            "negative": 7.04459065
+          },
+          {
+            "id": "giftmenu",
+            "positive": 10.57861094,
+            "correct": true,
+            "negative": 7.65897243
+          },
+          {
+            "id": "repair",
+            "positive": 3.77447746,
+            "correct": false,
+            "negative": 2.04884961
+          },
+          {
+            "id": "garden",
+            "positive": 7.32043882,
+            "correct": true,
+            "negative": 6.02226154
+          },
+          {
+            "id": "public_perm",
+            "positive": 6.9785918,
+            "correct": false,
+            "negative": 8.22558013
+          },
+          {
+            "id": "public_phil",
+            "positive": 6.74547856,
+            "correct": true,
+            "negative": 5.0174898
+          },
+          {
+            "id": "public_books",
+            "positive": 6.18185914,
+            "correct": false,
+            "negative": 9.2602271
+          },
+          {
+            "id": "pub_finance",
+            "positive": 14.36425292,
+            "correct": true,
+            "negative": 13.27316113
+          },
+          {
+            "id": "pub_news",
+            "positive": 6.46822726,
+            "correct": false,
+            "negative": 6.362087
+          },
+          {
+            "id": "pub_music",
+            "positive": 10.49396205,
+            "correct": false,
+            "negative": 11.39136094
+          },
+          {
+            "id": "pub_tbook",
+            "positive": 10.0921743,
+            "correct": false,
+            "negative": 6.85208617
+          },
+          {
+            "id": "pub_edu",
+            "positive": 8.49822208,
+            "correct": true,
+            "negative": 6.05798758
+          },
+          {
+            "id": "svc_clean",
+            "positive": 11.8180836,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "svc_atelier",
+            "positive": 7.07282527,
+            "correct": true,
+            "negative": 4.26201879
+          },
+          {
+            "id": "svc_studio",
+            "positive": 9.62669935,
+            "correct": true,
+            "negative": 9.38336658
+          },
+          {
+            "id": "svc_cards",
+            "positive": 10.89747177,
+            "correct": true,
+            "negative": 6.7764904
+          },
+          {
+            "id": "svc_photo",
+            "positive": 11.04948192,
+            "correct": true,
+            "negative": 7.25182843
+          },
+          {
+            "id": "svc_trees",
+            "positive": 10.02203847,
+            "correct": false,
+            "negative": 7.03038344
+          },
+          {
+            "id": "svc_promo",
+            "positive": 9.68744998,
+            "correct": false,
+            "negative": 6.91471969
+          },
+          {
+            "id": "car_garage",
+            "positive": 6.2385249,
+            "correct": false,
+            "negative": 11.75399708
+          },
+          {
+            "id": "car_office",
+            "positive": 6.71661994,
+            "correct": false,
+            "negative": 1.96794983
+          },
+          {
+            "id": "car_arena",
+            "positive": 7.33611793,
+            "correct": false,
+            "negative": null
+          },
+          {
+            "id": "car_bus",
+            "positive": 8.94166914,
+            "correct": false,
+            "negative": 8.45982712
+          },
+          {
+            "id": "car_lab",
+            "positive": 9.24356893,
+            "correct": true,
+            "negative": 7.89086691
+          },
+          {
+            "id": "car_vet",
+            "positive": 6.2542073,
+            "correct": false,
+            "negative": 5.39720671
+          },
+          {
+            "id": "sp_faculty",
+            "positive": 9.22083468,
+            "correct": true,
+            "negative": 9.15064065
+          },
+          {
+            "id": "sp_plan",
+            "positive": 11.84347466,
+            "correct": true,
+            "negative": 10.68667805
+          },
+          {
+            "id": "sp_library",
+            "positive": 8.79156636,
+            "correct": false,
+            "negative": 8.77722183
+          },
+          {
+            "id": "sp_tariff",
+            "positive": 9.25091558,
+            "correct": true,
+            "negative": 7.07873441
+          },
+          {
+            "id": "sp_rink",
+            "positive": 11.32772899,
+            "correct": false,
+            "negative": 8.64228068
+          }
+        ],
+        "threshold": 8.49822208,
+        "hit": 14,
+        "aligned": 9,
+        "control": 10,
+        "signal": 22
+      },
+      {
+        "reg": 0.01,
+        "rows": [
+          {
+            "id": "dance",
+            "positive": 8.69108003,
+            "correct": false,
+            "negative": 6.53713008
+          },
+          {
+            "id": "paddle",
+            "positive": 7.41978786,
+            "correct": true,
+            "negative": 6.02351738
+          },
+          {
+            "id": "dental",
+            "positive": 9.86376495,
+            "correct": true,
+            "negative": 6.97506418
+          },
+          {
+            "id": "horse",
+            "positive": 9.78611892,
+            "correct": true,
+            "negative": 6.48509298
+          },
+          {
+            "id": "giftmenu",
+            "positive": 8.36859049,
+            "correct": true,
+            "negative": 6.32927321
+          },
+          {
+            "id": "repair",
+            "positive": 3.04127646,
+            "correct": false,
+            "negative": 1.97408507
+          },
+          {
+            "id": "garden",
+            "positive": 5.60303548,
+            "correct": true,
+            "negative": 4.84233755
+          },
+          {
+            "id": "public_perm",
+            "positive": 5.4789359,
+            "correct": false,
+            "negative": 6.44660627
+          },
+          {
+            "id": "public_phil",
+            "positive": 5.86610589,
+            "correct": true,
+            "negative": 4.24264821
+          },
+          {
+            "id": "public_books",
+            "positive": 5.10098663,
+            "correct": false,
+            "negative": 8.57069296
+          },
+          {
+            "id": "pub_finance",
+            "positive": 11.25566432,
+            "correct": false,
+            "negative": 10.32573205
+          },
+          {
+            "id": "pub_news",
+            "positive": 5.26987459,
+            "correct": false,
+            "negative": 5.34000269
+          },
+          {
+            "id": "pub_music",
+            "positive": 8.67890599,
+            "correct": false,
+            "negative": 9.22685155
+          },
+          {
+            "id": "pub_tbook",
+            "positive": 7.4193226,
+            "correct": false,
+            "negative": 4.84322134
+          },
+          {
+            "id": "pub_edu",
+            "positive": 7.06416714,
+            "correct": true,
+            "negative": 4.49787834
+          },
+          {
+            "id": "svc_clean",
+            "positive": 8.78091298,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "svc_atelier",
+            "positive": 5.5781448,
+            "correct": true,
+            "negative": 3.4739291
+          },
+          {
+            "id": "svc_studio",
+            "positive": 6.64803434,
+            "correct": true,
+            "negative": 7.24922118
+          },
+          {
+            "id": "svc_cards",
+            "positive": 9.3466299,
+            "correct": false,
+            "negative": 5.09367483
+          },
+          {
+            "id": "svc_photo",
+            "positive": 9.61973715,
+            "correct": true,
+            "negative": 6.2452875
+          },
+          {
+            "id": "svc_trees",
+            "positive": 7.80084862,
+            "correct": false,
+            "negative": 5.47280509
+          },
+          {
+            "id": "svc_promo",
+            "positive": 7.51662095,
+            "correct": false,
+            "negative": 5.95823105
+          },
+          {
+            "id": "car_garage",
+            "positive": 4.39953797,
+            "correct": true,
+            "negative": 9.25494579
+          },
+          {
+            "id": "car_office",
+            "positive": 5.38298907,
+            "correct": false,
+            "negative": 1.55834001
+          },
+          {
+            "id": "car_arena",
+            "positive": 5.63004299,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "car_bus",
+            "positive": 7.28887148,
+            "correct": false,
+            "negative": 6.39540443
+          },
+          {
+            "id": "car_lab",
+            "positive": 7.6960288,
+            "correct": true,
+            "negative": 6.17279177
+          },
+          {
+            "id": "car_vet",
+            "positive": 4.89784293,
+            "correct": false,
+            "negative": 3.97327948
+          },
+          {
+            "id": "sp_faculty",
+            "positive": 6.93508451,
+            "correct": true,
+            "negative": 7.2726849
+          },
+          {
+            "id": "sp_plan",
+            "positive": 10.2589984,
+            "correct": true,
+            "negative": 8.40116589
+          },
+          {
+            "id": "sp_library",
+            "positive": 7.30539652,
+            "correct": false,
+            "negative": 6.54216343
+          },
+          {
+            "id": "sp_tariff",
+            "positive": 6.7829827,
+            "correct": true,
+            "negative": 5.6076684
+          },
+          {
+            "id": "sp_rink",
+            "positive": 7.72986199,
+            "correct": false,
+            "negative": 6.43583378
+          }
+        ],
+        "threshold": 6.64803434,
+        "hit": 12,
+        "aligned": 8,
+        "control": 8,
+        "signal": 22
+      },
+      {
+        "reg": 0.05,
+        "rows": [
+          {
+            "id": "dance",
+            "positive": 6.78960209,
+            "correct": false,
+            "negative": 5.04685017
+          },
+          {
+            "id": "paddle",
+            "positive": 5.52993237,
+            "correct": true,
+            "negative": 4.091904
+          },
+          {
+            "id": "dental",
+            "positive": 7.71487642,
+            "correct": true,
+            "negative": 4.74558771
+          },
+          {
+            "id": "horse",
+            "positive": 7.52159611,
+            "correct": true,
+            "negative": 5.20768501
+          },
+          {
+            "id": "giftmenu",
+            "positive": 6.20516514,
+            "correct": true,
+            "negative": 4.65513757
+          },
+          {
+            "id": "repair",
+            "positive": 2.15803664,
+            "correct": false,
+            "negative": 1.52530352
+          },
+          {
+            "id": "garden",
+            "positive": 3.73379512,
+            "correct": true,
+            "negative": 3.77886319
+          },
+          {
+            "id": "public_perm",
+            "positive": 3.99777146,
+            "correct": false,
+            "negative": 4.49480781
+          },
+          {
+            "id": "public_phil",
+            "positive": 4.87943537,
+            "correct": true,
+            "negative": 3.26962555
+          },
+          {
+            "id": "public_books",
+            "positive": 4.31425112,
+            "correct": false,
+            "negative": 6.91877042
+          },
+          {
+            "id": "pub_finance",
+            "positive": 8.08039687,
+            "correct": false,
+            "negative": 7.42685979
+          },
+          {
+            "id": "pub_news",
+            "positive": 3.97476467,
+            "correct": false,
+            "negative": 4.09139833
+          },
+          {
+            "id": "pub_music",
+            "positive": 6.79943838,
+            "correct": false,
+            "negative": 7.17805128
+          },
+          {
+            "id": "pub_tbook",
+            "positive": 5.13720389,
+            "correct": true,
+            "negative": 3.30204328
+          },
+          {
+            "id": "pub_edu",
+            "positive": 5.22759486,
+            "correct": true,
+            "negative": 3.05958996
+          },
+          {
+            "id": "svc_clean",
+            "positive": 5.26989965,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "svc_atelier",
+            "positive": 4.3007741,
+            "correct": false,
+            "negative": 2.52005142
+          },
+          {
+            "id": "svc_studio",
+            "positive": 4.91550811,
+            "correct": false,
+            "negative": 5.56806168
+          },
+          {
+            "id": "svc_cards",
+            "positive": 7.48059479,
+            "correct": false,
+            "negative": 3.6736694
+          },
+          {
+            "id": "svc_photo",
+            "positive": 7.46251716,
+            "correct": true,
+            "negative": 4.65112301
+          },
+          {
+            "id": "svc_trees",
+            "positive": 6.04655349,
+            "correct": false,
+            "negative": 4.31684735
+          },
+          {
+            "id": "svc_promo",
+            "positive": 5.46891428,
+            "correct": false,
+            "negative": 4.6542528
+          },
+          {
+            "id": "car_garage",
+            "positive": 3.45229071,
+            "correct": true,
+            "negative": 6.78329993
+          },
+          {
+            "id": "car_office",
+            "positive": 3.67925527,
+            "correct": false,
+            "negative": 1.32542633
+          },
+          {
+            "id": "car_arena",
+            "positive": 4.61937336,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "car_bus",
+            "positive": 5.27930133,
+            "correct": false,
+            "negative": 4.07556015
+          },
+          {
+            "id": "car_lab",
+            "positive": 6.38523794,
+            "correct": true,
+            "negative": 4.72386286
+          },
+          {
+            "id": "car_vet",
+            "positive": 3.55819966,
+            "correct": false,
+            "negative": 2.56559792
+          },
+          {
+            "id": "sp_faculty",
+            "positive": 4.96153413,
+            "correct": true,
+            "negative": 6.16626256
+          },
+          {
+            "id": "sp_plan",
+            "positive": 7.91033923,
+            "correct": true,
+            "negative": 5.83721714
+          },
+          {
+            "id": "sp_library",
+            "positive": 5.80757266,
+            "correct": false,
+            "negative": 4.82269307
+          },
+          {
+            "id": "sp_tariff",
+            "positive": 4.8122938,
+            "correct": true,
+            "negative": 4.74749029
+          },
+          {
+            "id": "sp_rink",
+            "positive": 5.11813247,
+            "correct": false,
+            "negative": 4.59294933
+          }
+        ],
+        "threshold": 4.8122938,
+        "hit": 13,
+        "aligned": 10,
+        "control": 10,
+        "signal": 23
+      },
+      {
+        "reg": 0.25,
+        "rows": [
+          {
+            "id": "dance",
+            "positive": 4.35127911,
+            "correct": false,
+            "negative": 2.97042023
+          },
+          {
+            "id": "paddle",
+            "positive": 3.11067833,
+            "correct": true,
+            "negative": 2.14976734
+          },
+          {
+            "id": "dental",
+            "positive": 5.00405587,
+            "correct": true,
+            "negative": 3.3163203
+          },
+          {
+            "id": "horse",
+            "positive": 4.94676003,
+            "correct": false,
+            "negative": 3.17759666
+          },
+          {
+            "id": "giftmenu",
+            "positive": 4.1288937,
+            "correct": true,
+            "negative": 2.70987461
+          },
+          {
+            "id": "repair",
+            "positive": 1.21912252,
+            "correct": false,
+            "negative": 0.86011457
+          },
+          {
+            "id": "garden",
+            "positive": 1.85401274,
+            "correct": false,
+            "negative": 2.43923877
+          },
+          {
+            "id": "public_perm",
+            "positive": 2.33676326,
+            "correct": false,
+            "negative": 2.68083116
+          },
+          {
+            "id": "public_phil",
+            "positive": 3.30747279,
+            "correct": true,
+            "negative": 1.87221594
+          },
+          {
+            "id": "public_books",
+            "positive": 2.9726339,
+            "correct": false,
+            "negative": 4.52430568
+          },
+          {
+            "id": "pub_finance",
+            "positive": 5.04721802,
+            "correct": false,
+            "negative": 4.74815752
+          },
+          {
+            "id": "pub_news",
+            "positive": 2.23316746,
+            "correct": false,
+            "negative": 2.52868839
+          },
+          {
+            "id": "pub_music",
+            "positive": 4.36332739,
+            "correct": false,
+            "negative": 4.66428484
+          },
+          {
+            "id": "pub_tbook",
+            "positive": 3.04771348,
+            "correct": true,
+            "negative": 1.78805705
+          },
+          {
+            "id": "pub_edu",
+            "positive": 3.29295171,
+            "correct": true,
+            "negative": 1.87656896
+          },
+          {
+            "id": "svc_clean",
+            "positive": 2.37021123,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "svc_atelier",
+            "positive": 2.90006951,
+            "correct": false,
+            "negative": 1.34657143
+          },
+          {
+            "id": "svc_studio",
+            "positive": 3.44489336,
+            "correct": false,
+            "negative": 3.65405903
+          },
+          {
+            "id": "svc_cards",
+            "positive": 4.91415594,
+            "correct": false,
+            "negative": 2.34781688
+          },
+          {
+            "id": "svc_photo",
+            "positive": 4.70262438,
+            "correct": true,
+            "negative": 2.66431106
+          },
+          {
+            "id": "svc_trees",
+            "positive": 4.1664017,
+            "correct": false,
+            "negative": 2.94948389
+          },
+          {
+            "id": "svc_promo",
+            "positive": 3.50707581,
+            "correct": false,
+            "negative": 2.9238462
+          },
+          {
+            "id": "car_garage",
+            "positive": 2.32091147,
+            "correct": true,
+            "negative": 4.44133917
+          },
+          {
+            "id": "car_office",
+            "positive": 2.22931216,
+            "correct": false,
+            "negative": 0.84781993
+          },
+          {
+            "id": "car_arena",
+            "positive": 3.01908762,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "car_bus",
+            "positive": 3.10359096,
+            "correct": false,
+            "negative": 2.06782853
+          },
+          {
+            "id": "car_lab",
+            "positive": 4.52748611,
+            "correct": true,
+            "negative": 3.43958264
+          },
+          {
+            "id": "car_vet",
+            "positive": 2.0455949,
+            "correct": false,
+            "negative": 1.34614292
+          },
+          {
+            "id": "sp_faculty",
+            "positive": 3.23149379,
+            "correct": true,
+            "negative": 4.40196718
+          },
+          {
+            "id": "sp_plan",
+            "positive": 5.01959597,
+            "correct": true,
+            "negative": 3.43508395
+          },
+          {
+            "id": "sp_library",
+            "positive": 3.92332317,
+            "correct": false,
+            "negative": 3.38715445
+          },
+          {
+            "id": "sp_tariff",
+            "positive": 3.14861377,
+            "correct": true,
+            "negative": 3.49586475
+          },
+          {
+            "id": "sp_rink",
+            "positive": 3.09610727,
+            "correct": false,
+            "negative": 2.86808016
+          }
+        ],
+        "threshold": 3.01908762,
+        "hit": 12,
+        "aligned": 7,
+        "control": 12,
+        "signal": 23
+      }
+    ],
+    "counts": {
+      "sites": 30,
+      "proposals": 869,
+      "matches": 52,
+      "alternatives": 732,
+      "controls": 698
+    }
+  },
+  "light": {
+    "search": [
+      {
+        "reg": 0.002,
+        "rows": [
+          {
+            "id": "dance",
+            "positive": 11.36798616,
+            "correct": false,
+            "negative": 7.92581227
+          },
+          {
+            "id": "paddle",
+            "positive": 10.40619293,
+            "correct": true,
+            "negative": 8.20277196
+          },
+          {
+            "id": "dental",
+            "positive": 12.43956402,
+            "correct": true,
+            "negative": 9.97028777
+          },
+          {
+            "id": "horse",
+            "positive": 12.6936494,
+            "correct": true,
+            "negative": 8.31576232
+          },
+          {
+            "id": "giftmenu",
+            "positive": 11.39194077,
+            "correct": true,
+            "negative": 8.16599179
+          },
+          {
+            "id": "repair",
+            "positive": 4.13119813,
+            "correct": false,
+            "negative": 2.73893786
+          },
+          {
+            "id": "garden",
+            "positive": 7.08203701,
+            "correct": true,
+            "negative": 6.16320911
+          },
+          {
+            "id": "public_perm",
+            "positive": 7.56770625,
+            "correct": false,
+            "negative": 8.81918674
+          },
+          {
+            "id": "public_phil",
+            "positive": 6.25346227,
+            "correct": true,
+            "negative": 5.79720209
+          },
+          {
+            "id": "public_books",
+            "positive": 7.02847773,
+            "correct": false,
+            "negative": 9.9218466
+          },
+          {
+            "id": "pub_finance",
+            "positive": 14.34001166,
+            "correct": false,
+            "negative": 13.79156828
+          },
+          {
+            "id": "pub_news",
+            "positive": 7.13374406,
+            "correct": false,
+            "negative": 6.9308161
+          },
+          {
+            "id": "pub_music",
+            "positive": 11.01262962,
+            "correct": false,
+            "negative": 11.86529206
+          },
+          {
+            "id": "pub_tbook",
+            "positive": 9.07034913,
+            "correct": true,
+            "negative": 7.07763564
+          },
+          {
+            "id": "pub_edu",
+            "positive": 9.905734,
+            "correct": true,
+            "negative": 6.91458789
+          },
+          {
+            "id": "svc_clean",
+            "positive": 10.63952483,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "svc_atelier",
+            "positive": 7.63091564,
+            "correct": true,
+            "negative": 4.78634521
+          },
+          {
+            "id": "svc_studio",
+            "positive": 10.14209994,
+            "correct": true,
+            "negative": 10.15899884
+          },
+          {
+            "id": "svc_cards",
+            "positive": 11.87657208,
+            "correct": true,
+            "negative": 7.55385739
+          },
+          {
+            "id": "svc_photo",
+            "positive": 12.41841889,
+            "correct": true,
+            "negative": 8.45757583
+          },
+          {
+            "id": "svc_trees",
+            "positive": 10.8778573,
+            "correct": false,
+            "negative": 7.91424248
+          },
+          {
+            "id": "svc_promo",
+            "positive": 10.74861547,
+            "correct": false,
+            "negative": 7.85747049
+          },
+          {
+            "id": "car_garage",
+            "positive": 7.12602332,
+            "correct": false,
+            "negative": 12.42584554
+          },
+          {
+            "id": "car_office",
+            "positive": 7.46515779,
+            "correct": false,
+            "negative": 2.74127467
+          },
+          {
+            "id": "car_arena",
+            "positive": 7.95363052,
+            "correct": false,
+            "negative": null
+          },
+          {
+            "id": "car_bus",
+            "positive": 9.57792584,
+            "correct": false,
+            "negative": 9.22799306
+          },
+          {
+            "id": "car_lab",
+            "positive": 10.02526737,
+            "correct": true,
+            "negative": 8.25025582
+          },
+          {
+            "id": "car_vet",
+            "positive": 7.21722136,
+            "correct": false,
+            "negative": 6.07845682
+          },
+          {
+            "id": "sp_faculty",
+            "positive": 10.36548346,
+            "correct": true,
+            "negative": 9.77859155
+          },
+          {
+            "id": "sp_plan",
+            "positive": 12.97092933,
+            "correct": true,
+            "negative": 11.343595
+          },
+          {
+            "id": "sp_library",
+            "positive": 9.40041472,
+            "correct": false,
+            "negative": 9.38347744
+          },
+          {
+            "id": "sp_tariff",
+            "positive": 10.22549861,
+            "correct": true,
+            "negative": 7.78680651
+          },
+          {
+            "id": "sp_rink",
+            "positive": 11.74393931,
+            "correct": false,
+            "negative": 9.28783277
+          }
+        ],
+        "threshold": 9.07034913,
+        "hit": 14,
+        "aligned": 10,
+        "control": 11,
+        "signal": 22
+      },
+      {
+        "reg": 0.01,
+        "rows": [
+          {
+            "id": "dance",
+            "positive": 9.13183654,
+            "correct": false,
+            "negative": 6.85769997
+          },
+          {
+            "id": "paddle",
+            "positive": 8.11678218,
+            "correct": true,
+            "negative": 6.41095927
+          },
+          {
+            "id": "dental",
+            "positive": 10.21022401,
+            "correct": true,
+            "negative": 7.27034381
+          },
+          {
+            "id": "horse",
+            "positive": 10.24817358,
+            "correct": true,
+            "negative": 6.9566818
+          },
+          {
+            "id": "giftmenu",
+            "positive": 8.71464697,
+            "correct": true,
+            "negative": 6.55165218
+          },
+          {
+            "id": "repair",
+            "positive": 3.11926393,
+            "correct": false,
+            "negative": 2.20303217
+          },
+          {
+            "id": "garden",
+            "positive": 5.45040219,
+            "correct": true,
+            "negative": 4.88769472
+          },
+          {
+            "id": "public_perm",
+            "positive": 5.73963145,
+            "correct": false,
+            "negative": 6.69236332
+          },
+          {
+            "id": "public_phil",
+            "positive": 5.44771777,
+            "correct": true,
+            "negative": 4.5220613
+          },
+          {
+            "id": "public_books",
+            "positive": 5.47214718,
+            "correct": false,
+            "negative": 8.7217247
+          },
+          {
+            "id": "pub_finance",
+            "positive": 11.09087333,
+            "correct": false,
+            "negative": 10.55881105
+          },
+          {
+            "id": "pub_news",
+            "positive": 5.57975993,
+            "correct": false,
+            "negative": 5.57146227
+          },
+          {
+            "id": "pub_music",
+            "positive": 8.94545949,
+            "correct": false,
+            "negative": 9.49062558
+          },
+          {
+            "id": "pub_tbook",
+            "positive": 7.37543876,
+            "correct": true,
+            "negative": 5.1696236
+          },
+          {
+            "id": "pub_edu",
+            "positive": 7.61169547,
+            "correct": true,
+            "negative": 4.80372032
+          },
+          {
+            "id": "svc_clean",
+            "positive": 7.84332597,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "svc_atelier",
+            "positive": 5.82920467,
+            "correct": true,
+            "negative": 3.77555623
+          },
+          {
+            "id": "svc_studio",
+            "positive": 6.85554918,
+            "correct": true,
+            "negative": 7.54022315
+          },
+          {
+            "id": "svc_cards",
+            "positive": 9.84079881,
+            "correct": false,
+            "negative": 5.42180825
+          },
+          {
+            "id": "svc_photo",
+            "positive": 10.16170318,
+            "correct": true,
+            "negative": 6.71142205
+          },
+          {
+            "id": "svc_trees",
+            "positive": 8.13217965,
+            "correct": false,
+            "negative": 5.88332981
+          },
+          {
+            "id": "svc_promo",
+            "positive": 7.97707437,
+            "correct": false,
+            "negative": 6.30918368
+          },
+          {
+            "id": "car_garage",
+            "positive": 4.64686919,
+            "correct": false,
+            "negative": 9.53384473
+          },
+          {
+            "id": "car_office",
+            "positive": 5.68353755,
+            "correct": false,
+            "negative": 1.85453821
+          },
+          {
+            "id": "car_arena",
+            "positive": 5.94948443,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "car_bus",
+            "positive": 7.62905091,
+            "correct": false,
+            "negative": 6.70575701
+          },
+          {
+            "id": "car_lab",
+            "positive": 8.0372784,
+            "correct": true,
+            "negative": 6.34702242
+          },
+          {
+            "id": "car_vet",
+            "positive": 5.29730858,
+            "correct": false,
+            "negative": 4.24273097
+          },
+          {
+            "id": "sp_faculty",
+            "positive": 7.45383933,
+            "correct": true,
+            "negative": 7.63522104
+          },
+          {
+            "id": "sp_plan",
+            "positive": 10.77349144,
+            "correct": true,
+            "negative": 8.74457859
+          },
+          {
+            "id": "sp_library",
+            "positive": 7.58362607,
+            "correct": false,
+            "negative": 6.78211622
+          },
+          {
+            "id": "sp_tariff",
+            "positive": 7.2416846,
+            "correct": true,
+            "negative": 5.94225941
+          },
+          {
+            "id": "sp_rink",
+            "positive": 7.87331683,
+            "correct": false,
+            "negative": 6.73541568
+          }
+        ],
+        "threshold": 7.2416846,
+        "hit": 12,
+        "aligned": 9,
+        "control": 8,
+        "signal": 21
+      },
+      {
+        "reg": 0.05,
+        "rows": [
+          {
+            "id": "dance",
+            "positive": 6.91998126,
+            "correct": false,
+            "negative": 5.14800232
+          },
+          {
+            "id": "paddle",
+            "positive": 5.73530426,
+            "correct": true,
+            "negative": 4.22416119
+          },
+          {
+            "id": "dental",
+            "positive": 7.86581747,
+            "correct": true,
+            "negative": 4.8250771
+          },
+          {
+            "id": "horse",
+            "positive": 7.6710369,
+            "correct": true,
+            "negative": 5.34440622
+          },
+          {
+            "id": "giftmenu",
+            "positive": 6.28619631,
+            "correct": true,
+            "negative": 4.78658639
+          },
+          {
+            "id": "repair",
+            "positive": 2.14888322,
+            "correct": false,
+            "negative": 1.58423772
+          },
+          {
+            "id": "garden",
+            "positive": 3.59501239,
+            "correct": true,
+            "negative": 3.7593178
+          },
+          {
+            "id": "public_perm",
+            "positive": 4.09782742,
+            "correct": false,
+            "negative": 4.56028963
+          },
+          {
+            "id": "public_phil",
+            "positive": 4.61832084,
+            "correct": true,
+            "negative": 3.35757036
+          },
+          {
+            "id": "public_books",
+            "positive": 4.42116886,
+            "correct": false,
+            "negative": 6.91225052
+          },
+          {
+            "id": "pub_finance",
+            "positive": 7.88937693,
+            "correct": false,
+            "negative": 7.51361118
+          },
+          {
+            "id": "pub_news",
+            "positive": 4.06949106,
+            "correct": false,
+            "negative": 4.16648609
+          },
+          {
+            "id": "pub_music",
+            "positive": 6.90860246,
+            "correct": false,
+            "negative": 7.29700184
+          },
+          {
+            "id": "pub_tbook",
+            "positive": 5.25817579,
+            "correct": true,
+            "negative": 3.4253866
+          },
+          {
+            "id": "pub_edu",
+            "positive": 5.38271086,
+            "correct": true,
+            "negative": 3.13223902
+          },
+          {
+            "id": "svc_clean",
+            "positive": 4.79728236,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "svc_atelier",
+            "positive": 4.38298293,
+            "correct": false,
+            "negative": 2.61048703
+          },
+          {
+            "id": "svc_studio",
+            "positive": 5.04876673,
+            "correct": false,
+            "negative": 5.63762386
+          },
+          {
+            "id": "svc_cards",
+            "positive": 7.62867336,
+            "correct": false,
+            "negative": 3.78388315
+          },
+          {
+            "id": "svc_photo",
+            "positive": 7.63141454,
+            "correct": true,
+            "negative": 4.8008135
+          },
+          {
+            "id": "svc_trees",
+            "positive": 6.14031915,
+            "correct": false,
+            "negative": 4.42809517
+          },
+          {
+            "id": "svc_promo",
+            "positive": 5.60433694,
+            "correct": false,
+            "negative": 4.75388079
+          },
+          {
+            "id": "car_garage",
+            "positive": 3.46714743,
+            "correct": true,
+            "negative": 6.8790118
+          },
+          {
+            "id": "car_office",
+            "positive": 3.74621953,
+            "correct": false,
+            "negative": 1.39230256
+          },
+          {
+            "id": "car_arena",
+            "positive": 4.73136987,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "car_bus",
+            "positive": 5.41107022,
+            "correct": false,
+            "negative": 4.19151237
+          },
+          {
+            "id": "car_lab",
+            "positive": 6.49135652,
+            "correct": true,
+            "negative": 4.81609534
+          },
+          {
+            "id": "car_vet",
+            "positive": 3.68495484,
+            "correct": false,
+            "negative": 2.63943028
+          },
+          {
+            "id": "sp_faculty",
+            "positive": 5.09709413,
+            "correct": true,
+            "negative": 6.25901814
+          },
+          {
+            "id": "sp_plan",
+            "positive": 8.08369261,
+            "correct": true,
+            "negative": 5.97481725
+          },
+          {
+            "id": "sp_library",
+            "positive": 5.89217864,
+            "correct": false,
+            "negative": 4.9077494
+          },
+          {
+            "id": "sp_tariff",
+            "positive": 4.93798621,
+            "correct": true,
+            "negative": 4.83252653
+          },
+          {
+            "id": "sp_rink",
+            "positive": 5.12305855,
+            "correct": false,
+            "negative": 4.68808559
+          }
+        ],
+        "threshold": 4.93798621,
+        "hit": 11,
+        "aligned": 8,
+        "control": 9,
+        "signal": 21
+      },
+      {
+        "reg": 0.25,
+        "rows": [
+          {
+            "id": "dance",
+            "positive": 4.36654869,
+            "correct": false,
+            "negative": 2.98324037
+          },
+          {
+            "id": "paddle",
+            "positive": 3.13101115,
+            "correct": true,
+            "negative": 2.16293507
+          },
+          {
+            "id": "dental",
+            "positive": 5.02317862,
+            "correct": true,
+            "negative": 3.3295504
+          },
+          {
+            "id": "horse",
+            "positive": 4.9656558,
+            "correct": false,
+            "negative": 3.19286002
+          },
+          {
+            "id": "giftmenu",
+            "positive": 4.13965214,
+            "correct": true,
+            "negative": 2.71651634
+          },
+          {
+            "id": "repair",
+            "positive": 1.20367818,
+            "correct": false,
+            "negative": 0.86597118
+          },
+          {
+            "id": "garden",
+            "positive": 1.85890532,
+            "correct": false,
+            "negative": 2.42018465
+          },
+          {
+            "id": "public_perm",
+            "positive": 2.3473706,
+            "correct": false,
+            "negative": 2.68731722
+          },
+          {
+            "id": "public_phil",
+            "positive": 3.20370678,
+            "correct": true,
+            "negative": 1.88347165
+          },
+          {
+            "id": "public_books",
+            "positive": 2.98427499,
+            "correct": false,
+            "negative": 4.49028582
+          },
+          {
+            "id": "pub_finance",
+            "positive": 4.95120342,
+            "correct": false,
+            "negative": 4.76005556
+          },
+          {
+            "id": "pub_news",
+            "positive": 2.24242545,
+            "correct": false,
+            "negative": 2.53799687
+          },
+          {
+            "id": "pub_music",
+            "positive": 4.37948003,
+            "correct": false,
+            "negative": 4.68194963
+          },
+          {
+            "id": "pub_tbook",
+            "positive": 3.058662,
+            "correct": true,
+            "negative": 1.80032443
+          },
+          {
+            "id": "pub_edu",
+            "positive": 3.30967007,
+            "correct": true,
+            "negative": 1.88221359
+          },
+          {
+            "id": "svc_clean",
+            "positive": 2.22830727,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "svc_atelier",
+            "positive": 2.91121609,
+            "correct": false,
+            "negative": 1.35748032
+          },
+          {
+            "id": "svc_studio",
+            "positive": 3.462328,
+            "correct": false,
+            "negative": 3.65888545
+          },
+          {
+            "id": "svc_cards",
+            "positive": 4.93259334,
+            "correct": false,
+            "negative": 2.35930243
+          },
+          {
+            "id": "svc_photo",
+            "positive": 4.72348094,
+            "correct": true,
+            "negative": 2.68113962
+          },
+          {
+            "id": "svc_trees",
+            "positive": 4.17669042,
+            "correct": false,
+            "negative": 2.96125096
+          },
+          {
+            "id": "svc_promo",
+            "positive": 3.5232509,
+            "correct": false,
+            "negative": 2.9338422
+          },
+          {
+            "id": "car_garage",
+            "positive": 2.30864655,
+            "correct": true,
+            "negative": 4.45334745
+          },
+          {
+            "id": "car_office",
+            "positive": 2.23664279,
+            "correct": false,
+            "negative": 0.84897901
+          },
+          {
+            "id": "car_arena",
+            "positive": 3.03525706,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "car_bus",
+            "positive": 3.12015333,
+            "correct": false,
+            "negative": 2.08200813
+          },
+          {
+            "id": "car_lab",
+            "positive": 4.54154539,
+            "correct": true,
+            "negative": 3.4535954
+          },
+          {
+            "id": "car_vet",
+            "positive": 2.06218485,
+            "correct": false,
+            "negative": 1.35409266
+          },
+          {
+            "id": "sp_faculty",
+            "positive": 3.24502848,
+            "correct": true,
+            "negative": 4.41218139
+          },
+          {
+            "id": "sp_plan",
+            "positive": 5.04034071,
+            "correct": true,
+            "negative": 3.35166904
+          },
+          {
+            "id": "sp_library",
+            "positive": 3.933199,
+            "correct": false,
+            "negative": 3.39804177
+          },
+          {
+            "id": "sp_tariff",
+            "positive": 3.16160307,
+            "correct": true,
+            "negative": 3.50468973
+          },
+          {
+            "id": "sp_rink",
+            "positive": 3.07261073,
+            "correct": false,
+            "negative": 2.87917195
+          }
+        ],
+        "threshold": 3.03525706,
+        "hit": 12,
+        "aligned": 7,
+        "control": 12,
+        "signal": 23
+      }
+    ],
+    "counts": {
+      "sites": 30,
+      "proposals": 869,
+      "matches": 52,
+      "alternatives": 732,
+      "controls": 698
+    }
+  },
+  "retuned": {
+    "search": [
+      {
+        "reg": null,
+        "rows": [
+          {
+            "id": "dance",
+            "positive": 1.085911242716217,
+            "correct": true,
+            "negative": 0.5349145889282226
+          },
+          {
+            "id": "paddle",
+            "positive": 0.8701950554634095,
+            "correct": true,
+            "negative": 0.5997927188873291
+          },
+          {
+            "id": "dental",
+            "positive": 0.9975637535827637,
+            "correct": true,
+            "negative": 0.94510953150177
+          },
+          {
+            "id": "horse",
+            "positive": 1.0081161310813904,
+            "correct": true,
+            "negative": 0.804809558391571
+          },
+          {
+            "id": "giftmenu",
+            "positive": 0.9988906487182617,
+            "correct": true,
+            "negative": 0.8708839572639464
+          },
+          {
+            "id": "repair",
+            "positive": 0.8196001720602002,
+            "correct": true,
+            "negative": 0
+          },
+          {
+            "id": "garden",
+            "positive": 0.837011103232528,
+            "correct": true,
+            "negative": 0.756764777759552
+          },
+          {
+            "id": "public_perm",
+            "positive": 0.8426931840463638,
+            "correct": false,
+            "negative": 0.7381896068180084
+          },
+          {
+            "id": "public_phil",
+            "positive": 0.9987441931945801,
+            "correct": true,
+            "negative": 0.6208864569664001
+          },
+          {
+            "id": "public_books",
+            "positive": 0.8429174798088073,
+            "correct": true,
+            "negative": 0.7681550003629886
+          },
+          {
+            "id": "pub_finance",
+            "positive": 1.085728080670166,
+            "correct": false,
+            "negative": 1.0858792857330322
+          },
+          {
+            "id": "pub_news",
+            "positive": 0.8352898902816773,
+            "correct": false,
+            "negative": 0.7432242628574371
+          },
+          {
+            "id": "pub_music",
+            "positive": 0.9673801873931885,
+            "correct": true,
+            "negative": 0.8641843818824768
+          },
+          {
+            "id": "pub_tbook",
+            "positive": 0.8850123557285877,
+            "correct": false,
+            "negative": 0.5945505261421203
+          },
+          {
+            "id": "pub_edu",
+            "positive": 0.9916263563087464,
+            "correct": true,
+            "negative": 0.6073097573690056
+          },
+          {
+            "id": "svc_clean",
+            "positive": 1.0502225365009505,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "svc_atelier",
+            "positive": 0.9441197933158874,
+            "correct": true,
+            "negative": 0
+          },
+          {
+            "id": "svc_studio",
+            "positive": 0.9952985520835875,
+            "correct": false,
+            "negative": 1.0832934879112244
+          },
+          {
+            "id": "svc_cards",
+            "positive": 0.9975318497467042,
+            "correct": false,
+            "negative": 0.7403376704158783
+          },
+          {
+            "id": "svc_photo",
+            "positive": 0.8974183813224792,
+            "correct": true,
+            "negative": 0.6151530385017394
+          },
+          {
+            "id": "svc_trees",
+            "positive": 1.082059999950409,
+            "correct": false,
+            "negative": 0.8255866860107421
+          },
+          {
+            "id": "svc_promo",
+            "positive": 0.999546866443634,
+            "correct": false,
+            "negative": 0.810912175955391
+          },
+          {
+            "id": "car_garage",
+            "positive": 0.8120345817218781,
+            "correct": false,
+            "negative": 1.0800879882110594
+          },
+          {
+            "id": "car_office",
+            "positive": 0.8905385623474121,
+            "correct": false,
+            "negative": 0.6926606297492981
+          },
+          {
+            "id": "car_arena",
+            "positive": 0.8601841053424835,
+            "correct": true,
+            "negative": null
+          },
+          {
+            "id": "car_bus",
+            "positive": 0.8211433133842468,
+            "correct": false,
+            "negative": 0.5993838787078857
+          },
+          {
+            "id": "car_lab",
+            "positive": 1.084790599367523,
+            "correct": true,
+            "negative": 0.9971860084892272
+          },
+          {
+            "id": "car_vet",
+            "positive": 0.6759851813316344,
+            "correct": false,
+            "negative": 0.6859155334532261
+          },
+          {
+            "id": "sp_faculty",
+            "positive": 0.7448357184040864,
+            "correct": false,
+            "negative": 1.0838093506286621
+          },
+          {
+            "id": "sp_plan",
+            "positive": 1.0861699868812562,
+            "correct": true,
+            "negative": 0.6988778445854187
+          },
+          {
+            "id": "sp_library",
+            "positive": 0.9050756815223694,
+            "correct": false,
+            "negative": 0.8363938806648255
+          },
+          {
+            "id": "sp_tariff",
+            "positive": 0.8269870009434224,
+            "correct": false,
+            "negative": 0.8565028283660888
+          },
+          {
+            "id": "sp_rink",
+            "positive": 0.8005114587066651,
+            "correct": false,
+            "negative": 0.7287512148918153
+          }
+        ],
+        "threshold": 0.8196001720602002,
+        "hit": 17,
+        "aligned": 13,
+        "control": 11,
+        "signal": 29
+      }
+    ],
+    "counts": {}
+  }
+}

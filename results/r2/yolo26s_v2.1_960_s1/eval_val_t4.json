@@ -1,0 +1,415 @@
+{
+  "split": "val",
+  "final": false,
+  "evaluated_utc": "2026-12-11T14:38:48+00:00",
+  "weights": "runs/yolo26s_v2.1_960_s1/weights/best.pt",
+  "imgsz": 960,
+  "dataset": {
+    "version": "webui-v2.2",
+    "path": "data/processed/webui-v2.2",
+    "manifest_sha256": "b45e9ff6dc110f81ffc62496f42e5ddb19cb42a2908ad10120aaa63edc2bf88c",
+    "snapshot_sha256": "20f36b895893e7595a5a482fa476df9e4d68c64a507346ae5f3df5756d982030"
+  },
+  "code": {
+    "commit": "2c8c877cba21de301360b4ef3fd394cde149d084",
+    "dirty": false,
+    "branch": "HEAD"
+  },
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "torch": "2.11.0+cu130",
+    "cuda_available": true,
+    "cuda_runtime": "13.0",
+    "cudnn": 92700,
+    "gpus": [
+      "Tesla T4"
+    ],
+    "gpu_capability": [
+      7,
+      5
+    ],
+    "mps_available": false,
+    "ultralytics": "8.4.207",
+    "albumentations": null
+  },
+  "box": {
+    "mAP50": 0.5553,
+    "mAP50-95": 0.3988,
+    "precision": 0.7437,
+    "recall": 0.5261,
+    "per_class": {
+      "overlap": {
+        "gt_boxes": 36,
+        "AP50": 0.3032,
+        "AP50-95": 0.2364
+      },
+      "text_overflow": {
+        "gt_boxes": 15,
+        "AP50": 0.794,
+        "AP50-95": 0.4412
+      },
+      "misalignment": {
+        "gt_boxes": 34,
+        "AP50": 0.149,
+        "AP50-95": 0.1034
+      },
+      "broken_image": {
+        "gt_boxes": 22,
+        "AP50": 0.995,
+        "AP50-95": 0.9902
+      },
+      "low_contrast": {
+        "gt_boxes": 38,
+        "AP50": 0.8877,
+        "AP50-95": 0.6735
+      },
+      "missing_content": {
+        "gt_boxes": 34,
+        "AP50": 0.5341,
+        "AP50-95": 0.3906
+      },
+      "distorted_image": {
+        "gt_boxes": 7,
+        "AP50": 0.3097,
+        "AP50-95": 0.3072
+      },
+      "clipped_content": {
+        "gt_boxes": 42,
+        "AP50": 0.5754,
+        "AP50-95": 0.116
+      },
+      "style_inconsistency": {
+        "gt_boxes": 31,
+        "AP50": 0.4492,
+        "AP50-95": 0.3311
+      }
+    }
+  },
+  "image_level": {
+    "n_normal": 146,
+    "n_anomalous": 146,
+    "selected_conf": 0.1,
+    "selection": "Youden J on val",
+    "at_selected": {
+      "conf": 0.1,
+      "false_alarm_rate": 0.0548,
+      "fa_ci95": [
+        0.028,
+        0.1044
+      ],
+      "anomalous_detected_rate": 0.7466,
+      "det_ci95": [
+        0.6703,
+        0.8102
+      ]
+    },
+    "grid": [
+      {
+        "conf": 0.01,
+        "false_alarm_rate": 0.2192,
+        "fa_ci95": [
+          0.1597,
+          0.293
+        ],
+        "anomalous_detected_rate": 0.8219,
+        "det_ci95": [
+          0.7519,
+          0.8755
+        ]
+      },
+      {
+        "conf": 0.02,
+        "false_alarm_rate": 0.1301,
+        "fa_ci95": [
+          0.0849,
+          0.1943
+        ],
+        "anomalous_detected_rate": 0.7877,
+        "det_ci95": [
+          0.7144,
+          0.8462
+        ]
+      },
+      {
+        "conf": 0.03,
+        "false_alarm_rate": 0.1164,
+        "fa_ci95": [
+          0.074,
+          0.1786
+        ],
+        "anomalous_detected_rate": 0.774,
+        "det_ci95": [
+          0.6996,
+          0.8343
+        ]
+      },
+      {
+        "conf": 0.04,
+        "false_alarm_rate": 0.089,
+        "fa_ci95": [
+          0.0528,
+          0.1464
+        ],
+        "anomalous_detected_rate": 0.7603,
+        "det_ci95": [
+          0.6849,
+          0.8223
+        ]
+      },
+      {
+        "conf": 0.05,
+        "false_alarm_rate": 0.0753,
+        "fa_ci95": [
+          0.0426,
+          0.1299
+        ],
+        "anomalous_detected_rate": 0.7466,
+        "det_ci95": [
+          0.6703,
+          0.8102
+        ]
+      },
+      {
+        "conf": 0.1,
+        "false_alarm_rate": 0.0548,
+        "fa_ci95": [
+          0.028,
+          0.1044
+        ],
+        "anomalous_detected_rate": 0.7466,
+        "det_ci95": [
+          0.6703,
+          0.8102
+        ]
+      },
+      {
+        "conf": 0.15,
+        "false_alarm_rate": 0.0411,
+        "fa_ci95": [
+          0.019,
+          0.0868
+        ],
+        "anomalous_detected_rate": 0.7329,
+        "det_ci95": [
+          0.6558,
+          0.798
+        ]
+      },
+      {
+        "conf": 0.2,
+        "false_alarm_rate": 0.0342,
+        "fa_ci95": [
+          0.0147,
+          0.0777
+        ],
+        "anomalous_detected_rate": 0.7192,
+        "det_ci95": [
+          0.6414,
+          0.7857
+        ]
+      },
+      {
+        "conf": 0.25,
+        "false_alarm_rate": 0.0274,
+        "fa_ci95": [
+          0.0107,
+          0.0683
+        ],
+        "anomalous_detected_rate": 0.7192,
+        "det_ci95": [
+          0.6414,
+          0.7857
+        ]
+      },
+      {
+        "conf": 0.3,
+        "false_alarm_rate": 0.0274,
+        "fa_ci95": [
+          0.0107,
+          0.0683
+        ],
+        "anomalous_detected_rate": 0.7192,
+        "det_ci95": [
+          0.6414,
+          0.7857
+        ]
+      },
+      {
+        "conf": 0.35,
+        "false_alarm_rate": 0.0274,
+        "fa_ci95": [
+          0.0107,
+          0.0683
+        ],
+        "anomalous_detected_rate": 0.6986,
+        "det_ci95": [
+          0.6199,
+          0.7672
+        ]
+      },
+      {
+        "conf": 0.4,
+        "false_alarm_rate": 0.0137,
+        "fa_ci95": [
+          0.0038,
+          0.0486
+        ],
+        "anomalous_detected_rate": 0.6986,
+        "det_ci95": [
+          0.6199,
+          0.7672
+        ]
+      },
+      {
+        "conf": 0.45,
+        "false_alarm_rate": 0.0137,
+        "fa_ci95": [
+          0.0038,
+          0.0486
+        ],
+        "anomalous_detected_rate": 0.6918,
+        "det_ci95": [
+          0.6128,
+          0.761
+        ]
+      },
+      {
+        "conf": 0.5,
+        "false_alarm_rate": 0.0137,
+        "fa_ci95": [
+          0.0038,
+          0.0486
+        ],
+        "anomalous_detected_rate": 0.6849,
+        "det_ci95": [
+          0.6057,
+          0.7547
+        ]
+      },
+      {
+        "conf": 0.55,
+        "false_alarm_rate": 0.0137,
+        "fa_ci95": [
+          0.0038,
+          0.0486
+        ],
+        "anomalous_detected_rate": 0.6849,
+        "det_ci95": [
+          0.6057,
+          0.7547
+        ]
+      },
+      {
+        "conf": 0.6,
+        "false_alarm_rate": 0.0137,
+        "fa_ci95": [
+          0.0038,
+          0.0486
+        ],
+        "anomalous_detected_rate": 0.6781,
+        "det_ci95": [
+          0.5986,
+          0.7485
+        ]
+      },
+      {
+        "conf": 0.65,
+        "false_alarm_rate": 0.0137,
+        "fa_ci95": [
+          0.0038,
+          0.0486
+        ],
+        "anomalous_detected_rate": 0.6712,
+        "det_ci95": [
+          0.5915,
+          0.7422
+        ]
+      },
+      {
+        "conf": 0.7,
+        "false_alarm_rate": 0.0137,
+        "fa_ci95": [
+          0.0038,
+          0.0486
+        ],
+        "anomalous_detected_rate": 0.637,
+        "det_ci95": [
+          0.5564,
+          0.7106
+        ]
+      },
+      {
+        "conf": 0.75,
+        "false_alarm_rate": 0.0137,
+        "fa_ci95": [
+          0.0038,
+          0.0486
+        ],
+        "anomalous_detected_rate": 0.6301,
+        "det_ci95": [
+          0.5494,
+          0.7042
+        ]
+      },
+      {
+        "conf": 0.8,
+        "false_alarm_rate": 0.0068,
+        "fa_ci95": [
+          0.0012,
+          0.0378
+        ],
+        "anomalous_detected_rate": 0.5685,
+        "det_ci95": [
+          0.4874,
+          0.6461
+        ]
+      },
+      {
+        "conf": 0.85,
+        "false_alarm_rate": 0.0,
+        "fa_ci95": [
+          0.0,
+          0.0256
+        ],
+        "anomalous_detected_rate": 0.4932,
+        "det_ci95": [
+          0.4133,
+          0.5734
+        ]
+      },
+      {
+        "conf": 0.9,
+        "false_alarm_rate": 0.0,
+        "fa_ci95": [
+          0.0,
+          0.0256
+        ],
+        "anomalous_detected_rate": 0.4384,
+        "det_ci95": [
+          0.3605,
+          0.5194
+        ]
+      },
+      {
+        "conf": 0.95,
+        "false_alarm_rate": 0.0,
+        "fa_ci95": [
+          0.0,
+          0.0256
+        ],
+        "anomalous_detected_rate": 0.226,
+        "det_ci95": [
+          0.1657,
+          0.3004
+        ]
+      }
+    ]
+  },
+  "latency_ms": {
+    "median": 23.7,
+    "p95": 32.9,
+    "note": "batch 1, includes image loading and pre/post-processing, after one warm-up call"
+  }
+}

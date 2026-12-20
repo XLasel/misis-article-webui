@@ -1,0 +1,746 @@
+[
+  {
+    "id": "shop01",
+    "family": "shop",
+    "dx": 16,
+    "dy": 0,
+    "width": 1200,
+    "height": 840,
+    "bbox": [
+      673,
+      465.390625,
+      170,
+      40
+    ],
+    "text_bbox": [
+      673,
+      468.390625,
+      119.125,
+      34
+    ],
+    "before_bbox": [
+      657,
+      465.390625,
+      170,
+      40
+    ],
+    "before_text_bbox": [
+      657,
+      468.390625,
+      119.125,
+      34
+    ],
+    "slot_bbox": [
+      609,
+      425.390625,
+      266,
+      120
+    ],
+    "price_before": "3 490 ₽",
+    "price_after": "3 790 ₽",
+    "sha256": {
+      "base": "5985afaf4afc5842d4597bcc3e4de9a590d30e7b38bc5bb7eb9e4690e1d285b7",
+      "edit": "89deb17eb1b72fe537a8d35eb93ad0072e465f047bc94fddc44ead28f343d58f",
+      "shift": "db0f527975fa5a6fadbf33a70b57f007f7b8f05e7c0e11e2a6730972208c2edb",
+      "both": "0808f75d0bf1887a2f953227fdc5becb8b821dd0804419ab92b42089a4c153cd"
+    },
+    "changed_pixels_png": {
+      "base_edit": 230,
+      "base_shift": 1890,
+      "edit_both": 1870,
+      "shift_both": 230,
+      "base_both": 1905,
+      "edit_shift": 1855
+    },
+    "changed_pixels_jpeg": {
+      "base_edit": 942,
+      "base_shift": 4094,
+      "edit_both": 4121,
+      "shift_both": 942,
+      "base_both": 4061,
+      "edit_shift": 4140
+    }
+  },
+  {
+    "id": "shop02",
+    "family": "shop",
+    "dx": -30,
+    "dy": 0,
+    "width": 1200,
+    "height": 840,
+    "bbox": [
+      627,
+      465.390625,
+      170,
+      40
+    ],
+    "text_bbox": [
+      627,
+      468.390625,
+      119.125,
+      34
+    ],
+    "before_bbox": [
+      657,
+      465.390625,
+      170,
+      40
+    ],
+    "before_text_bbox": [
+      657,
+      468.390625,
+      119.125,
+      34
+    ],
+    "slot_bbox": [
+      609,
+      425.390625,
+      266,
+      120
+    ],
+    "price_before": "2 680 ₽",
+    "price_after": "2 960 ₽",
+    "sha256": {
+      "base": "ded55dd2bd430e0a573eeb0fb167c64e2553de8f16b712a9fb9cbc2162c8a0f4",
+      "edit": "a61294d934e922234e3bb887336c72d57dc6ccd8f50d69f6bf2dc76f198268ea",
+      "shift": "63247967cad5f21c7c93d2b35f2f829d7316bcbf383db7d10a4e19ae8935e0c7",
+      "both": "16b5a7a705641af9066293148f686e64b3eacd2c79cda892e5080793d9ed980b"
+    },
+    "changed_pixels_png": {
+      "base_edit": 361,
+      "base_shift": 1908,
+      "edit_both": 1935,
+      "shift_both": 361,
+      "base_both": 1924,
+      "edit_shift": 1915
+    },
+    "changed_pixels_jpeg": {
+      "base_edit": 1521,
+      "base_shift": 4511,
+      "edit_both": 4477,
+      "shift_both": 1509,
+      "base_both": 4474,
+      "edit_shift": 4532
+    }
+  },
+  {
+    "id": "shop03",
+    "family": "shop",
+    "dx": 0,
+    "dy": 16,
+    "width": 1200,
+    "height": 840,
+    "bbox": [
+      657,
+      481.390625,
+      170,
+      40
+    ],
+    "text_bbox": [
+      657,
+      484.390625,
+      119.125,
+      34
+    ],
+    "before_bbox": [
+      657,
+      465.390625,
+      170,
+      40
+    ],
+    "before_text_bbox": [
+      657,
+      468.390625,
+      119.125,
+      34
+    ],
+    "slot_bbox": [
+      609,
+      425.390625,
+      266,
+      120
+    ],
+    "price_before": "6 450 ₽",
+    "price_after": "6 950 ₽",
+    "sha256": {
+      "base": "b58a59c172ecb6ed2335c5ba73bdb414553bfb7765fcfb05e66022e9bc283063",
+      "edit": "1c765316ce6b9bb79a6782e39af5fb8ba2c118a605380289c3c9b76e17d56b7f",
+      "shift": "a9b5b262a520ca488c6ab3162ef3d17f992caac57346e73ac042e70ad8cf189e",
+      "both": "db3e8f6a0edfc41e7f51b723dda028b9315b1e3a163730233a4ac61fd64f4bc0"
+    },
+    "changed_pixels_png": {
+      "base_edit": 236,
+      "base_shift": 2113,
+      "edit_both": 2179,
+      "shift_both": 236,
+      "base_both": 2157,
+      "edit_shift": 2144
+    },
+    "changed_pixels_jpeg": {
+      "base_edit": 970,
+      "base_shift": 4744,
+      "edit_both": 4860,
+      "shift_both": 970,
+      "base_both": 4776,
+      "edit_shift": 4846
+    }
+  },
+  {
+    "id": "shop04",
+    "family": "shop",
+    "dx": 0,
+    "dy": -30,
+    "width": 1200,
+    "height": 840,
+    "bbox": [
+      657,
+      435.390625,
+      170,
+      40
+    ],
+    "text_bbox": [
+      657,
+      438.390625,
+      119.125,
+      34
+    ],
+    "before_bbox": [
+      657,
+      465.390625,
+      170,
+      40
+    ],
+    "before_text_bbox": [
+      657,
+      468.390625,
+      119.125,
+      34
+    ],
+    "slot_bbox": [
+      609,
+      425.390625,
+      266,
+      120
+    ],
+    "price_before": "1 890 ₽",
+    "price_after": "1 590 ₽",
+    "sha256": {
+      "base": "588e9865b0e5c6575d792e82955a5094da01d1cd129e8733dbbb8c5759d96dc2",
+      "edit": "d29b48bf33c71561733894a14455eca56aea8ce09343fd01c5d6df4950bbfeec",
+      "shift": "0347286ee201fdf514fbdbaa9fedc7cc046abdbcab3ad2bf11587ba3f21eee49",
+      "both": "a993d5a8c1c97a679c287722597770785b0d9f5d49cb3c4243f6edc6dc24d194"
+    },
+    "changed_pixels_png": {
+      "base_edit": 182,
+      "base_shift": 2450,
+      "edit_both": 2388,
+      "shift_both": 182,
+      "base_both": 2419,
+      "edit_shift": 2419
+    },
+    "changed_pixels_jpeg": {
+      "base_edit": 987,
+      "base_shift": 6218,
+      "edit_both": 6202,
+      "shift_both": 1110,
+      "base_both": 6196,
+      "edit_shift": 6208
+    }
+  },
+  {
+    "id": "plans01",
+    "family": "plans",
+    "dx": 16,
+    "dy": 0,
+    "width": 1200,
+    "height": 840,
+    "bbox": [
+      733,
+      459.890625,
+      170,
+      40
+    ],
+    "text_bbox": [
+      733,
+      462.890625,
+      119.125,
+      34
+    ],
+    "before_bbox": [
+      717,
+      459.890625,
+      170,
+      40
+    ],
+    "before_text_bbox": [
+      717,
+      462.890625,
+      119.125,
+      34
+    ],
+    "slot_bbox": [
+      669,
+      419.890625,
+      266,
+      120
+    ],
+    "price_before": "1 290 ₽",
+    "price_after": "1 390 ₽",
+    "sha256": {
+      "base": "7a5cb0f895182697dc855f3fe7a1409950ecc513c93497bf46c2d2ec7dc67705",
+      "edit": "e97b66e0f5ffe1287a18d569d462955fbe28e107dd0467edf7f824359e1e9803",
+      "shift": "d58cbc8c7d2a6d9bde0b5ce48f4fe5fa0ccb7b7a0720d7abf568ad5de41446ae",
+      "both": "d77950d3f8244b199fb5aff1a91dd7944dd3fd6c6b7bc4bc47bea576e888ce89"
+    },
+    "changed_pixels_png": {
+      "base_edit": 170,
+      "base_shift": 1809,
+      "edit_both": 1789,
+      "shift_both": 170,
+      "base_both": 1777,
+      "edit_shift": 1821
+    },
+    "changed_pixels_jpeg": {
+      "base_edit": 543,
+      "base_shift": 4522,
+      "edit_both": 4517,
+      "shift_both": 543,
+      "base_both": 4523,
+      "edit_shift": 4517
+    }
+  },
+  {
+    "id": "plans02",
+    "family": "plans",
+    "dx": -30,
+    "dy": 0,
+    "width": 1200,
+    "height": 840,
+    "bbox": [
+      687,
+      339.890625,
+      170,
+      40
+    ],
+    "text_bbox": [
+      687,
+      342.890625,
+      119.125,
+      34
+    ],
+    "before_bbox": [
+      717,
+      339.890625,
+      170,
+      40
+    ],
+    "before_text_bbox": [
+      717,
+      342.890625,
+      119.125,
+      34
+    ],
+    "slot_bbox": [
+      669,
+      299.890625,
+      266,
+      120
+    ],
+    "price_before": "4 720 ₽",
+    "price_after": "4 980 ₽",
+    "sha256": {
+      "base": "2b8984d8d23594b3e58319fcb9428a62b07420980485934f48366b359e7922c2",
+      "edit": "fb672f3e35f0eb9a668303d01153ae3f1266d3df6c80d695e8e83c3e2f0a4de3",
+      "shift": "5e26601efac3b27ccc0a1e7e21633885a223dfbee47302bd7cc1263076f158a4",
+      "both": "39e3fc1ddebd546fe5634185cc59848459191d2266057285e45248ba0924ce4a"
+    },
+    "changed_pixels_png": {
+      "base_edit": 436,
+      "base_shift": 1728,
+      "edit_both": 1909,
+      "shift_both": 436,
+      "base_both": 1822,
+      "edit_shift": 1816
+    },
+    "changed_pixels_jpeg": {
+      "base_edit": 1794,
+      "base_shift": 5009,
+      "edit_both": 4945,
+      "shift_both": 1781,
+      "base_both": 4952,
+      "edit_shift": 5015
+    }
+  },
+  {
+    "id": "plans03",
+    "family": "plans",
+    "dx": 0,
+    "dy": 16,
+    "width": 1200,
+    "height": 840,
+    "bbox": [
+      717,
+      595.890625,
+      170,
+      40
+    ],
+    "text_bbox": [
+      717,
+      598.890625,
+      119.125,
+      34
+    ],
+    "before_bbox": [
+      717,
+      579.890625,
+      170,
+      40
+    ],
+    "before_text_bbox": [
+      717,
+      582.890625,
+      119.125,
+      34
+    ],
+    "slot_bbox": [
+      669,
+      539.890625,
+      266,
+      120
+    ],
+    "price_before": "8 490 ₽",
+    "price_after": "8 190 ₽",
+    "sha256": {
+      "base": "5f99f021f1a910f5fa41a8b5db7186efea4dd6f71c28093b5c942e7d52b48638",
+      "edit": "698d166a3390791003d39114fe5d6a29c6f50a28ba65bcc475d910b3eade1635",
+      "shift": "371c843aae4e8cb72dd2016f3c07a7f56171e2efaa80ded7cdcf0491266b6c81",
+      "both": "3a71644f87facc23d2d0907ab837732de48ccab8a58a7d5e41291512f43e8d5b"
+    },
+    "changed_pixels_png": {
+      "base_edit": 236,
+      "base_shift": 2180,
+      "edit_both": 2092,
+      "shift_both": 236,
+      "base_both": 2169,
+      "edit_shift": 2136
+    },
+    "changed_pixels_jpeg": {
+      "base_edit": 1144,
+      "base_shift": 6721,
+      "edit_both": 6673,
+      "shift_both": 1144,
+      "base_both": 6717,
+      "edit_shift": 6676
+    }
+  },
+  {
+    "id": "plans04",
+    "family": "plans",
+    "dx": 0,
+    "dy": -30,
+    "width": 1200,
+    "height": 840,
+    "bbox": [
+      717,
+      429.890625,
+      170,
+      40
+    ],
+    "text_bbox": [
+      717,
+      432.890625,
+      119.125,
+      34
+    ],
+    "before_bbox": [
+      717,
+      459.890625,
+      170,
+      40
+    ],
+    "before_text_bbox": [
+      717,
+      462.890625,
+      119.125,
+      34
+    ],
+    "slot_bbox": [
+      669,
+      419.890625,
+      266,
+      120
+    ],
+    "price_before": "2 590 ₽",
+    "price_after": "2 790 ₽",
+    "sha256": {
+      "base": "49c6990daea146c2a3be9de1a45aad75deaa63dbb77d7f7ef4004e7a2c999211",
+      "edit": "775b3be721ed0f36a866eb40a118200d04ef9f71e21c07f9fe61744c7cd78101",
+      "shift": "7cf148dd58db6c69e08c307346ee273cc203f9af51fb82e43699015d4993d928",
+      "both": "402e003bcba468cc0a68d20520f9960a541f26da96cbb9f13553a40fd16f08f2"
+    },
+    "changed_pixels_png": {
+      "base_edit": 221,
+      "base_shift": 2456,
+      "edit_both": 2340,
+      "shift_both": 221,
+      "base_both": 2398,
+      "edit_shift": 2398
+    },
+    "changed_pixels_jpeg": {
+      "base_edit": 506,
+      "base_shift": 5817,
+      "edit_both": 5783,
+      "shift_both": 500,
+      "base_both": 5796,
+      "edit_shift": 5804
+    }
+  },
+  {
+    "id": "ticket01",
+    "family": "ticket",
+    "dx": 16,
+    "dy": 0,
+    "width": 1200,
+    "height": 840,
+    "bbox": [
+      710,
+      483.09375,
+      170,
+      40
+    ],
+    "text_bbox": [
+      710,
+      486.09375,
+      119.125,
+      34
+    ],
+    "before_bbox": [
+      694,
+      483.09375,
+      170,
+      40
+    ],
+    "before_text_bbox": [
+      694,
+      486.09375,
+      119.125,
+      34
+    ],
+    "slot_bbox": [
+      646,
+      443.09375,
+      266,
+      120
+    ],
+    "price_before": "5 620 ₽",
+    "price_after": "5 920 ₽",
+    "sha256": {
+      "base": "f113d17ac3ed173eeb35e7f88459f329c5b01993d7b76853e0290dc77f4cad0e",
+      "edit": "6eb41fd1fea09fc8a24218812679eaba34ed2d3125851b0045909d03db77381c",
+      "shift": "66b570f385434846d350a6efebd420acc233509adb739faf169e9cbc795020fd",
+      "both": "42f8448b30e9db9332f0553de4e78a510de2f787f258e1740efc3720209d29a7"
+    },
+    "changed_pixels_png": {
+      "base_edit": 201,
+      "base_shift": 1971,
+      "edit_both": 1935,
+      "shift_both": 201,
+      "base_both": 1935,
+      "edit_shift": 1971
+    },
+    "changed_pixels_jpeg": {
+      "base_edit": 1077,
+      "base_shift": 5444,
+      "edit_both": 5524,
+      "shift_both": 1077,
+      "base_both": 5410,
+      "edit_shift": 5545
+    }
+  },
+  {
+    "id": "ticket02",
+    "family": "ticket",
+    "dx": -30,
+    "dy": 0,
+    "width": 1200,
+    "height": 840,
+    "bbox": [
+      664,
+      483.09375,
+      170,
+      40
+    ],
+    "text_bbox": [
+      664,
+      486.09375,
+      119.125,
+      34
+    ],
+    "before_bbox": [
+      694,
+      483.09375,
+      170,
+      40
+    ],
+    "before_text_bbox": [
+      694,
+      486.09375,
+      119.125,
+      34
+    ],
+    "slot_bbox": [
+      646,
+      443.09375,
+      266,
+      120
+    ],
+    "price_before": "1 480 ₽",
+    "price_after": "1 780 ₽",
+    "sha256": {
+      "base": "631ab8a17fe23df291ebaae12ff8ced21f11d48ae1ff49d0f9f2e0eced0c6fc5",
+      "edit": "5c65fa181e57ce96e9d5b346a7b74600ba6c3ec660a028bb86623b9ee22fc7ad",
+      "shift": "f51681f656a151b9f96195c683bc86bdd124d9c470f3e756ea2a24c96686f1fd",
+      "both": "d459345c1a21ce835b978007d928ee3d50f3b29e4ded5c0571b5eec44f7aad1a"
+    },
+    "changed_pixels_png": {
+      "base_edit": 230,
+      "base_shift": 1805,
+      "edit_both": 1800,
+      "shift_both": 230,
+      "base_both": 1772,
+      "edit_shift": 1833
+    },
+    "changed_pixels_jpeg": {
+      "base_edit": 1017,
+      "base_shift": 5282,
+      "edit_both": 5241,
+      "shift_both": 964,
+      "base_both": 5213,
+      "edit_shift": 5311
+    }
+  },
+  {
+    "id": "ticket03",
+    "family": "ticket",
+    "dx": 0,
+    "dy": 16,
+    "width": 1200,
+    "height": 840,
+    "bbox": [
+      694,
+      499.09375,
+      170,
+      40
+    ],
+    "text_bbox": [
+      694,
+      502.09375,
+      119.125,
+      34
+    ],
+    "before_bbox": [
+      694,
+      483.09375,
+      170,
+      40
+    ],
+    "before_text_bbox": [
+      694,
+      486.09375,
+      119.125,
+      34
+    ],
+    "slot_bbox": [
+      646,
+      443.09375,
+      266,
+      120
+    ],
+    "price_before": "3 290 ₽",
+    "price_after": "3 690 ₽",
+    "sha256": {
+      "base": "6e92e738eec7faf9753bd6fba8de36392c53c27d8f2c8feb26be57b271965d13",
+      "edit": "6b0066ffd83325e44d39c148148e52d32d9ee18261cf8030347e8c4da3ff6fa5",
+      "shift": "c49ebe3197bea788295b90fd264e429de774a0fd8f88d1fc62b0974ba3f1f65a",
+      "both": "cc76e9358c41eb24a36f6794f95c76642260b6c3dcea77a9a554ce3531433bbb"
+    },
+    "changed_pixels_png": {
+      "base_edit": 245,
+      "base_shift": 2077,
+      "edit_both": 2182,
+      "shift_both": 245,
+      "base_both": 2135,
+      "edit_shift": 2138
+    },
+    "changed_pixels_jpeg": {
+      "base_edit": 1072,
+      "base_shift": 5494,
+      "edit_both": 5522,
+      "shift_both": 1072,
+      "base_both": 5476,
+      "edit_shift": 5556
+    }
+  },
+  {
+    "id": "ticket04",
+    "family": "ticket",
+    "dx": 0,
+    "dy": -30,
+    "width": 1200,
+    "height": 840,
+    "bbox": [
+      694,
+      453.09375,
+      170,
+      40
+    ],
+    "text_bbox": [
+      694,
+      456.09375,
+      119.125,
+      34
+    ],
+    "before_bbox": [
+      694,
+      483.09375,
+      170,
+      40
+    ],
+    "before_text_bbox": [
+      694,
+      486.09375,
+      119.125,
+      34
+    ],
+    "slot_bbox": [
+      646,
+      443.09375,
+      266,
+      120
+    ],
+    "price_before": "4 160 ₽",
+    "price_after": "4 810 ₽",
+    "sha256": {
+      "base": "96185aac4287ebcb85fbc57690abb6573d4b9095d3da544f1e9455ea18b862a5",
+      "edit": "ecab741aa0bcf8f6c59f19e515022e945affababc437dd56923a3e84145968af",
+      "shift": "2711116b5d7b6ae4bff34d4fbd4566e63171891001ae98c13c4202e1f4b1be76",
+      "both": "01cc002e53125c6f8aac9a696400ce6b3a96de3d27da37192354d52d038fe41b"
+    },
+    "changed_pixels_png": {
+      "base_edit": 480,
+      "base_shift": 2362,
+      "edit_both": 2394,
+      "shift_both": 480,
+      "base_both": 2378,
+      "edit_shift": 2378
+    },
+    "changed_pixels_jpeg": {
+      "base_edit": 1751,
+      "base_shift": 6682,
+      "edit_both": 6689,
+      "shift_both": 1643,
+      "base_both": 6732,
+      "edit_shift": 6663
+    }
+  }
+]

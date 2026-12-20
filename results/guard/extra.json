@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "rg035",
+    "kind": "flow",
+    "url": "https://xn--174-qdd9aggnw.xn--p1ai/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:49:21.371519+00:00",
+      "sha256": "160f7770f717c586002cf1adbf455b461a22ca41fb85e90587a42ba5ffa7c006",
+      "scroll_y": 0,
+      "geometry": "7e6460b2e649971677cb37e37c421cf64555bbef86b95572435c92e7f4e1d64b"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:49:23.078060+00:00",
+      "sha256": "f16a09f2711d081d1650e0a43021d9bc0ad9cfe1512ebba8f5c2757340550ef4",
+      "scroll_y": 0,
+      "geometry": "eb08cb17e4a0bf2191a6637dee22c0586d3ba6d457068623a94aeb7a494b0a00"
+    },
+    "ok_box": [
+      64,
+      153,
+      312,
+      16
+    ],
+    "good_box": [
+      57,
+      109,
+      192,
+      16
+    ],
+    "below": [
+      57,
+      129,
+      114,
+      16
+    ]
+  },
+  {
+    "id": "rg084",
+    "kind": "flow",
+    "url": "https://iz.ru/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:49:32.970700+00:00",
+      "sha256": "f5fa56e235af1776427c13765d6ad59a21bbe532ce4174a948e9d002fb19818c",
+      "scroll_y": 0,
+      "geometry": "d97d4c7791a14218bfb0b57cc93add0be9d44d9104b34c50f0c38f79e591e77d"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:49:48.819123+00:00",
+      "sha256": "5ff5932f960aa54c63fc232253266840dd70a2ee7c9945f1f35298ad3c3eac2d",
+      "scroll_y": 0,
+      "geometry": "22263c0f13ddd818de87482e382295fae8722151e273442eb73c4635afc06c59"
+    },
+    "ok_box": [
+      30,
+      303,
+      338,
+      28
+    ],
+    "good_box": [
+      30,
+      213,
+      179,
+      28
+    ],
+    "below": [
+      30,
+      241,
+      241,
+      28
+    ]
+  },
+  {
+    "id": "rg099",
+    "kind": "flow",
+    "url": "https://novayagazeta.ru/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:49:20.931982+00:00",
+      "sha256": "bc07db6b098e9e98d65ab72f11ac52deb7fe4ab5cc289a7bfd98c0d7e7b834c8",
+      "scroll_y": 0,
+      "geometry": "50ca04d440a35208933866bbb509467742dd6c519aa912026330842cb87a2160"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:49:23.466279+00:00",
+      "sha256": "487b116dd51a9ec1f5b824384e9acf56e0d80b33d2f9498209949cce12acd9ed",
+      "scroll_y": 0,
+      "geometry": "728fc0c88bd1817db8ed2668db2260fd630899bdc6d3aeb7c15260f940a93564"
+    },
+    "ok_box": [
+      54,
+      103,
+      312,
+      15
+    ],
+    "good_box": [
+      62,
+      103,
+      196,
+      15
+    ],
+    "below": [
+      55,
+      118,
+      210,
+      15
+    ]
+  },
+  {
+    "id": "rg107",
+    "kind": "flow",
+    "url": "https://optima-dent57.ru/czenyi.html",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:49:26.579128+00:00",
+      "sha256": "3182d60de39f9a9e397ddc495b1b82bbfa53ffa02886d79531d926e8b0433222",
+      "scroll_y": 0,
+      "geometry": "036d506171eb20eb1cc611e958dc933a691904f86b6167fee2b43e47562d11af"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:49:29.177245+00:00",
+      "sha256": "918ca5b2285e318b29e81f04387515f39b6136231958bb888759c9efc1b36c10",
+      "scroll_y": 0,
+      "geometry": "48a0bd23c9e6699f995c7f11450ce8ee7c429dcf6feda7293958f8d4ba025a49"
+    },
+    "ok_box": [
+      10,
+      385,
+      380,
+      19
+    ],
+    "good_box": [
+      10,
+      385,
+      300,
+      19
+    ],
+    "below": [
+      10,
+      414,
+      189,
+      19
+    ]
+  },
+  {
+    "id": "rg111",
+    "kind": "flow",
+    "url": "https://azti.ru/baza-otdyha-grin-villadzh",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:49:26.397078+00:00",
+      "sha256": "6bbab5d3ed4892dbebf412d9618bd42210af389fa630bd9285c6c4c69f6e9f65",
+      "scroll_y": 0,
+      "geometry": "b261aaf7c27923ccbc166403b2125366e03d9dd86e02c0ba51515ef599dfcf59"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:49:29.022703+00:00",
+      "sha256": "0c745854a2a23156f3fb754847718ebec9bbc613a6ebf5b5464b0a5135298c5f",
+      "scroll_y": 0,
+      "geometry": "29d5722942e08e34b3b89d20b75f635994e0d89e6fb6726e3f37201fa3bd76ac"
+    },
+    "ok_box": [
+      34,
+      771,
+      352,
+      16
+    ],
+    "good_box": [
+      48,
+      748,
+      224,
+      16
+    ],
+    "below": [
+      21,
+      771,
+      278,
+      16
+    ]
+  },
+  {
+    "id": "rg112",
+    "kind": "flow",
+    "url": "https://restetica-ufa.ru/uslugi/apparatnaya-kosmetologiya/lazernaya-epilyaciya/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:49:34.024092+00:00",
+      "sha256": "c8d61f8eaf54bb2e77c8d53678aceba103892d6441dce9c6aa399d886084eb6e",
+      "scroll_y": 0,
+      "geometry": "4d0295c41b90102c9df80460167913b7f6c0a876674d0a264398dc115bd20d6f"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:49:39.548120+00:00",
+      "sha256": "02197f9597d5d821102e9857c8c98b0c91be30f619a2b1f93b5b16a168372140",
+      "scroll_y": 0,
+      "geometry": "bb0938148f263cb22de3817fe695b7806926ee2c13f13c88bbacd2bd1ba52657"
+    },
+    "ok_box": [
+      15,
+      640,
+      355,
+      19
+    ],
+    "good_box": [
+      15,
+      583,
+      231,
+      19
+    ],
+    "below": [
+      15,
+      602,
+      257,
+      19
+    ]
+  },
+  {
+    "id": "rg113",
+    "kind": "flow",
+    "url": "https://cynoclub.ru/landing/cosmetclinic/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:49:33.469503+00:00",
+      "sha256": "92179c83b25d3e4717209d530a5b4c704af694353c0ad3733db13f4b82ba793c",
+      "scroll_y": 0,
+      "geometry": "40ed5d34eed30970c445d59ff34969cf874cf15f50a10abcbd945d33e2475818"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:49:38.008870+00:00",
+      "sha256": "5a61e722ccf17f392c8895d1f4c6283f1ef98cabe2b72bb35647a3911e3eba8b",
+      "scroll_y": 0,
+      "geometry": "dc329acf503d8c8a942b1e2bca536bd435988ab98fdc38e2ebcc02267022f167"
+    },
+    "ok_box": [
+      70,
+      126,
+      280,
+      20
+    ],
+    "good_box": [
+      54,
+      126,
+      212,
+      20
+    ],
+    "below": [
+      128,
+      146,
+      64,
+      20
+    ]
+  },
+  {
+    "id": "rg116",
+    "kind": "flow",
+    "url": "https://sanatorij-gorkogo-kislovodsk.ru/price/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:49:42.453396+00:00",
+      "sha256": "ceb8aa589206941c244025373d4e279ef1521d07c490e9bb38af718abcf173ef",
+      "scroll_y": 0,
+      "geometry": "124378c086345c42104193aea49bb6db2444df545b9620e9942972c7bde38c7c"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:49:46.902583+00:00",
+      "sha256": "03766369780db74fd26f90dc49e744c6d1eef7512aaccc83a7fcc863a854949a",
+      "scroll_y": 0,
+      "geometry": "903b525b3d1525af1425b2adc001cdde55468aa413ef6ec70e5d28842df7f876"
+    },
+    "ok_box": [
+      5,
+      31,
+      331,
+      15
+    ],
+    "good_box": [
+      5,
+      31,
+      223,
+      15
+    ],
+    "below": [
+      5,
+      46,
+      174,
+      15
+    ]
+  },
+  {
+    "id": "rg118",
+    "kind": "flow",
+    "url": "https://spb-katera.ru/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:50:03.761018+00:00",
+      "sha256": "f6676baff1de31aea8b0098090902bdfc0b3763d48848a6f296e5df7f5fadf0e",
+      "scroll_y": 0,
+      "geometry": "286d05f2b8cf61921e980305d3af6e4420f03b6f221ea707ad072679469f38e4"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:50:25.372965+00:00",
+      "sha256": "b97eff002be14d8d5810c875a1481003a29418f9b3e35cdcfbd23c8f609c5ffe",
+      "scroll_y": 0,
+      "geometry": "b0495f206c91d5cab2ad442d151369c4b6c92a9c87cac1b5725ef51a9cf645a9"
+    },
+    "ok_box": [
+      47,
+      706,
+      326,
+      30
+    ],
+    "good_box": [
+      82,
+      732,
+      156,
+      30
+    ],
+    "below": [
+      78,
+      765,
+      164,
+      30
+    ]
+  },
+  {
+    "id": "rg119",
+    "kind": "flow",
+    "url": "https://parus-a.ru/nefrit/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:49:54.977361+00:00",
+      "sha256": "c25d9ade619024ff650e3cf281af98ad440d3d939220b528c2c7e381abf2a815",
+      "scroll_y": 0,
+      "geometry": "eaf958482c4be19d54b45c27a8d7163bbfdf09c26bf20cb0ddbd143a37ff86e6"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:49:58.664403+00:00",
+      "sha256": "6812afbf5fd33771620cf579eaeb49212fe13e48cd6f1e60a655dcc19ee94bb3",
+      "scroll_y": 0,
+      "geometry": "94f62a624231db96c53949b714783b92798db0954e922c19eff5fad396907825"
+    },
+    "ok_box": [
+      15,
+      592,
+      335,
+      17
+    ],
+    "good_box": [
+      15,
+      541,
+      231,
+      17
+    ],
+    "below": [
+      15,
+      563,
+      241,
+      17
+    ]
+  },
+  {
+    "id": "rg122",
+    "kind": "flow",
+    "url": "https://dirsport.ru/%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BB-%D0%B4%D1%81-%D1%82%D0%BE%D1%80%D0%BF%D0%B5%D0%B4%D0%BE/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:50:04.085719+00:00",
+      "sha256": "b3a18155540a4caacede28f3e112821b8ed8c832751b9f97d17fbc3e739c1f81",
+      "scroll_y": 0,
+      "geometry": "12aaa1517de1ab75aaf18a50505ee7f83758b8e1b436f6ba00682306ce02ddac"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:50:06.284596+00:00",
+      "sha256": "2bf359f429809c5c8e322a841af040840434f78a9e7ce7cff0c501d4c848ee0e",
+      "scroll_y": 0,
+      "geometry": "88731ac0c631efe17a40c8cfadbdae51a7655849e87304bd38cb901a4ba3b872"
+    },
+    "ok_box": [
+      61,
+      77,
+      298,
+      19
+    ],
+    "good_box": [
+      77,
+      77,
+      166,
+      19
+    ],
+    "below": [
+      96,
+      93,
+      128,
+      19
+    ]
+  },
+  {
+    "id": "rg123",
+    "kind": "flow",
+    "url": "https://dirsport.ledokat.ru/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:50:07.707029+00:00",
+      "sha256": "856121c5f41c42999015dedb508e1319615fbd32ed7e39883029812e750b2f45",
+      "scroll_y": 0,
+      "geometry": "6d12144bd396291d7872cb0e4d371bc88d2e3d2e14cf007729f2178e601a2aed"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:50:10.106638+00:00",
+      "sha256": "96f5d1ec129f0b6aa3854a6eb0dc8bf9e1b94b04984ec640563a5abebe6cfabd",
+      "scroll_y": 0,
+      "geometry": "b5dbeb422eeb0228dabb47320936368edb16eb708b5d1dfcc26366c8b6b73bdd"
+    },
+    "ok_box": [
+      55,
+      227,
+      291,
+      16
+    ],
+    "good_box": [
+      55,
+      271,
+      176,
+      16
+    ],
+    "below": [
+      25,
+      292,
+      112,
+      16
+    ]
+  },
+  {
+    "id": "rg127",
+    "kind": "flow",
+    "url": "https://newsroom24.ru/ekaterinburg/news/zhizn/2026/news_375070/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:50:26.810797+00:00",
+      "sha256": "3afbad80137d8e88467f2e6e10f5e737ba571a96b1cf2d3541aff1fec8dd2700",
+      "scroll_y": 0,
+      "geometry": "c76540da374f096d5ce6562a92993b445bec65a243acc430c779fea43106babc"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:50:41.745915+00:00",
+      "sha256": "4a4b0dd9a81a55ee1d0418ab6d7495b45b54ca6f42dce9a9be9648febea99787",
+      "scroll_y": 0,
+      "geometry": "28f8dee63a64ca64c6096079ea2a2df7e8f2739eb3ac61fb7fee1ca47eded325"
+    },
+    "ok_box": [
+      25,
+      495,
+      357,
+      24
+    ],
+    "good_box": [
+      25,
+      379,
+      214,
+      24
+    ],
+    "below": [
+      25,
+      403,
+      174,
+      24
+    ]
+  },
+  {
+    "id": "rg128",
+    "kind": "flow",
+    "url": "https://krs.planeta-mall.ru/events/113250",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:50:18.351594+00:00",
+      "sha256": "39aacd67e9c53648868bad380501334e0a5fbbc58aad8eada8c7a0b595362db5",
+      "scroll_y": 0,
+      "geometry": "a0f51b066c77556ee15eca0b4f13415fb69b0c987f1d206d7f1072457a34256d"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:50:21.588970+00:00",
+      "sha256": "d383b51c666b9726837e425bc72ee9e616b782492bb8e7a0b500bb5ae127efac",
+      "scroll_y": 0,
+      "geometry": "f7e3bae3caa3cd9348389ec3d826d55be0809c9ed47edd89a7f6d742dd4a1bf6"
+    },
+    "ok_box": [
+      20,
+      446,
+      359,
+      19
+    ],
+    "good_box": [
+      20,
+      390,
+      247,
+      19
+    ],
+    "below": [
+      20,
+      414,
+      240,
+      19
+    ]
+  },
+  {
+    "id": "rg135",
+    "kind": "flow",
+    "url": "https://belokur.ru/pricing/price/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:50:37.470213+00:00",
+      "sha256": "a3c1a7ca8e76dad48f0a8eba6371b25349cb103d7233b567d5c0cefe20bc5990",
+      "scroll_y": 0,
+      "geometry": "6864a3a1a42a42cbfcc2c5763dcfd70f86426b021247b05837a2c4c36688e22b"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:50:39.745927+00:00",
+      "sha256": "f6998f7a9bf5435bc44e2c68de67e02b6ab36e3448333dd355dc6ae492593f64",
+      "scroll_y": 0,
+      "geometry": "2584a4d0b948f2d8a4e6e7442ea55d25bf3b34ce86e4228e8f6ec2dbb4a3c113"
+    },
+    "ok_box": [
+      25,
+      28,
+      332,
+      22
+    ],
+    "good_box": [
+      25,
+      28,
+      108,
+      22
+    ],
+    "below": [
+      25,
+      57,
+      217,
+      22
+    ]
+  },
+  {
+    "id": "rg136",
+    "kind": "flow",
+    "url": "https://bassejn-rejting.ru/perm/vodolejka-17989215358",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:50:42.256350+00:00",
+      "sha256": "6926fd3fdfe9a76b70ed2c152faca1ab9fa4144deff42173b7e801ab31b7cba7",
+      "scroll_y": 0,
+      "geometry": "2df71f97d46ae9157b54f5d8a2ded17b691966018a7365cebbc2917767698a0a"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:50:44.478148+00:00",
+      "sha256": "71c2367c7f8c32c1015e1cbb0fe616373a83ddc41c4c4d9a472004f15440d075",
+      "scroll_y": 0,
+      "geometry": "40a5a5b200cb20a3a515d4a68eabf1e6940dc8e41f41950a8f6033ffe226692c"
+    },
+    "ok_box": [
+      44,
+      146,
+      332,
+      25
+    ],
+    "good_box": [
+      33,
+      146,
+      254,
+      25
+    ],
+    "below": [
+      123,
+      175,
+      74,
+      25
+    ]
+  },
+  {
+    "id": "rg138",
+    "kind": "flow",
+    "url": "https://sodruzhestvoppk.ru/raspisanie-elektrichek",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:50:43.451563+00:00",
+      "sha256": "422684c45672877010ee23916d8f86a8de515c8185064f1c339022bb40ba49fc",
+      "scroll_y": 0,
+      "geometry": "a23afbe4472b6aec1ae5d2ea4b9510e2e92365ad840f1699a6d395a82152e70c"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:50:45.294405+00:00",
+      "sha256": "4f60dfbddf385d325be2a7fb7897340a972877f066437dc51312a1fc9398f619",
+      "scroll_y": 0,
+      "geometry": "20f226789b5d29abd61c91b14df5530a2b7fdc8bb03a6fb8355ea41007b612f8"
+    },
+    "ok_box": [
+      120,
+      10,
+      214,
+      15
+    ],
+    "good_box": [
+      120,
+      10,
+      73,
+      15
+    ],
+    "below": [
+      120,
+      27,
+      54,
+      15
+    ]
+  },
+  {
+    "id": "rg140",
+    "kind": "flow",
+    "url": "https://zapovednik-vrn.ru/ekoturizm/predlagaem-posetit/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:50:45.086637+00:00",
+      "sha256": "6455612daef7d5c899887fb16524f166fc8c8fe406aff74fc3cf363d2c1ab9f4",
+      "scroll_y": 0,
+      "geometry": "167124d9f853ff56fa4cbf67bbb432a690432c3a362032d37229c9b3a2d61440"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:50:49.472141+00:00",
+      "sha256": "51bc36b480d8d3fa43f8ec61ff5bc5c96f83cf8848276beab031c96b777c36bd",
+      "scroll_y": 0,
+      "geometry": "0cc77ee303d5953768a1300109c3e3e3880e0e969e914648fdeaa3c1dea2dca3"
+    },
+    "ok_box": [
+      221,
+      72,
+      184,
+      18
+    ],
+    "good_box": [
+      177,
+      72,
+      128,
+      18
+    ],
+    "below": [
+      204,
+      92,
+      101,
+      18
+    ]
+  },
+  {
+    "id": "rg141",
+    "kind": "flow",
+    "url": "https://moya-baza.ru/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:50:45.932607+00:00",
+      "sha256": "213b0b4bc15be494fdf757e627f0214fbe343a0af260c3dd9371230c6ebef2a2",
+      "scroll_y": 0,
+      "geometry": "0c15ebcb612a1b966ab9b7989b89935e07c9676271d5664ea38c6c4c7c334965"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:50:47.532463+00:00",
+      "sha256": "7d7254a0862850ac83d3b7d18d055b7c0a84cd451982b7ca08bf69785d06706e",
+      "scroll_y": 0,
+      "geometry": "18a03b9bc032c054cd8ac056fe74c8b429df5f0fd52a44de85e6474fc00df27f"
+    },
+    "ok_box": [
+      33,
+      204,
+      354,
+      16
+    ],
+    "good_box": [
+      43,
+      226,
+      234,
+      16
+    ],
+    "below": [
+      67,
+      246,
+      186,
+      16
+    ]
+  },
+  {
+    "id": "rg004",
+    "kind": "flow",
+    "url": "https://masterservis24.ru/price.html",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:50:51.083547+00:00",
+      "sha256": "0c2a26cdb10e4256fa1fc71bb5d3b638c20cd1dccac34024c1f795f312e26d15",
+      "scroll_y": 0,
+      "geometry": "dffee24627fd563a23cf7015aa926ea387b9b2537acdff8a3cb63532dcacb2b3"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:50:55.107047+00:00",
+      "sha256": "08edc31bc57b4f9d28098f0502677c399a6e5a9ccf9c2dcb14410b0833934cc7",
+      "scroll_y": 0,
+      "geometry": "312490b656d0ea5c06b393712130bfbde7b0b0a56f2d2d5764e9b6a10f8e3ec4"
+    },
+    "ok_box": [
+      21,
+      308,
+      378,
+      25
+    ],
+    "good_box": [
+      52,
+      310,
+      216,
+      20
+    ],
+    "below": [
+      56,
+      339,
+      208,
+      20
+    ]
+  },
+  {
+    "id": "rg007",
+    "kind": "flow",
+    "url": "https://tcbazis.ru/product/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:51:04.190075+00:00",
+      "sha256": "bdca5c9d28c4c3243c37dd1f8409556c5632c9d539770fb1e94d4432cde8defe",
+      "scroll_y": 0,
+      "geometry": "4769b2a627ca5929e5941f25f00a7bcefba48a9e9895176138b4719ceac74f24"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:51:24.993167+00:00",
+      "sha256": "74adfac2a34fe18ef2c9ad3ab7a3dd99b31d23164b71c39a782e4ed2901c03f1",
+      "scroll_y": 0,
+      "geometry": "91a3724b3ce4cb991b1a3329c8f7418d9a863c8266f875d28d6f34c5567a3388"
+    },
+    "ok_box": [
+      59,
+      600,
+      302,
+      28
+    ],
+    "good_box": [
+      66,
+      600,
+      188,
+      28
+    ],
+    "below": [
+      46,
+      628,
+      228,
+      28
+    ]
+  },
+  {
+    "id": "rg008",
+    "kind": "flow",
+    "url": "https://omsk.wwwttk.ru/tarifs/ulica-truda-9a",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:51:08.667273+00:00",
+      "sha256": "4d6bf23a47090cc6653114bf919b7929d15479efe0fd8260517e243e4280211c",
+      "scroll_y": 0,
+      "geometry": "a6d304f4acd171b443676f3f4552a00d1a8afcf5bffa0c14370036801ec66057"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:51:22.211545+00:00",
+      "sha256": "4458c09dad62173be63bd4e92b5105514399c2468d9da2a9c9f34b3b243270e5",
+      "scroll_y": 0,
+      "geometry": "91a9c7610f6a17a33114a6802abf614e7d501786d8b020c5af47a83b3db78245"
+    },
+    "ok_box": [
+      33,
+      278,
+      354,
+      48
+    ],
+    "good_box": [
+      62,
+      278,
+      196,
+      48
+    ],
+    "below": [
+      85,
+      320,
+      150,
+      48
+    ]
+  },
+  {
+    "id": "rg029",
+    "kind": "flow",
+    "url": "https://vashdom24.ru/prokat/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:51:41.191211+00:00",
+      "sha256": "7510de673a69d3cbee9e21fe376b6d1fff6878f8a3599f6aad4e371ab3fc15f8",
+      "scroll_y": 0,
+      "geometry": "5b1e0cad8f4b99e13d21db3d1daa4c8f25cc477327bed717158d37945af01ea8"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:51:57.266650+00:00",
+      "sha256": "d43b44eabfaa9343759f7a0ece4e07bcbe9c47b1604b1f4a533066a7a486af3a",
+      "scroll_y": 0,
+      "geometry": "b12a571799cf9ed1ecf7c430c28ecd869a57cd43defd3d5fc0affb22fe42aa7c"
+    },
+    "ok_box": [
+      237,
+      808,
+      146,
+      21
+    ],
+    "good_box": [
+      197,
+      808,
+      76,
+      21
+    ],
+    "below": [
+      203,
+      828,
+      64,
+      21
+    ]
+  },
+  {
+    "id": "rg039",
+    "kind": "flow",
+    "url": "https://kmz-laser.ru/services/lazernaya-rezka/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:51:39.532206+00:00",
+      "sha256": "d0e39ce59ecabb008aaaca0980a50e0779c1ffcb5e59fc61b56e0c49bc0d3bc2",
+      "scroll_y": 0,
+      "geometry": "450bd1d454873e5734eff0d70878e81c165d59c2479e679f1b7171bed85cb34c"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:51:54.233839+00:00",
+      "sha256": "754db8c00509c75c7a8b4f213ff3c1bbb0f4373a669fbd6ebd340b73c411552c",
+      "scroll_y": 0,
+      "geometry": "d13b65ca748b6d37de75d5a4cbaa24db08b13c5008e29d44cd323f8338749a06"
+    },
+    "ok_box": [
+      30,
+      182,
+      353,
+      15
+    ],
+    "good_box": [
+      25,
+      182,
+      236,
+      15
+    ],
+    "below": [
+      25,
+      202,
+      190,
+      15
+    ]
+  },
+  {
+    "id": "rg047",
+    "kind": "flow",
+    "url": "https://avitus-polimer.ru/price-list.html",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:52:08.816988+00:00",
+      "sha256": "9705d658045376fa5fc346920f7b2f015ee81cafd353d4d104b80db3705da576",
+      "scroll_y": 0,
+      "geometry": "c4dbac85aa795ab56eed48d650822b710210f8c74d249a516688301baf5664ef"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:52:22.970622+00:00",
+      "sha256": "35cdec62913ce81fce13629f0161cb1cbbebc9316ea203340d80646490d5ab04",
+      "scroll_y": 0,
+      "geometry": "e6dc38821c5fc882b832cefaf626f5a7e2118ef233e1d636360eb5943722d1c3"
+    },
+    "ok_box": [
+      0,
+      734,
+      394,
+      17
+    ],
+    "good_box": [
+      0,
+      718,
+      263,
+      17
+    ],
+    "below": [
+      0,
+      734,
+      276,
+      17
+    ]
+  },
+  {
+    "id": "rg055",
+    "kind": "flow",
+    "url": "https://csdb-samara.ru/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:52:11.599967+00:00",
+      "sha256": "e5deaac51af5b55a0202c67e5244d088afdf963e4e3bd09d71ca84946868a731",
+      "scroll_y": 0,
+      "geometry": "e5a5f5120ba1d3e75fdeac81444562da4db4abffa87c68adedc4fbbc4024c00e"
+    },
+    "good": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:52:25.764390+00:00",
+      "sha256": "a0b6e8c194dd46592a125220dcd33d2b3c86ffe6bf43872330e3285fe80f7985",
+      "scroll_y": 0,
+      "geometry": "953b1e79f7201d98824e1b17106577b1f4c111b9db2623a6d2cc707c54839f7e"
+    },
+    "ok_box": [
+      260,
+      495,
+      124,
+      17
+    ],
+    "good_box": [
+      210,
+      429,
+      85,
+      17
+    ],
+    "below": [
+      210,
+      447,
+      35,
+      17
+    ]
+  }
+]

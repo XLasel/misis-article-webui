@@ -1,0 +1,93 @@
+{
+  "comparison_commit": "b73de28c166ae9002f8c31a04bc876600b0c159f",
+  "selection_data": "webui-v2.2/val",
+  "selection_metric": "maximum box mAP50-95 on the common validation set (T4, imgsz 960)",
+  "tie_break": [
+    "smallest training seed",
+    "webui-v2.2 training data"
+  ],
+  "candidates": [
+    {
+      "run": "yolo26s_v2.1_960_s0",
+      "training_dataset": "webui-v2.1",
+      "seed": 0,
+      "val_map50_95": 0.4263,
+      "validation_report": "results/r2/yolo26s_v2.1_960_s0/eval_val_t4.json",
+      "validation_sha256": "3815a87960063db7f9882f255466e4cb488f921b0c4418adc84d83e7759b7c5d"
+    },
+    {
+      "run": "yolo26s_v2.1_960_s1",
+      "training_dataset": "webui-v2.1",
+      "seed": 1,
+      "val_map50_95": 0.3988,
+      "validation_report": "results/r2/yolo26s_v2.1_960_s1/eval_val_t4.json",
+      "validation_sha256": "75af1017873ab49c71a971f6b282387456903e74367112cce258876af7615bb3"
+    },
+    {
+      "run": "yolo26s_v2.1_960_s2",
+      "training_dataset": "webui-v2.1",
+      "seed": 2,
+      "val_map50_95": 0.4087,
+      "validation_report": "results/r2/yolo26s_v2.1_960_s2/eval_val_t4.json",
+      "validation_sha256": "4a14d633116ac00084b08189c68f8b085ebbeeeda9a89fcfe121dc94a1e73670"
+    },
+    {
+      "run": "yolo26s_v2.2_960_s0",
+      "training_dataset": "webui-v2.2",
+      "seed": 0,
+      "val_map50_95": 0.4698,
+      "validation_report": "results/r2/yolo26s_v2.2_960_s0/eval_val_t4.json",
+      "validation_sha256": "cd5956005ef119445d88e422beb6e156bb2e38befb4c7dd1686e8fe07d18c3b5"
+    },
+    {
+      "run": "yolo26s_v2.2_960_s1",
+      "training_dataset": "webui-v2.2",
+      "seed": 1,
+      "val_map50_95": 0.4284,
+      "validation_report": "results/r2/yolo26s_v2.2_960_s1/eval_val_t4.json",
+      "validation_sha256": "db572569c1ae1a807ca3c93d70e246574a128d95c98bc309e92b682df70cdb38"
+    },
+    {
+      "run": "yolo26s_v2.2_960_s2",
+      "training_dataset": "webui-v2.2",
+      "seed": 2,
+      "val_map50_95": 0.4583,
+      "validation_report": "results/r2/yolo26s_v2.2_960_s2/eval_val_t4.json",
+      "validation_sha256": "1ec70b0f040d14a0047587d0a65297e16b6ac74dccebb8434a4175865fba9e9a"
+    }
+  ],
+  "selected": {
+    "run": "yolo26s_v2.2_960_s0",
+    "weights": "runs/yolo26s_v2.2_960_s0/weights/best.pt",
+    "weights_sha256": "3c404bd3c747cf460e7e1e090b7baa00326c19bc617a4785dd54777007c09832",
+    "training_run": "results/yolo26s_v2.2_960_s0/run.json",
+    "training_sha256": "ba69d171bf05a3489ddc887911f1c8f53a8b5c09d872649d90bb372ef816c678",
+    "validation_report": "results/r2/yolo26s_v2.2_960_s0/eval_val_t4.json",
+    "validation_sha256": "cd5956005ef119445d88e422beb6e156bb2e38befb4c7dd1686e8fe07d18c3b5",
+    "val_map50_95": 0.4698,
+    "image_level_conf": 0.03,
+    "threshold_rule": "Maximize Youden's J = anomalous-page detection rate minus normal-page false-alarm rate on validation. The fixed threshold applies only to page-level screening."
+  },
+  "held_out_evaluation": {
+    "dataset": "webui-v2.2",
+    "split": "test",
+    "manifest_sha256": "b45e9ff6dc110f81ffc62496f42e5ddb19cb42a2908ad10120aaa63edc2bf88c",
+    "snapshot_sha256": "20f36b895893e7595a5a482fa476df9e4d68c64a507346ae5f3df5756d982030",
+    "evaluator_commit": "2c8c877cba21de301360b4ef3fd394cde149d084",
+    "imgsz": 960,
+    "device": "Tesla T4",
+    "runs": 1,
+    "box_metrics": [
+      "mAP50",
+      "mAP50-95",
+      "precision",
+      "recall",
+      "per-class AP and ground-truth counts"
+    ],
+    "image_metrics": [
+      "false-alarm rate on normal pages",
+      "detection rate on anomalous pages",
+      "Wilson 95% intervals"
+    ]
+  }
+}

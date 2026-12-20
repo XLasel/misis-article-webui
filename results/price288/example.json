@@ -1,0 +1,24 @@
+{
+  "id": "clinic14",
+  "split": "val",
+  "variant": "shift",
+  "selection": "highest confidence misalignment per method before thresholding",
+  "top_shift": {
+    "B0": [
+      3,
+      0.585600733757019,
+      200.8656463623047,
+      530.1319580078125,
+      352.60382080078125,
+      559.867431640625
+    ],
+    "movement": [
+      3,
+      1.0,
+      219.0,
+      534.0,
+      317.0,
+      553.0
+    ]
+  }
+}

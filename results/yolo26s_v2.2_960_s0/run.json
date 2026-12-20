@@ -1,0 +1,100 @@
+{
+  "run_name": "yolo26s_v2.2_960_s0",
+  "config_file": "configs/yolo26s_baseline.yaml",
+  "config": {
+    "run_name": "yolo26s_v2.2_960_s0",
+    "model": "yolo26s.pt",
+    "data": "data/processed/webui-v2.2",
+    "seed": 0,
+    "train": {
+      "imgsz": 960,
+      "epochs": 100,
+      "patience": 30,
+      "batch": 8,
+      "optimizer": "auto",
+      "deterministic": true,
+      "amp": true,
+      "mosaic": 0.0,
+      "close_mosaic": 0,
+      "mixup": 0.0,
+      "copy_paste": 0.0,
+      "hsv_h": 0.0,
+      "hsv_s": 0.0,
+      "hsv_v": 0.0,
+      "fliplr": 0.0,
+      "flipud": 0.0,
+      "degrees": 0.0,
+      "shear": 0.0,
+      "perspective": 0.0,
+      "translate": 0.05,
+      "scale": 0.2
+    }
+  },
+  "overrides": {},
+  "resolved_train_args": {
+    "imgsz": 960,
+    "epochs": 100,
+    "patience": 30,
+    "batch": 8,
+    "optimizer": "auto",
+    "deterministic": true,
+    "amp": true,
+    "mosaic": 0.0,
+    "close_mosaic": 0,
+    "mixup": 0.0,
+    "copy_paste": 0.0,
+    "hsv_h": 0.0,
+    "hsv_s": 0.0,
+    "hsv_v": 0.0,
+    "fliplr": 0.0,
+    "flipud": 0.0,
+    "degrees": 0.0,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "translate": 0.05,
+    "scale": 0.2
+  },
+  "seed": 0,
+  "model": "yolo26s.pt",
+  "dataset": {
+    "version": "webui-v2.2",
+    "path": "webui-v2.2",
+    "manifest_sha256": "b45e9ff6dc110f81ffc62496f42e5ddb19cb42a2908ad10120aaa63edc2bf88c",
+    "snapshot_sha256": "20f36b895893e7595a5a482fa476df9e4d68c64a507346ae5f3df5756d982030"
+  },
+  "code": {
+    "commit": "8e84d6662de6cabc51bec7c88b6e691ed26ae0b1",
+    "dirty": false,
+    "branch": "main"
+  },
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "torch": "2.11.0+cu130",
+    "cuda_available": true,
+    "cuda_runtime": "13.0",
+    "cudnn": 92700,
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ],
+    "gpu_capability": [
+      7,
+      5
+    ],
+    "mps_available": false,
+    "ultralytics": "8.4.207"
+  },
+  "started_utc": "2026-11-08T20:49:28+00:00",
+  "test_evaluated": false,
+  "finished_utc": "2026-11-08T22:34:10+00:00",
+  "wall_time_s": 6280.1,
+  "epochs_completed": 100,
+  "best_fitness_val": 0.4684,
+  "weights": {
+    "best": "runs/yolo26s_v2.2_960_s0/weights/best.pt",
+    "last": "runs/yolo26s_v2.2_960_s0/weights/last.pt"
+  },
+  "save_dir": "runs/yolo26s_v2.2_960_s0"
+}

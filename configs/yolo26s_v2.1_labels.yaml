@@ -1,0 +1,32 @@
+# H2 (label cleaning): identical to yolo26s_baseline.yaml except the training data.
+# webui-v2.1 = labels before the v2.2 rules (invisible boxes kept, clipped_content boxes on the
+# visible remainder). Models are compared on the v2.2 val/test, so clipped_content AP also reflects
+# the different box convention, not only label quality: report it separately.
+run_name: yolo26s_v2.1_960_s0
+model: yolo26s.pt
+data: data/processed/webui-v2.1
+seed: 0
+train:
+  imgsz: 960                 # 25 low_contrast boxes are < 8 px at 640
+  epochs: 100
+  patience: 30               # early stopping on val fitness
+  batch: 8                   # adjust after a memory probe on the target GPU; record the final value
+  optimizer: auto
+  deterministic: true
+  amp: true
+  # Augmentations: anything that alters colour/contrast, crops whole elements or mirrors
+  # the layout can create or erase a defect class, so it is off.
+  mosaic: 0.0                # mosaic crops elements at tile borders (looks like clipped_content)
+  close_mosaic: 0
+  mixup: 0.0
+  copy_paste: 0.0
+  hsv_h: 0.0
+  hsv_s: 0.0                 # low_contrast, style_inconsistency
+  hsv_v: 0.0
+  fliplr: 0.0
+  flipud: 0.0
+  degrees: 0.0               # misalignment includes rotations
+  shear: 0.0
+  perspective: 0.0
+  translate: 0.05
+  scale: 0.2

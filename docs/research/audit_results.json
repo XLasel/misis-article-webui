@@ -1,0 +1,174 @@
+{
+  "dataset": "data/raw/webui-anomaly-synth-v2 (импортированная копия; оригинал — архив Ксении)",
+  "images": 2300,
+  "unique_metadata_filenames": 2300,
+  "splits": {
+    "train": {
+      "normal": 1000,
+      "anomalous": 700
+    },
+    "val": {
+      "normal": 150,
+      "anomalous": 150
+    },
+    "test": {
+      "normal": 150,
+      "anomalous": 150
+    }
+  },
+  "boxes_by_class": {
+    "style_inconsistency": {
+      "val": 37,
+      "test": 39,
+      "train": 175
+    },
+    "overlap": {
+      "val": 36,
+      "train": 129,
+      "test": 25
+    },
+    "missing_content": {
+      "val": 34,
+      "train": 163,
+      "test": 40
+    },
+    "low_contrast": {
+      "test": 35,
+      "train": 178,
+      "val": 38
+    },
+    "misalignment": {
+      "test": 41,
+      "train": 195,
+      "val": 34
+    },
+    "clipped_content": {
+      "train": 173,
+      "val": 44,
+      "test": 35
+    },
+    "text_overflow": {
+      "train": 70,
+      "val": 15,
+      "test": 25
+    },
+    "broken_image": {
+      "train": 98,
+      "val": 22,
+      "test": 16
+    },
+    "distorted_image": {
+      "train": 44,
+      "val": 8,
+      "test": 14
+    }
+  },
+  "total_boxes": 1763,
+  "paired_pages": 1000,
+  "malformed_pairs": [],
+  "pair_leakage": [],
+  "byte_duplicate_groups": [
+    [
+      "images/test/p0245_n.jpg",
+      "images/test/p0245_a.jpg"
+    ],
+    [
+      "images/train/p0774_n.jpg",
+      "images/train/p0774_a.jpg"
+    ]
+  ],
+  "cross_split_byte_duplicates": [],
+  "identical_normal_anomalous_pairs": [
+    {
+      "pair_id": "p0245",
+      "split": "test",
+      "classes": "clipped_content"
+    },
+    {
+      "pair_id": "p0774",
+      "split": "train",
+      "classes": "style_inconsistency"
+    }
+  ],
+  "validation_errors": [],
+  "unlisted_images": [],
+  "missing_images": [],
+  "unlisted_labels": [],
+  "missing_labels": [],
+  "page_types_by_split": {
+    "train": [
+      "article",
+      "checkout",
+      "dashboard",
+      "feed",
+      "gallery",
+      "landing",
+      "login",
+      "pricing",
+      "product",
+      "settings",
+      "shop",
+      "table"
+    ],
+    "val": [
+      "article",
+      "checkout",
+      "dashboard",
+      "feed",
+      "gallery",
+      "landing",
+      "login",
+      "pricing",
+      "product",
+      "settings",
+      "shop",
+      "table"
+    ],
+    "test": [
+      "article",
+      "checkout",
+      "dashboard",
+      "feed",
+      "gallery",
+      "landing",
+      "login",
+      "pricing",
+      "product",
+      "settings",
+      "shop",
+      "table"
+    ]
+  },
+  "styles_by_split": {
+    "train": [
+      "brutal",
+      "corporate",
+      "flat",
+      "glass",
+      "gradient",
+      "material",
+      "minimal",
+      "soft"
+    ],
+    "val": [
+      "brutal",
+      "corporate",
+      "flat",
+      "glass",
+      "gradient",
+      "material",
+      "minimal",
+      "soft"
+    ],
+    "test": [
+      "brutal",
+      "corporate",
+      "flat",
+      "glass",
+      "gradient",
+      "material",
+      "minimal",
+      "soft"
+    ]
+  }
+}

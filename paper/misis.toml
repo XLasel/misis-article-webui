@@ -1,0 +1,15 @@
+authors = [
+  {name = "Екатерина Алексеевна Булгакова", affiliation = "МПИ-26-1-2, кафедра инженерной кибернетики НИТУ «МИСИС»", city = "Москва, Россия", email = ""},
+  {name = "Ксения Павловна Карпова", affiliation = "МПИ-26-1-2, кафедра инженерной кибернетики НИТУ «МИСИС»", city = "Москва, Россия", email = ""},
+]
+grnti = "28.23.15"
+asjc = "1707"
+oecd = "1.2"
+
+[dataset]
+url = "https://github.com/XLasel/misis-article-webui/releases/download/v1.0/WebUI-data.zip"
+checked = "2026-12-20"
+
+[code]
+url = "https://github.com/XLasel/misis-article-webui"
+checked = "2026-12-20"

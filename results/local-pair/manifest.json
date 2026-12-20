@@ -1,0 +1,830 @@
+[
+  {
+    "id": "pub_finance",
+    "url": "https://tsutmb.ru/sveden/budget/",
+    "kind": "clip",
+    "note": "У ссылки «Финансово-хозяйственная деятельность» на странице вуза конец слова «деятельность» отсекается правой границей. При 400 и 465 пикселях первая строка ссылки видна целиком. Другие надписи на странице не входят в разметку.",
+    "box": [
+      20,
+      285,
+      315,
+      23
+    ],
+    "repeat_box": [
+      20,
+      285,
+      315,
+      23
+    ],
+    "good_box": [
+      20,
+      285,
+      360,
+      23
+    ],
+    "ok_box": [
+      20,
+      285,
+      360,
+      23
+    ],
+    "selector": "div:nth-child(7)>div:nth-child(2)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>a:nth-child(1)>div:nth-child(1)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 400,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "c340571b9881a8c90752e1f1f877fae4976f9f8392bcd4730d957e0ee02c15b4",
+      "utc": "2026-12-19T20:59:33.482301+00:00"
+    },
+    "bad": {
+      "width": 335,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "f7fab5cb595bb16c3f72916bdc7255936ace14a8e85067e58fc6f1dd842f3464",
+      "utc": "2026-12-19T20:59:25.289042+00:00"
+    },
+    "good2": {
+      "width": 400,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "c340571b9881a8c90752e1f1f877fae4976f9f8392bcd4730d957e0ee02c15b4",
+      "utc": "2026-12-19T21:00:02.739900+00:00"
+    },
+    "bad2": {
+      "width": 335,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "f7fab5cb595bb16c3f72916bdc7255936ace14a8e85067e58fc6f1dd842f3464",
+      "utc": "2026-12-19T20:59:54.137347+00:00"
+    },
+    "ok": {
+      "width": 465,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "5afa080d29d4715627090970665ddbf284229e9f7dad43dab638350830470ae2",
+      "utc": "2026-12-19T20:59:37.081070+00:00"
+    }
+  },
+  {
+    "id": "pub_news",
+    "url": "https://now40.ru/",
+    "kind": "overlap",
+    "note": "Последняя буква названия рубрики «Происшествия» пересекается с открывающей кавычкой второй строки заголовка о трассе «Калуга — Медынь». При 625 и 710 пикселях рубрика находится над заголовком. Рамка охватывает рубрику и заголовок целиком.",
+    "box": [
+      60,
+      356,
+      424,
+      59
+    ],
+    "repeat_box": [
+      60,
+      356,
+      424,
+      59
+    ],
+    "good_box": [
+      35,
+      516,
+      248,
+      83
+    ],
+    "ok_box": [
+      35,
+      434,
+      263,
+      84
+    ],
+    "selector": "#main-content>div:nth-child(1)>div:nth-child(2)>section:nth-child(1)>div:nth-child(1)>section:nth-child(4)>div:nth-child(2)>a:nth-child(9)>span:nth-child(1), #main-content>div:nth-child(1)>div:nth-child(2)>section:nth-child(1)>div:nth-child(1)>section:nth-child(4)>div:nth-child(2)>a:nth-child(9)>strong:nth-child(2)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 625,
+      "height": 900,
+      "scroll_y": 2140,
+      "sha256": "8814c9e4488d5ff14572871c070c9c3cae7867a1ff8364ddb9770e5530ab5488",
+      "utc": "2026-12-19T20:59:02.268899+00:00"
+    },
+    "bad": {
+      "width": 540,
+      "height": 900,
+      "scroll_y": 2140,
+      "sha256": "25821a825656c0d1967c8e6348952c34a326716dfddb6e76f9f5a823ee3dcc6a",
+      "utc": "2026-12-19T20:57:47.513986+00:00"
+    },
+    "good2": {
+      "width": 625,
+      "height": 900,
+      "scroll_y": 2140,
+      "sha256": "8814c9e4488d5ff14572871c070c9c3cae7867a1ff8364ddb9770e5530ab5488",
+      "utc": "2026-12-19T20:58:42.370321+00:00"
+    },
+    "bad2": {
+      "width": 540,
+      "height": 900,
+      "scroll_y": 2140,
+      "sha256": "25821a825656c0d1967c8e6348952c34a326716dfddb6e76f9f5a823ee3dcc6a",
+      "utc": "2026-12-19T20:58:27.224248+00:00"
+    },
+    "ok": {
+      "width": 710,
+      "height": 900,
+      "scroll_y": 2140,
+      "sha256": "cd53d864e8b8408a3a6c3a1a8401257b74ffc17f9443430692a663d01b371d6c",
+      "utc": "2026-12-19T21:00:11.430733+00:00"
+    }
+  },
+  {
+    "id": "pub_music",
+    "url": "https://volfilarmonia.ru/vtorostepennyie-straniczyi/kontaktyi.html",
+    "kind": "clip",
+    "note": "У должности «Заместитель генерального директора» конец первой строки уходит за правую границу окна. При 812 и 855 пикселях слово «генерального» целиком видно. Горизонтальная прокрутка заблокирована. На странице движутся декоративные снежинки.",
+    "box": [
+      585,
+      270,
+      184,
+      21
+    ],
+    "repeat_box": [
+      585,
+      270,
+      184,
+      21
+    ],
+    "good_box": [
+      606,
+      270,
+      206,
+      21
+    ],
+    "ok_box": [
+      628,
+      270,
+      205,
+      21
+    ],
+    "selector": "div:nth-child(7)>div:nth-child(5)>div:nth-child(2)>div:nth-child(2)>p:nth-child(2)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 812,
+      "height": 900,
+      "scroll_y": 430,
+      "sha256": "95823addad09925eeaa3a2302ccebfe50f58db485ba22418269a84ea7802bca2",
+      "utc": "2026-12-19T20:52:45.021509+00:00"
+    },
+    "bad": {
+      "width": 769,
+      "height": 900,
+      "scroll_y": 430,
+      "sha256": "498393a356f96acc4fbb4eca76bfedbcdc607f022e64acf3e661d69270baea2f",
+      "utc": "2026-12-19T20:52:25.634295+00:00"
+    },
+    "good2": {
+      "width": 812,
+      "height": 900,
+      "scroll_y": 430,
+      "sha256": "cf3ea4acf092b6b28061dea588a565fe0adc69afed9a641ac3938290d13c2d95",
+      "utc": "2026-12-19T20:54:28.293633+00:00"
+    },
+    "bad2": {
+      "width": 769,
+      "height": 900,
+      "scroll_y": 430,
+      "sha256": "b747d5c80e70733fb2fd759d32b1d44cb218006c3fb5d5ff2ab8a17187a25756",
+      "utc": "2026-12-19T20:54:12.346704+00:00"
+    },
+    "ok": {
+      "width": 855,
+      "height": 900,
+      "scroll_y": 430,
+      "sha256": "e216ab70e149576eb71f19e395fe9cb4ea70816e2acc1645b7f5880c77b402e3",
+      "utc": "2026-12-19T20:53:56.689966+00:00"
+    }
+  },
+  {
+    "id": "pub_tbook",
+    "url": "https://www.bsu.ru/tbook/",
+    "kind": "overlap",
+    "note": "Ссылка «Поступающим» в главном меню накладывается на «Контакты» в шапке телефонного справочника. При 1310 и 1440 пикселях надписи разделены.",
+    "box": [
+      795,
+      167,
+      225,
+      37
+    ],
+    "repeat_box": [
+      795,
+      167,
+      225,
+      37
+    ],
+    "good_box": [
+      865,
+      167,
+      295,
+      37
+    ],
+    "ok_box": [
+      930,
+      167,
+      360,
+      37
+    ],
+    "selector": "#main_menu>span:nth-child(1)>span:nth-child(4)>a:nth-child(1), #head>div:nth-child(4)>div:nth-child(4)>div:nth-child(3)>a:nth-child(1)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1310,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "5aef462936f3f4fccf103b8cd993d797c7ec98362a1c250a998f910e089126ec",
+      "utc": "2026-12-19T20:54:34.429497+00:00"
+    },
+    "bad": {
+      "width": 1170,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "5f5fdb2b0a32049835934a8f51ca331aedc0aab47fc7ef3e2278c560ca4a035d",
+      "utc": "2026-12-19T20:54:19.807929+00:00"
+    },
+    "good2": {
+      "width": 1310,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "5aef462936f3f4fccf103b8cd993d797c7ec98362a1c250a998f910e089126ec",
+      "utc": "2026-12-19T20:55:18.795017+00:00"
+    },
+    "bad2": {
+      "width": 1170,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "5f5fdb2b0a32049835934a8f51ca331aedc0aab47fc7ef3e2278c560ca4a035d",
+      "utc": "2026-12-19T20:55:03.841602+00:00"
+    },
+    "ok": {
+      "width": 1440,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "00f4568442da20f4b235632f41e5f0a65057b18042c0866d3b686cb99a8e0410",
+      "utc": "2026-12-19T20:54:49.039616+00:00"
+    }
+  },
+  {
+    "id": "pub_edu",
+    "url": "https://hgiik.ru/sveden/paid-edu",
+    "kind": "clip",
+    "note": "В заголовке «Платные образовательные услуги» правая граница отсекает часть последней буквы в слове «образовательные». При 333 и 346 пикселях строка видна целиком. Во всех кадрах есть затемняющий фон окна настроек cookies, сама панель не пересекается с размеченной строкой.",
+    "box": [
+      35,
+      150,
+      285,
+      43
+    ],
+    "repeat_box": [
+      35,
+      150,
+      285,
+      43
+    ],
+    "good_box": [
+      35,
+      103,
+      296,
+      43
+    ],
+    "ok_box": [
+      35,
+      55,
+      296,
+      43
+    ],
+    "selector": "#sp-component>div:nth-child(1)>div:nth-child(3)>div:nth-child(2)>h1:nth-child(1)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 333,
+      "height": 900,
+      "scroll_y": 1034,
+      "sha256": "8389ce98642d054c6a2f2ec6d379619d43db0d4d596ade33a6b4c2ea8270dc07",
+      "utc": "2026-12-19T20:56:03.784492+00:00"
+    },
+    "bad": {
+      "width": 320,
+      "height": 900,
+      "scroll_y": 1034,
+      "sha256": "fad8a7739e4e3d9560f89b68cddc76fe77a75ca91ccf34cbc4b8d87095e097ca",
+      "utc": "2026-12-19T20:55:57.918100+00:00"
+    },
+    "good2": {
+      "width": 333,
+      "height": 900,
+      "scroll_y": 1034,
+      "sha256": "8389ce98642d054c6a2f2ec6d379619d43db0d4d596ade33a6b4c2ea8270dc07",
+      "utc": "2026-12-19T20:57:01.073497+00:00"
+    },
+    "bad2": {
+      "width": 320,
+      "height": 900,
+      "scroll_y": 1034,
+      "sha256": "fad8a7739e4e3d9560f89b68cddc76fe77a75ca91ccf34cbc4b8d87095e097ca",
+      "utc": "2026-12-19T20:56:20.602746+00:00"
+    },
+    "ok": {
+      "width": 346,
+      "height": 900,
+      "scroll_y": 1034,
+      "sha256": "ba68cce863c21e43941a1d493a8ec4d70f3a2e445b267e5716f137a1e3958c34",
+      "utc": "2026-12-19T20:56:09.418555+00:00"
+    }
+  },
+  {
+    "id": "svc_clean",
+    "url": "https://chistonsk.ru/%D1%86%D0%B5%D0%BD%D1%8B/",
+    "kind": "overlap",
+    "note": "При ширине 768 пикселей последние цифры первого телефона напечатаны поверх слова «Клининговый». При 766 и 764 пикселях телефон расположен ниже названия.",
+    "box": [
+      174,
+      43,
+      306,
+      59
+    ],
+    "repeat_box": [
+      174,
+      43,
+      306,
+      59
+    ],
+    "good_box": [
+      28,
+      190,
+      463,
+      94
+    ],
+    "ok_box": [
+      28,
+      190,
+      463,
+      94
+    ],
+    "selector": "body>div:nth-child(1)>section:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>section:nth-child(2)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>h2:nth-child(1)>span:nth-child(1), body>div:nth-child(1)>section:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>section:nth-child(2)>div:nth-child(1)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>ul:nth-child(1)>li:nth-child(1)>a:nth-child(1)>span:nth-child(2)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 766,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "1e7d412a5bf3caeb3f4d1ba7ca084bf29dae8e3e1f827f97774ba477dbadfa6d",
+      "utc": "2026-12-19T20:51:11.467953+00:00"
+    },
+    "bad": {
+      "width": 768,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "36f08b99e57e1e923daf6bb84ee793c525988e56d71e5c5b809c4a0fba05fbc3",
+      "utc": "2026-12-19T20:51:07.344307+00:00"
+    },
+    "good2": {
+      "width": 766,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "1e7d412a5bf3caeb3f4d1ba7ca084bf29dae8e3e1f827f97774ba477dbadfa6d",
+      "utc": "2026-12-19T20:51:20.484833+00:00"
+    },
+    "bad2": {
+      "width": 768,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "36f08b99e57e1e923daf6bb84ee793c525988e56d71e5c5b809c4a0fba05fbc3",
+      "utc": "2026-12-19T20:51:15.506273+00:00"
+    },
+    "ok": {
+      "width": 764,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "213acb918a82517286bdce30909d88e0f04ba22d7c2ca5aaf21323586dbd33bb",
+      "utc": "2026-12-19T20:51:24.292603+00:00"
+    }
+  },
+  {
+    "id": "svc_atelier",
+    "url": "https://atelie-lab.ru/price/",
+    "kind": "clip",
+    "note": "При ширине 769 пикселей правая граница формы отсекает окончание слова «соглашение» в строке «принимаю соглашение». При 865 и 961 пикселе строка читается целиком.",
+    "box": [
+      392,
+      757,
+      146,
+      18
+    ],
+    "repeat_box": [
+      392,
+      757,
+      146,
+      18
+    ],
+    "good_box": [
+      464,
+      468,
+      168,
+      18
+    ],
+    "ok_box": [
+      536,
+      799,
+      184,
+      20
+    ],
+    "selector": "body>div:nth-child(3)>footer:nth-child(8)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>form:nth-child(1)>div:nth-child(2)>div:nth-child(2)>section:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>section:nth-child(3)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>p:nth-child(1), body>div:nth-child(3)>footer:nth-child(8)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>form:nth-child(1)>div:nth-child(2)>div:nth-child(2)>section:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>section:nth-child(3)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>p:nth-child(1)>a:nth-child(1)>u:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 865,
+      "height": 900,
+      "scroll_y": 5680,
+      "sha256": "8698a9f7e2f1f0decb448dcea63ce373b7379ecea06567d8f625ca03598837d1",
+      "utc": "2026-12-19T20:51:19.724488+00:00"
+    },
+    "bad": {
+      "width": 769,
+      "height": 900,
+      "scroll_y": 5680,
+      "sha256": "660ef4b61a4c43d33416619bcecd4b2d1a4a51440f9c885c538912396da7f0a2",
+      "utc": "2026-12-19T20:51:08.019133+00:00"
+    },
+    "good2": {
+      "width": 865,
+      "height": 900,
+      "scroll_y": 5680,
+      "sha256": "7cde5008c0315f91a78c529de4d0c8ba12c7bcf2b15de182c534e18722a7c653",
+      "utc": "2026-12-19T20:51:32.738362+00:00"
+    },
+    "bad2": {
+      "width": 769,
+      "height": 900,
+      "scroll_y": 5680,
+      "sha256": "660ef4b61a4c43d33416619bcecd4b2d1a4a51440f9c885c538912396da7f0a2",
+      "utc": "2026-12-19T20:51:26.845265+00:00"
+    },
+    "ok": {
+      "width": 961,
+      "height": 900,
+      "scroll_y": 5680,
+      "sha256": "047087fa36e6ce70cee73c1e521290aaaf672e2fd2a267f7e034a71fe47efe55",
+      "utc": "2026-12-19T20:51:38.404974+00:00"
+    }
+  },
+  {
+    "id": "svc_studio",
+    "url": "https://background-omsk.ru/services",
+    "kind": "clip",
+    "note": "При ширине 360 пикселей край боковой панели обрезает слово «Новогодние». При 445 и 530 пикселях слово читается целиком.",
+    "box": [
+      20,
+      323,
+      70,
+      15
+    ],
+    "repeat_box": [
+      20,
+      323,
+      70,
+      15
+    ],
+    "good_box": [
+      20,
+      289,
+      85,
+      15
+    ],
+    "ok_box": [
+      20,
+      272,
+      85,
+      15
+    ],
+    "selector": "body>div:nth-child(1)>aside:nth-child(1)>div:nth-child(1)>div:nth-child(1)>ul:nth-child(1)>li:nth-child(5)>a:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 445,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "fa6892c2bd9d3ab9b2819054e938e08f459f8bc17ab44a4d4e420bb16f3d682a",
+      "utc": "2026-12-19T20:51:13.551620+00:00"
+    },
+    "bad": {
+      "width": 360,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "84819692c48e44b02b2629dd91dca9738d39ef0d9b8f65898992c0f66163a44c",
+      "utc": "2026-12-19T20:51:08.449830+00:00"
+    },
+    "good2": {
+      "width": 445,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "fa6892c2bd9d3ab9b2819054e938e08f459f8bc17ab44a4d4e420bb16f3d682a",
+      "utc": "2026-12-19T20:51:24.293802+00:00"
+    },
+    "bad2": {
+      "width": 360,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "84819692c48e44b02b2629dd91dca9738d39ef0d9b8f65898992c0f66163a44c",
+      "utc": "2026-12-19T20:51:19.438595+00:00"
+    },
+    "ok": {
+      "width": 530,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "46aa346a7a77c9e82c3b11a50506e746db3ffb4cb958153624caa7ba5ca58cde",
+      "utc": "2026-12-19T20:51:29.860322+00:00"
+    }
+  },
+  {
+    "id": "svc_cards",
+    "url": "https://iskra34.ru/press/vizitki",
+    "kind": "clip",
+    "note": "При ширине 399 пикселей пропадает конец вопроса о материале для печати визиток. При 480 и 561 пикселе читается слово «визиток» и виден вопросительный знак.",
+    "box": [
+      37,
+      528,
+      362,
+      16
+    ],
+    "repeat_box": [
+      37,
+      528,
+      362,
+      16
+    ],
+    "good_box": [
+      37,
+      450,
+      403,
+      16
+    ],
+    "ok_box": [
+      37,
+      414,
+      403,
+      16
+    ],
+    "selector": "body>div:nth-child(5)>div:nth-child(5)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)>p:nth-child(1)>b:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 480,
+      "height": 900,
+      "scroll_y": 1250,
+      "sha256": "9d1475a186890eed2880d4ec8fc495405199e6e2c5b28f4154784160fe271393",
+      "utc": "2026-12-19T20:52:02.256420+00:00"
+    },
+    "bad": {
+      "width": 399,
+      "height": 900,
+      "scroll_y": 1250,
+      "sha256": "e5592c61d672a0d2f4fa1d1f3bd3ef335de41b77b2066f0aeaf25837df922d58",
+      "utc": "2026-12-19T20:51:54.904725+00:00"
+    },
+    "good2": {
+      "width": 480,
+      "height": 900,
+      "scroll_y": 1250,
+      "sha256": "9d1475a186890eed2880d4ec8fc495405199e6e2c5b28f4154784160fe271393",
+      "utc": "2026-12-19T20:52:16.569082+00:00"
+    },
+    "bad2": {
+      "width": 399,
+      "height": 900,
+      "scroll_y": 1250,
+      "sha256": "e5592c61d672a0d2f4fa1d1f3bd3ef335de41b77b2066f0aeaf25837df922d58",
+      "utc": "2026-12-19T20:52:09.373007+00:00"
+    },
+    "ok": {
+      "width": 561,
+      "height": 900,
+      "scroll_y": 1250,
+      "sha256": "8cf887cf1c7ad6d76361d86a0343eca09e7579163bdbedd82f211cf694192c8a",
+      "utc": "2026-12-19T20:52:25.274061+00:00"
+    }
+  },
+  {
+    "id": "svc_photo",
+    "url": "https://studiosigma.ru/",
+    "kind": "clip",
+    "note": "При ширине 768 пикселей первая строка заголовка о вечеринке в фотостудии обрывается внутри последнего слова. При 810 и 852 пикселях видны и последние буквы «ся».",
+    "box": [
+      31,
+      516,
+      737,
+      42
+    ],
+    "repeat_box": [
+      31,
+      516,
+      737,
+      42
+    ],
+    "good_box": [
+      32,
+      516,
+      768,
+      42
+    ],
+    "ok_box": [
+      34,
+      516,
+      768,
+      42
+    ],
+    "selector": "body>div:nth-child(1)>div:nth-child(2)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>h1:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 810,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "827d74e2cf61ebcca8dc27939699bdf4f371a8dc841d74495965b9e718801f4a",
+      "utc": "2026-12-19T20:52:32.555841+00:00"
+    },
+    "bad": {
+      "width": 768,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "4a719d2752726770b55fbddcc05696ec9ccec91a9ce76be228442764727514ca",
+      "utc": "2026-12-19T20:52:24.673670+00:00"
+    },
+    "good2": {
+      "width": 810,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "355df34e63507c054dcf8dc57ca3e4bb4f2f6bffe41e6e1532921b9bbe6d6b83",
+      "utc": "2026-12-19T20:52:47.663345+00:00"
+    },
+    "bad2": {
+      "width": 768,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "46de7ab6ce051496d79e9781745eded3cc17f8374d3bfea046d845d177390def",
+      "utc": "2026-12-19T20:52:39.685076+00:00"
+    },
+    "ok": {
+      "width": 852,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "3f038493468a5eda736c82b1ca3d89e9b23edbe19d53dff862c3b210a66e9a03",
+      "utc": "2026-12-19T20:52:54.465672+00:00"
+    }
+  },
+  {
+    "id": "svc_trees",
+    "url": "https://zelengorod.com/prodazha/",
+    "kind": "clip",
+    "note": "При ширине 340 пикселей из заголовка «Цена, руб.» исчезает обозначение единицы измерения. При 391 и 442 пикселях заголовок читается целиком.",
+    "box": [
+      306,
+      193,
+      34,
+      19
+    ],
+    "repeat_box": [
+      306,
+      193,
+      34,
+      19
+    ],
+    "good_box": [
+      306,
+      170,
+      64,
+      19
+    ],
+    "ok_box": [
+      352,
+      141,
+      64,
+      19
+    ],
+    "selector": "body>div:nth-child(5)>main:nth-child(3)>div:nth-child(1)>div:nth-child(1)>table:nth-child(7)>tbody:nth-child(1)>tr:nth-child(1)>td:nth-child(3)>p:nth-child(1)>strong:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 391,
+      "height": 800,
+      "scroll_y": 441,
+      "sha256": "6363f795de67812d9afd658352b6f53cb2c1d6e1d3381c3619019e034a9ecb20",
+      "utc": "2026-12-19T20:54:36.554293+00:00"
+    },
+    "bad": {
+      "width": 340,
+      "height": 800,
+      "scroll_y": 441,
+      "sha256": "9543f3845a36a22ea0ac82517c416608e9ffa402d55cbe793055bca62e569fa0",
+      "utc": "2026-12-19T20:52:50.684193+00:00"
+    },
+    "good2": {
+      "width": 391,
+      "height": 800,
+      "scroll_y": 441,
+      "sha256": "6363f795de67812d9afd658352b6f53cb2c1d6e1d3381c3619019e034a9ecb20",
+      "utc": "2026-12-19T20:53:14.428865+00:00"
+    },
+    "bad2": {
+      "width": 340,
+      "height": 800,
+      "scroll_y": 441,
+      "sha256": "9543f3845a36a22ea0ac82517c416608e9ffa402d55cbe793055bca62e569fa0",
+      "utc": "2026-12-19T20:53:06.797740+00:00"
+    },
+    "ok": {
+      "width": 442,
+      "height": 800,
+      "scroll_y": 441,
+      "sha256": "232ec1aebdcdd0ff7aa454e276e145294e7e4032b9dada1355c5be4ccc5acd6c",
+      "utc": "2026-12-19T20:53:20.197602+00:00"
+    }
+  },
+  {
+    "id": "svc_promo",
+    "url": "https://marketosy.ru/porfolio_school",
+    "kind": "clip",
+    "note": "При ширине 320 пикселей в строке с названием агентства слово «года» обрывается после «го». При 352 и 384 пикселях строка помещается целиком.",
+    "box": [
+      20,
+      105,
+      300,
+      15
+    ],
+    "repeat_box": [
+      20,
+      105,
+      300,
+      15
+    ],
+    "good_box": [
+      20,
+      105,
+      320,
+      15
+    ],
+    "ok_box": [
+      20,
+      105,
+      320,
+      15
+    ],
+    "selector": "body>main:nth-child(2)>section:nth-child(1)>div:nth-child(1)>div:nth-child(1)>p:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 352,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "62d03720cdaac1ae46bab2dcc79a220098f7351fe8fad7c52e07e66e8e87bd9b",
+      "utc": "2026-12-19T20:54:38.062543+00:00"
+    },
+    "bad": {
+      "width": 320,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "58075cb75d1760ad5810e70122fbc33dcfb7ecb0c99a1fb258455a045c4cfa90",
+      "utc": "2026-12-19T20:54:34.491657+00:00"
+    },
+    "good2": {
+      "width": 352,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "62d03720cdaac1ae46bab2dcc79a220098f7351fe8fad7c52e07e66e8e87bd9b",
+      "utc": "2026-12-19T20:54:45.201668+00:00"
+    },
+    "bad2": {
+      "width": 320,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "58075cb75d1760ad5810e70122fbc33dcfb7ecb0c99a1fb258455a045c4cfa90",
+      "utc": "2026-12-19T20:54:41.614963+00:00"
+    },
+    "ok": {
+      "width": 384,
+      "height": 800,
+      "scroll_y": 0,
+      "sha256": "9fcbbbcff7fe2fb7280ec5d16b97243f64b2d68725b85a1935924786a76ed005",
+      "utc": "2026-12-19T20:54:48.810423+00:00"
+    }
+  }
+]

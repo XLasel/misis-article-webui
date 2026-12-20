@@ -1,0 +1,86 @@
+{
+  "code": {
+    "commit": "52ff55da65444cdb13036b7e0f99a57fe1bf6f57",
+    "dirty": false,
+    "branch": "exp/local-pair"
+  },
+  "development": false,
+  "started": "2026-12-19T21:00:32+00:00",
+  "environment": {
+    "python": "3.12.15",
+    "platform": "macOS-26.7.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "cuda_available": false,
+    "mps_available": true,
+    "ultralytics": "8.4.207",
+    "albumentations": null,
+    "cpu": "Apple M5",
+    "numpy": "2.5.4",
+    "opencv": "5.0.0",
+    "onnxruntime": "1.32.0",
+    "rapidocr": "1.4.4"
+  },
+  "pinned": {
+    "experiments/local-pair/README.md": "0f61493bc872243af96b61e660009a4034896a4979bbf828025473955bcd63c0",
+    "experiments/local-pair/freeze.md": "2b009546fe6c34b7274daf3107dd2bc0e002ed90fb3468a2203f9ef338473005",
+    "experiments/ru-pages/sites.json": "06a05a2124bd55e4ed1d2aacae95771c932cc12bd12205328d00228b9093d9d3",
+    "experiments/screen-only/sites.json": "d5412c4ada084f704f75d24579b17520400c8b9b5f87a0c310c03ac4a75b6cc7",
+    "results/natural-layout/manifest.json": "9153d87fb8975a004681d3eeca6f18f73efb0fe9101e6605fdac51c773aa3c5d",
+    "results/line-net/run.json": "434bf42c60d55e2879fc9866bb73896a9b08b756363342cb4be1acc46bba86e4",
+    "results/final/selection.json": "acf0d40b684bf6a50e7a1fbf3f4a9c692362d30878570fd45e281fffe5c8e267",
+    "results/price288/freeze.json": "c4cd4455d343e13bb04b1593f87a19987e9f663da27ec778d80fb909057d00c8",
+    "scripts/local_pair.py": "75d3e328faa51da8c3582200169de47327cfde042cb2f391d7a64723370e3fd2",
+    "scripts/local_pair_trial.py": "c54663745713199132953325df47af343eb87649323941b585fac03640298182",
+    "scripts/local_pair_rank.py": "1d43e0024e696fedd71c90e2adeeadb24f84199253956f8c2b371ae519926042",
+    "scripts/line_net.py": "37d1b55f9610fb4ed663fab0dbdadd0be1c38056683b1dd781650d0da4651176",
+    "scripts/natural_trial.py": "fe31256ac11b3c1e50d5cea227a64486da3a82f90b31a569714c7529c7fc4b15",
+    "scripts/screen_methods.py": "9acb642405deec33ac4540841d04d55a7e22233c4dc98fe8d53a403fb41a3185",
+    "scripts/screen_trial.py": "8fa31273857640277e06d74fca75da3dcfbe7e518aa2fae782761fdf6f19826b",
+    "scripts/ru_trial.py": "24ca79c63a65221a53632ae3536ea37ab0db869eb656570b9e93665fbc0e7a9d",
+    "scripts/ru_methods.py": "f5ea7b2ad82b35a9a415f4d8dae2569cd7226b28fb03abc40d133cfea548803d",
+    "scripts/price_trial.py": "6449e7a132ec751c05f3e4f79d3c2919cfbf999a4c633bbc74695988a21964b8",
+    "scripts/run_reference.py": "868b3df9fdb763a9895098fda61a09b3e90b9bd07362a6a7a03145760b4880fb",
+    "scripts/shift_baseline.py": "ea9fefc4d0bd042de9655f8b146620e5f7510590834ab5507f29c139767842eb",
+    "scripts/reference_input.py": "336a2761ae5ed74c8b0e7b4d01f75644964344f95b4e3d96b38452bfe7e50efd"
+  },
+  "manifest": "fd9cab64d63da0adb7121969044fd1269a60b5c1fac1ae89197587e0c40ef14d",
+  "cutoff": 0.8,
+  "ocr": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
+  "cnn": "2dbac9f9bfb4a8882a15178cd00796dc65c69dac75bf8e0db85bba3d2e7cfe32",
+  "yolo": "3c404bd3c747cf460e7e1e090b7baa00326c19bc617a4785dd54777007c09832",
+  "legacy": [
+    {
+      "seed": 0,
+      "reference": "58be1ba5c73f5014a99c8bd0faa78010b64ff17c50131de9a156c37c1cb2eb1e",
+      "projection": "983e7f1201b570aedac2773146fb614a0f349dc60fadf42fab152d7672ce6129",
+      "threshold": 0.22783689200878143
+    },
+    {
+      "seed": 1,
+      "reference": "f051aa42c08f406f8c1234c2dd86b01b1e5c1f3211f08e6488f5092b379fe2da",
+      "projection": "a3a6e01683a6c0331f1656da7bc9449ca0b1d701f978d0f0d6fcf4ac50f56740",
+      "threshold": 0.31675857305526733
+    },
+    {
+      "seed": 2,
+      "reference": "f6075ed1dc7f4c7fa53cfb0674625d7a1b343e93ea4fd404144f3bf67415e78c",
+      "projection": "5b758b59b9d8729a2c85e96a1b68a5447795394c167650b3b3564bac61727089",
+      "threshold": 0.5760517716407776
+    }
+  ],
+  "settings": {
+    "cpu": true,
+    "threads": 3,
+    "opencv_threads": 1,
+    "precision": "float32",
+    "legacy_align": "common top left, zero-pad to 32",
+    "single_size": 960,
+    "single_cut": 0.03,
+    "nms": 0.45,
+    "top": 3
+  },
+  "evidence": "2aed133ce38ded56497b5fc489e91cb37130c1884602dbba228478c8e4fb9974",
+  "rows": "e9d00191f40db55b3cff052b722dc2d04b1632fb3aba38ad3884eecdcb35bd82",
+  "finished": "2026-12-19T21:01:05+00:00"
+}

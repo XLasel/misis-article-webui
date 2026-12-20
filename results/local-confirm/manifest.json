@@ -1,0 +1,761 @@
+[
+  {
+    "id": "car_garage",
+    "url": "https://stoavtomaster.ru/",
+    "kind": "clip",
+    "note": "На странице автосервиса справа в контактах обрезана часть названия «г. Ростов-на-Дону». Надпись в обоих узких кадрах видна выше баннера, а на двух более широких окнах город указан полностью.",
+    "box": [
+      902,
+      826,
+      88,
+      17
+    ],
+    "repeat_box": [
+      902,
+      826,
+      88,
+      17
+    ],
+    "good_box": [
+      902,
+      395,
+      125,
+      17
+    ],
+    "ok_box": [
+      902,
+      395,
+      125,
+      17
+    ],
+    "selector": "#text-6>div:nth-child(2)>p:nth-child(1)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1058,
+      "height": 900,
+      "scroll_y": 4610,
+      "sha256": "2837f2f1f020b9cb737c8992d36f295eed2a76d2208b4dfbfbe8b98e65009b83",
+      "utc": "2026-12-19T21:12:03.557968+00:00"
+    },
+    "bad": {
+      "width": 990,
+      "height": 900,
+      "scroll_y": 4610,
+      "sha256": "b169d2dd55c28976dac3403b3e741fe866d6e019507eefda41c959383b69cbe6",
+      "utc": "2026-12-19T21:11:22.941617+00:00"
+    },
+    "good2": {
+      "width": 1058,
+      "height": 900,
+      "scroll_y": 4610,
+      "sha256": "7302dc78cdc56d1855e55b89b4ac8d9eb087d999969123efff6bfa41af11dbfe",
+      "utc": "2026-12-19T21:12:25.603954+00:00"
+    },
+    "bad2": {
+      "width": 990,
+      "height": 900,
+      "scroll_y": 4610,
+      "sha256": "fbc7ac5e4b63daddd87d55492ea73e5653859335ca6be6a26fcebd9c88e3834a",
+      "utc": "2026-12-19T21:12:17.997165+00:00"
+    },
+    "ok": {
+      "width": 1126,
+      "height": 900,
+      "scroll_y": 4610,
+      "sha256": "b1afa9a36abb8a6499f54d6cd3962c1f7be6d733a9834bb47c9d29f97fa0a06b",
+      "utc": "2026-12-19T21:12:11.239874+00:00"
+    }
+  },
+  {
+    "id": "car_office",
+    "url": "https://notarius-tomsk.ru/tarif",
+    "kind": "overlap",
+    "note": "В контактном блоке ссылка на Telegram заходит на последние буквы названия канала связи. При 1030 и 1090 пикселях между надписью и ссылкой есть промежуток. На сайте отмечены недоступные изображения вне размеченного текста.",
+    "box": [
+      540,
+      371,
+      221,
+      22
+    ],
+    "repeat_box": [
+      540,
+      371,
+      221,
+      22
+    ],
+    "good_box": [
+      584,
+      340,
+      228,
+      19
+    ],
+    "ok_box": [
+      614,
+      340,
+      228,
+      19
+    ],
+    "selector": "#contact>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(10)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>p:nth-child(1)>span:nth-child(1)>span:nth-child(1)>strong:nth-child(1), #contact>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(10)>div:nth-child(1)>div:nth-child(1)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>p:nth-child(1)>a:nth-child(1)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1030,
+      "height": 900,
+      "scroll_y": 1510,
+      "sha256": "6bfc3c8a9be73961ed7ca79fd9bb6f95ab6cf1f210a2b58f9c06a3d2f55faf25",
+      "utc": "2026-12-19T21:08:49.294026+00:00"
+    },
+    "bad": {
+      "width": 970,
+      "height": 900,
+      "scroll_y": 1510,
+      "sha256": "df6d77c54dc239848f916adb96b999cfd61dd3a53cd400c3cf7ea2e1c812f490",
+      "utc": "2026-12-19T21:08:15.314722+00:00"
+    },
+    "good2": {
+      "width": 1030,
+      "height": 900,
+      "scroll_y": 1510,
+      "sha256": "1d2681bfcc27a40f72e8d19e9b19c1495d2849753125c17b121222d312fbc2f4",
+      "utc": "2026-12-19T21:10:19.728779+00:00"
+    },
+    "bad2": {
+      "width": 970,
+      "height": 900,
+      "scroll_y": 1510,
+      "sha256": "152bb4915c2447504b633c060efa963bd1e5a270e65a0339195feab1c7a2f69d",
+      "utc": "2026-12-19T21:09:47.937193+00:00"
+    },
+    "ok": {
+      "width": 1090,
+      "height": 900,
+      "scroll_y": 1510,
+      "sha256": "0569e55b6353c74f23a52645c54d2d986da9412ce52ca6526bb66acc14360744",
+      "utc": "2026-12-19T21:09:19.292710+00:00"
+    }
+  },
+  {
+    "id": "car_arena",
+    "url": "https://avatar-planet.ru/content/price",
+    "kind": "overlap",
+    "note": "В подвале сайта слово «Друзья» накладывается на конец строки с названием «Планета Аватар». Обе надписи внутри окна. Горизонтальная прокрутка остальной страницы не устраняет их взаимного наложения. При 740 и 880 пикселях виден промежуток между надписями.",
+    "box": [
+      60,
+      856,
+      340,
+      17
+    ],
+    "repeat_box": [
+      60,
+      856,
+      340,
+      17
+    ],
+    "good_box": [
+      74,
+      856,
+      382,
+      17
+    ],
+    "ok_box": [
+      88,
+      856,
+      424,
+      17
+    ],
+    "selector": "#yw1>p:nth-child(1), #footer_share>strong:nth-child(1)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 740,
+      "height": 900,
+      "scroll_y": 5000,
+      "sha256": "8b227874ec2c8a35b1d3499877ec37e32c859e7b59e23b147105fe7d37eb2a70",
+      "utc": "2026-12-19T21:09:15.186001+00:00"
+    },
+    "bad": {
+      "width": 600,
+      "height": 900,
+      "scroll_y": 5000,
+      "sha256": "5a81d7f0eb8f8e75c3795328113246427ec4c9f927989829424025828334b0db",
+      "utc": "2026-12-19T21:09:11.326986+00:00"
+    },
+    "good2": {
+      "width": 740,
+      "height": 900,
+      "scroll_y": 5000,
+      "sha256": "8b227874ec2c8a35b1d3499877ec37e32c859e7b59e23b147105fe7d37eb2a70",
+      "utc": "2026-12-19T21:09:27.421236+00:00"
+    },
+    "bad2": {
+      "width": 600,
+      "height": 900,
+      "scroll_y": 5000,
+      "sha256": "5a81d7f0eb8f8e75c3795328113246427ec4c9f927989829424025828334b0db",
+      "utc": "2026-12-19T21:09:22.642543+00:00"
+    },
+    "ok": {
+      "width": 880,
+      "height": 900,
+      "scroll_y": 5000,
+      "sha256": "4f2c6b4d7473249148a85340a862c87a47cd5ede5b2d7304539e13104b45bba8",
+      "utc": "2026-12-19T21:09:18.890337+00:00"
+    }
+  },
+  {
+    "id": "car_bus",
+    "url": "https://tatautobus.ru/",
+    "kind": "overlap",
+    "note": "Ссылка «О компании» в навигации сходит с синей полосы и белым текстом перекрывает начало строки «Корпоративный транспорт». При 1050 и 1108 пикселях ссылка находится в шапке, а строка читается отдельно.",
+    "box": [
+      62,
+      394,
+      221,
+      21
+    ],
+    "repeat_box": [
+      62,
+      394,
+      221,
+      21
+    ],
+    "good_box": [
+      95,
+      154,
+      452,
+      281
+    ],
+    "ok_box": [
+      124,
+      154,
+      452,
+      281
+    ],
+    "selector": "#mainMenu>div:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(4)>a:nth-child(1), #section-banner>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>ul:nth-child(2)>li:nth-child(2)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1050,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "956c21183482482e431d06f012b7835c79a22c3e3c83cddb645ec25d626bb269",
+      "utc": "2026-12-19T21:06:56.323520+00:00"
+    },
+    "bad": {
+      "width": 992,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "111322267e3e7107f4ecad22533f9bed9418e406138b35c1390c58ac9e4e3493",
+      "utc": "2026-12-19T21:06:39.072107+00:00"
+    },
+    "good2": {
+      "width": 1050,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "bebf2bf3b2243eafe8e3da3fd7868ef1e51f9c48aa7ee5756a4ca5d3e8a18d62",
+      "utc": "2026-12-19T21:07:17.563110+00:00"
+    },
+    "bad2": {
+      "width": 992,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "44882d7b44647313e0bdf7fab2cbefc66b740059bb826df42213691612a8f536",
+      "utc": "2026-12-19T21:07:14.773684+00:00"
+    },
+    "ok": {
+      "width": 1108,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "ee74ccc644161072c3890e53f4df82778efbc6248d2b1dddb63a0573b336842f",
+      "utc": "2026-12-19T21:07:11.054089+00:00"
+    }
+  },
+  {
+    "id": "car_lab",
+    "url": "https://2slab.ru/",
+    "kind": "clip",
+    "note": "На странице мастерской в правой части подвала не помещается последняя цифра телефонного номера. При 338 и 356 пикселях виден последний ноль.",
+    "box": [
+      224,
+      710,
+      96,
+      14
+    ],
+    "repeat_box": [
+      224,
+      710,
+      96,
+      14
+    ],
+    "good_box": [
+      224,
+      769,
+      103,
+      14
+    ],
+    "ok_box": [
+      238,
+      810,
+      103,
+      14
+    ],
+    "selector": "div:nth-child(1)>footer:nth-child(12)>div:nth-child(1)>div:nth-child(3)>div:nth-child(2)>a:nth-child(2)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 338,
+      "height": 900,
+      "scroll_y": 5675,
+      "sha256": "b3a410c2d42dac7051bf1aee194e961c77e4e9469b801f0288856b7c4bee2cfe",
+      "utc": "2026-12-19T21:07:06.906283+00:00"
+    },
+    "bad": {
+      "width": 320,
+      "height": 900,
+      "scroll_y": 5675,
+      "sha256": "c4bb4808b70a404f59fec4fb7d3d637246249396a39d98aa37f78f254dbf1484",
+      "utc": "2026-12-19T21:07:02.018454+00:00"
+    },
+    "good2": {
+      "width": 338,
+      "height": 900,
+      "scroll_y": 5675,
+      "sha256": "bf6d3421f5dfb7add991aa28d83b2817feebe0c92fbc8fe47bc9545dce296614",
+      "utc": "2026-12-19T21:07:19.894408+00:00"
+    },
+    "bad2": {
+      "width": 320,
+      "height": 900,
+      "scroll_y": 5675,
+      "sha256": "0e7f6937f5edfb0d3d7bb4e3cc77fe6cb92979bf79c4cf6e96eb34b25a55a168",
+      "utc": "2026-12-19T21:07:15.998519+00:00"
+    },
+    "ok": {
+      "width": 356,
+      "height": 900,
+      "scroll_y": 5675,
+      "sha256": "d372aa6d1b57f7e8e14b21b5090495035659548c268124914b528a4784cfeb37",
+      "utc": "2026-12-19T21:07:11.183545+00:00"
+    }
+  },
+  {
+    "id": "car_vet",
+    "url": "https://www.vetklinika.tomsk.ru/vetklinika/uslugi-i-tseny/prays-list/",
+    "kind": "overlap",
+    "note": "Пункт «Как добраться» выходит за пределы оранжевой панели и белыми буквами пересекает ссылки «Главная» и «Услуги и цены» в пути к прейскуранту. При 1230 и 1320 пикселях надписи разделены.",
+    "box": [
+      105,
+      346,
+      158,
+      24
+    ],
+    "repeat_box": [
+      105,
+      346,
+      158,
+      24
+    ],
+    "good_box": [
+      210,
+      215,
+      719,
+      54
+    ],
+    "ok_box": [
+      227,
+      230,
+      768,
+      58
+    ],
+    "selector": "#header-bottom-menu-list>ul:nth-child(2)>li:nth-child(8)>a:nth-child(1), #bx_breadcrumb_0>a:nth-child(1)>span:nth-child(1), #main-page-wrapper>div:nth-child(2)>section:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(2)>span:nth-child(2)",
+    "browser": "159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1230,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "40f2c327dcb6071377c39d859a045e82b04c369395fd8743a24b4d32a118a695",
+      "utc": "2026-12-19T21:07:34.514450+00:00"
+    },
+    "bad": {
+      "width": 1140,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "fc6ab25219c9979efc5457bf20df4b01bea6d08a5d318bb642dc9d1ffec20bb2",
+      "utc": "2026-12-19T21:07:08.185447+00:00"
+    },
+    "good2": {
+      "width": 1230,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "40f2c327dcb6071377c39d859a045e82b04c369395fd8743a24b4d32a118a695",
+      "utc": "2026-12-19T21:07:52.192123+00:00"
+    },
+    "bad2": {
+      "width": 1140,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "fc6ab25219c9979efc5457bf20df4b01bea6d08a5d318bb642dc9d1ffec20bb2",
+      "utc": "2026-12-19T21:07:49.672199+00:00"
+    },
+    "ok": {
+      "width": 1320,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "e98f95b6f4c1453d9da2776e392da935052b39aadce110574857e38f38103535",
+      "utc": "2026-12-19T21:07:47.177392+00:00"
+    }
+  },
+  {
+    "id": "sp_faculty",
+    "url": "https://www.mirea.ru/sveden/struct/",
+    "kind": "clip",
+    "note": "При ширине 375 пикселей строка навигации обрывается внутри слова «организацией». При 408 и 441 пикселе последнее слово видно целиком.",
+    "box": [
+      15,
+      231,
+      345,
+      15
+    ],
+    "repeat_box": [
+      15,
+      231,
+      345,
+      15
+    ],
+    "good_box": [
+      15,
+      219,
+      374,
+      15
+    ],
+    "ok_box": [
+      15,
+      225,
+      374,
+      15
+    ],
+    "selector": "body>div:nth-child(3)>div:nth-child(1)>div:nth-child(5)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>ul:nth-child(1)>li:nth-child(3)>span:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 408,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "5aee8a903c98a96516ca48e5c9527b25d7d99f38d5216ab85e7731924b37f5d9",
+      "utc": "2026-12-19T21:06:13.769449+00:00"
+    },
+    "bad": {
+      "width": 375,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "8c897a1e49f24bdf026b04d31d12ce6e948f3366e102260f81411d9cedfbb17b",
+      "utc": "2026-12-19T21:06:08.611583+00:00"
+    },
+    "good2": {
+      "width": 408,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "6f0214088076429dca8e7322dc967f97a2f00dcd6fe20422377d4cd18651a2f4",
+      "utc": "2026-12-19T21:06:23.216290+00:00"
+    },
+    "bad2": {
+      "width": 375,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "8c897a1e49f24bdf026b04d31d12ce6e948f3366e102260f81411d9cedfbb17b",
+      "utc": "2026-12-19T21:06:18.739776+00:00"
+    },
+    "ok": {
+      "width": 441,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "56c0339038ce185e6e36745ffd4deb1453f7dc1d1479b152616a2d74d1d66364",
+      "utc": "2026-12-19T21:06:28.375160+00:00"
+    }
+  },
+  {
+    "id": "sp_plan",
+    "url": "https://www.hse.ru/sveden/budget",
+    "kind": "clip",
+    "note": "При ширине 1080 пикселей после ссылки на план за 2023 год видны только открывающая скобка и начало обозначения PDF. При 1180 и 1280 пикселях тип и размер файла читаются целиком.",
+    "box": [
+      345,
+      344,
+      735,
+      23
+    ],
+    "repeat_box": [
+      345,
+      344,
+      735,
+      23
+    ],
+    "good_box": [
+      345,
+      156,
+      822,
+      23
+    ],
+    "ok_box": [
+      345,
+      56,
+      822,
+      23
+    ],
+    "selector": "body>div:nth-child(1)>div:nth-child(5)>div:nth-child(4)>div:nth-child(2)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(2)>p:nth-child(4)>nobr:nth-child(1)>a:nth-child(1), body>div:nth-child(1)>div:nth-child(5)>div:nth-child(4)>div:nth-child(2)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(2)>p:nth-child(4)>nobr:nth-child(2)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1180,
+      "height": 900,
+      "scroll_y": 950,
+      "sha256": "40ad08b990c9208ad9f3124f1d2657a653d2848e6b791fdb7291637c3b90b2ed",
+      "utc": "2026-12-19T21:05:48.632111+00:00"
+    },
+    "bad": {
+      "width": 1080,
+      "height": 900,
+      "scroll_y": 950,
+      "sha256": "82a0905b648b1f6237083300e9990287fe3aff420557c15731d1a624b0e57bc5",
+      "utc": "2026-12-19T21:05:45.206152+00:00"
+    },
+    "good2": {
+      "width": 1180,
+      "height": 900,
+      "scroll_y": 950,
+      "sha256": "40ad08b990c9208ad9f3124f1d2657a653d2848e6b791fdb7291637c3b90b2ed",
+      "utc": "2026-12-19T21:06:19.279922+00:00"
+    },
+    "bad2": {
+      "width": 1080,
+      "height": 900,
+      "scroll_y": 950,
+      "sha256": "82a0905b648b1f6237083300e9990287fe3aff420557c15731d1a624b0e57bc5",
+      "utc": "2026-12-19T21:06:03.517210+00:00"
+    },
+    "ok": {
+      "width": 1280,
+      "height": 900,
+      "scroll_y": 950,
+      "sha256": "a42709d4a880785784edb7be37750bfeeed35cfd112d502de554a9ec2ecc8ef1",
+      "utc": "2026-12-19T21:06:33.924675+00:00"
+    }
+  },
+  {
+    "id": "sp_library",
+    "url": "https://www.nbchr.ru/",
+    "kind": "clip",
+    "note": "При ширине 700 пикселей текст внутри первой карточки анонсов обрывается на «Мероприя». При 860 и 1020 пикселях «Мероприятия» читается полностью.",
+    "box": [
+      254,
+      242,
+      79,
+      16
+    ],
+    "repeat_box": [
+      254,
+      242,
+      79,
+      16
+    ],
+    "good_box": [
+      254,
+      295,
+      109,
+      16
+    ],
+    "ok_box": [
+      254,
+      342,
+      123,
+      16
+    ],
+    "selector": "body>div:nth-child(4)>table:nth-child(1)>tbody:nth-child(1)>tr:nth-child(1)>td:nth-child(3)>table:nth-child(2)>tbody:nth-child(1)>tr:nth-child(3)>td:nth-child(1)>table:nth-child(1)>tbody:nth-child(1)>tr:nth-child(1)>td:nth-child(1)>div:nth-child(1)>div:nth-child(5)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>a:nth-child(2)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 860,
+      "height": 900,
+      "scroll_y": 220,
+      "sha256": "88c70139006509bb2285c2d551815296b99b9fd68d2dd84934b45072061e0916",
+      "utc": "2026-12-19T21:07:11.489780+00:00"
+    },
+    "bad": {
+      "width": 700,
+      "height": 900,
+      "scroll_y": 220,
+      "sha256": "d8ae29a49f3cdcad2e3681a2f56fbcf59a91886d3bf2f4184852f4c04801418f",
+      "utc": "2026-12-19T21:06:49.277953+00:00"
+    },
+    "good2": {
+      "width": 860,
+      "height": 900,
+      "scroll_y": 220,
+      "sha256": "88c70139006509bb2285c2d551815296b99b9fd68d2dd84934b45072061e0916",
+      "utc": "2026-12-19T21:07:50.027655+00:00"
+    },
+    "bad2": {
+      "width": 700,
+      "height": 900,
+      "scroll_y": 220,
+      "sha256": "d8ae29a49f3cdcad2e3681a2f56fbcf59a91886d3bf2f4184852f4c04801418f",
+      "utc": "2026-12-19T21:07:28.081519+00:00"
+    },
+    "ok": {
+      "width": 1020,
+      "height": 900,
+      "scroll_y": 220,
+      "sha256": "9b113d1ac33094d61441d6e1124c75b241fbcd5fdf152878f3ef2b1cbd35b1ac",
+      "utc": "2026-12-19T21:08:21.689657+00:00"
+    }
+  },
+  {
+    "id": "sp_tariff",
+    "url": "https://lds-omsk.ru/tarify.html",
+    "kind": "clip",
+    "note": "При ширине 320 пикселей первая строка раздела тарифа обрывается внутри слова «физкультурных». При 380 и 440 пикселях видны окончание слова и союз «и».",
+    "box": [
+      26,
+      350,
+      284,
+      15
+    ],
+    "repeat_box": [
+      26,
+      350,
+      284,
+      15
+    ],
+    "good_box": [
+      26,
+      192,
+      332,
+      15
+    ],
+    "ok_box": [
+      36,
+      112,
+      332,
+      15
+    ],
+    "selector": "body>div:nth-child(1)>section:nth-child(3)>article:nth-child(1)>table:nth-child(6)>tbody:nth-child(2)>tr:nth-child(25)>td:nth-child(1)>p:nth-child(1)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 380,
+      "height": 900,
+      "scroll_y": 2250,
+      "sha256": "3bda19fdcd29dce1562b8b5df8f9c743f78f3d56084c9f1bd44ebc07a0f1ad1d",
+      "utc": "2026-12-19T21:06:57.968959+00:00"
+    },
+    "bad": {
+      "width": 320,
+      "height": 900,
+      "scroll_y": 2250,
+      "sha256": "fc6a311bf71d22eb38444f79403cab863e6793c18f1e53bdaea55c4a4e3e238c",
+      "utc": "2026-12-19T21:05:48.567348+00:00"
+    },
+    "good2": {
+      "width": 380,
+      "height": 900,
+      "scroll_y": 2250,
+      "sha256": "3bda19fdcd29dce1562b8b5df8f9c743f78f3d56084c9f1bd44ebc07a0f1ad1d",
+      "utc": "2026-12-19T21:07:04.308898+00:00"
+    },
+    "bad2": {
+      "width": 320,
+      "height": 900,
+      "scroll_y": 2250,
+      "sha256": "fc6a311bf71d22eb38444f79403cab863e6793c18f1e53bdaea55c4a4e3e238c",
+      "utc": "2026-12-19T21:06:04.422088+00:00"
+    },
+    "ok": {
+      "width": 440,
+      "height": 900,
+      "scroll_y": 2250,
+      "sha256": "1c556bd4f48999b782e6667769b80c18f84ae82d1fdc8f98c36762b31736815c",
+      "utc": "2026-12-19T21:07:10.373129+00:00"
+    }
+  },
+  {
+    "id": "sp_rink",
+    "url": "https://kazanecc.ru/katanie-na-konkah-v-kazani/",
+    "kind": "clip",
+    "note": "На странице о катке в Казани край карточки Hemingway при ширине 940 пикселей отсекает последнюю цифру цены и знак рубля. В окнах шириной 1020 и 1100 пикселей вся сумма читается.",
+    "box": [
+      835,
+      703,
+      34,
+      11
+    ],
+    "repeat_box": [
+      835,
+      703,
+      34,
+      11
+    ],
+    "good_box": [
+      904,
+      468,
+      50,
+      11
+    ],
+    "ok_box": [
+      966,
+      240,
+      50,
+      11
+    ],
+    "selector": "body>div:nth-child(3)>div:nth-child(3)>div:nth-child(8)>div:nth-child(5)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>section:nth-child(9)>div:nth-child(2)>article:nth-child(3)>div:nth-child(2)>div:nth-child(1)>span:nth-child(2)",
+    "browser": "Google Chrome 159.0.8154.108",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "good": {
+      "width": 1020,
+      "height": 900,
+      "scroll_y": 5500,
+      "sha256": "47763d31dc10a610ad0ac42b2bc508e50e8435918133c102985990d73252b9f6",
+      "utc": "2026-12-19T21:10:33.330460+00:00"
+    },
+    "bad": {
+      "width": 940,
+      "height": 900,
+      "scroll_y": 5500,
+      "sha256": "cc2a4cc05a318ea13b92e9b8fd8ada8988d2ade780a40461c11e1137eeefaae1",
+      "utc": "2026-12-19T21:10:27.509857+00:00"
+    },
+    "good2": {
+      "width": 1020,
+      "height": 900,
+      "scroll_y": 5500,
+      "sha256": "efdcddca527d1b632a508438bd61d3bfa8d1a50fd2482c7273b35283d1d81be5",
+      "utc": "2026-12-19T21:10:47.236518+00:00"
+    },
+    "bad2": {
+      "width": 940,
+      "height": 900,
+      "scroll_y": 5500,
+      "sha256": "fcfcecdcea530acdd70ede41bb8657722252ecd569ed1c0b2e63ce65ff34cbac",
+      "utc": "2026-12-19T21:10:39.413992+00:00"
+    },
+    "ok": {
+      "width": 1100,
+      "height": 900,
+      "scroll_y": 5500,
+      "sha256": "3e2b1f6eed2c2fe1b51020e111c8ad20d2095ce1941886e40b6adbe913900224",
+      "utc": "2026-12-19T21:10:52.908207+00:00"
+    }
+  }
+]

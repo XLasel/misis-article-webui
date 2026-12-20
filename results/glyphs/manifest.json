@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "gm03_clean",
+    "site": "gm03",
+    "url": "https://www.hermitagemuseum.org/",
+    "kind": "clean",
+    "box": [
+      50,
+      21,
+      142,
+      22
+    ],
+    "before_box": [
+      50,
+      21,
+      142,
+      22
+    ],
+    "before": {
+      "file": "gm03_line_before.png",
+      "width": 229,
+      "height": 64,
+      "sha256": "99eecd441573e60f32a0c7a5789f12408bf13963f8c7cf7a3b13329b4fbccee2"
+    },
+    "after": {
+      "file": "gm03_clean.png",
+      "width": 197,
+      "height": 64,
+      "sha256": "96fde64dcc46f328c16e5840a66cec6d997ec1bceb69bab2295c51c52bd7e709"
+    }
+  },
+  {
+    "id": "gm03_shift",
+    "site": "gm03",
+    "url": "https://www.hermitagemuseum.org/",
+    "kind": "shift",
+    "box": [
+      34,
+      21,
+      142,
+      22
+    ],
+    "before_box": [
+      50,
+      21,
+      142,
+      22
+    ],
+    "before": {
+      "file": "gm03_line_before.png",
+      "width": 229,
+      "height": 64,
+      "sha256": "99eecd441573e60f32a0c7a5789f12408bf13963f8c7cf7a3b13329b4fbccee2"
+    },
+    "after": {
+      "file": "gm03_shift.png",
+      "width": 177,
+      "height": 64,
+      "sha256": "9e3d4fd689f53c0cb65e95630c697b57c3efb44fd82bc6e539fb862591db682f"
+    }
+  },
+  {
+    "id": "gm03_whole",
+    "site": "gm03",
+    "url": "https://www.hermitagemuseum.org/",
+    "kind": "whole",
+    "box": [
+      50,
+      21,
+      127,
+      22
+    ],
+    "before_box": [
+      50,
+      21,
+      142,
+      22
+    ],
+    "before": {
+      "file": "gm03_line_before.png",
+      "width": 229,
+      "height": 64,
+      "sha256": "99eecd441573e60f32a0c7a5789f12408bf13963f8c7cf7a3b13329b4fbccee2"
+    },
+    "after": {
+      "file": "gm03_whole.png",
+      "width": 177,
+      "height": 64,
+      "sha256": "dbc88ba2bec77353c1202bd1587787e3aa767d6d87dd42bc6e7ef474d9c5419f"
+    }
+  },
+  {
+    "id": "gm03_partial",
+    "site": "gm03",
+    "url": "https://www.hermitagemuseum.org/",
+    "kind": "partial",
+    "box": [
+      50,
+      21,
+      134,
+      22
+    ],
+    "before_box": [
+      50,
+      21,
+      142,
+      22
+    ],
+    "before": {
+      "file": "gm03_line_before.png",
+      "width": 229,
+      "height": 64,
+      "sha256": "99eecd441573e60f32a0c7a5789f12408bf13963f8c7cf7a3b13329b4fbccee2"
+    },
+    "after": {
+      "file": "gm03_partial.png",
+      "width": 184,
+      "height": 64,
+      "sha256": "4cf657b8456828229aa8950208454ca9b423d400ccfb8bcdb0b95fc5f9aa3d68"
+    }
+  },
+  {
+    "id": "gm05_clean",
+    "site": "gm05",
+    "url": "https://shm.ru/",
+    "kind": "clean",
+    "box": [
+      50,
+      19,
+      74,
+      26
+    ],
+    "before_box": [
+      50,
+      19,
+      74,
+      26
+    ],
+    "before": {
+      "file": "gm05_line_before.png",
+      "width": 161,
+      "height": 64,
+      "sha256": "56e5bcee8cb04c7fa5acb7d3d2d9d09e9b0b88b8d872e5b91e2dc42b9ea0216f"
+    },
+    "after": {
+      "file": "gm05_clean.png",
+      "width": 129,
+      "height": 64,
+      "sha256": "be0caadc5b9a41ea394a3e96565ec1da0de72d3e6f4bc258391b18df21a0d4f6"
+    }
+  },
+  {
+    "id": "gm05_shift",
+    "site": "gm05",
+    "url": "https://shm.ru/",
+    "kind": "shift",
+    "box": [
+      39,
+      19,
+      74,
+      26
+    ],
+    "before_box": [
+      50,
+      19,
+      74,
+      26
+    ],
+    "before": {
+      "file": "gm05_line_before.png",
+      "width": 161,
+      "height": 64,
+      "sha256": "56e5bcee8cb04c7fa5acb7d3d2d9d09e9b0b88b8d872e5b91e2dc42b9ea0216f"
+    },
+    "after": {
+      "file": "gm05_shift.png",
+      "width": 114,
+      "height": 64,
+      "sha256": "05cc0ec07a1b585eb66b6c07c9f63ab63e04ff479453dffb34f4909bbed9c17d"
+    }
+  },
+  {
+    "id": "gm05_whole",
+    "site": "gm05",
+    "url": "https://shm.ru/",
+    "kind": "whole",
+    "box": [
+      50,
+      19,
+      64,
+      26
+    ],
+    "before_box": [
+      50,
+      19,
+      74,
+      26
+    ],
+    "before": {
+      "file": "gm05_line_before.png",
+      "width": 161,
+      "height": 64,
+      "sha256": "56e5bcee8cb04c7fa5acb7d3d2d9d09e9b0b88b8d872e5b91e2dc42b9ea0216f"
+    },
+    "after": {
+      "file": "gm05_whole.png",
+      "width": 114,
+      "height": 64,
+      "sha256": "61ad601942969b4e3f4c57d4142196f3239adeaa323cd9085ec32c59bb7e3c0e"
+    }
+  },
+  {
+    "id": "gm05_partial",
+    "site": "gm05",
+    "url": "https://shm.ru/",
+    "kind": "partial",
+    "box": [
+      50,
+      19,
+      69,
+      26
+    ],
+    "before_box": [
+      50,
+      19,
+      74,
+      26
+    ],
+    "before": {
+      "file": "gm05_line_before.png",
+      "width": 161,
+      "height": 64,
+      "sha256": "56e5bcee8cb04c7fa5acb7d3d2d9d09e9b0b88b8d872e5b91e2dc42b9ea0216f"
+    },
+    "after": {
+      "file": "gm05_partial.png",
+      "width": 119,
+      "height": 64,
+      "sha256": "57652a188a6fc4d4314e1e044c8cc71134c4a4c7815837cf11e93174d60db8a2"
+    }
+  },
+  {
+    "id": "gm05_word",
+    "site": "gm05",
+    "url": "https://shm.ru/",
+    "kind": "word",
+    "box": [
+      50,
+      19,
+      95,
+      26
+    ],
+    "before_box": [
+      50,
+      19,
+      110,
+      26
+    ],
+    "before": {
+      "file": "gm05_word_before.png",
+      "width": 197,
+      "height": 64,
+      "sha256": "fd216cde4c5b62417887aaecc457479a943b998e6c60aa8bef4cd4b12eba9a50"
+    },
+    "after": {
+      "file": "gm05_word.png",
+      "width": 145,
+      "height": 64,
+      "sha256": "e4a949be95c0b467d95eda5c9ab7ca2e3380bd0ed1f549b5db918f52fb5a219b"
+    }
+  },
+  {
+    "id": "gm06_clean",
+    "site": "gm06",
+    "url": "https://www.kreml.ru/",
+    "kind": "clean",
+    "box": [
+      50,
+      10,
+      324,
+      64
+    ],
+    "before_box": [
+      50,
+      10,
+      324,
+      64
+    ],
+    "before": {
+      "file": "gm06_line_before.png",
+      "width": 408,
+      "height": 84,
+      "sha256": "1d62aaff4ebe7814cc963719652d68d0f783c35d58451ffdb7493807b7de94e4"
+    },
+    "after": {
+      "file": "gm06_clean.png",
+      "width": 376,
+      "height": 84,
+      "sha256": "80174920f4cd2ca842947ab0e486b294be53d2aafe019e282f3dd5e98b573db6"
+    }
+  },
+  {
+    "id": "gm06_shift",
+    "site": "gm06",
+    "url": "https://www.kreml.ru/",
+    "kind": "shift",
+    "box": [
+      20,
+      10,
+      322,
+      64
+    ],
+    "before_box": [
+      50,
+      10,
+      324,
+      64
+    ],
+    "before": {
+      "file": "gm06_line_before.png",
+      "width": 408,
+      "height": 84,
+      "sha256": "1d62aaff4ebe7814cc963719652d68d0f783c35d58451ffdb7493807b7de94e4"
+    },
+    "after": {
+      "file": "gm06_shift.png",
+      "width": 342,
+      "height": 84,
+      "sha256": "a1c2bdee5b071bddfd0cdf82e20a76b2d3de5e92d771e5aac97c8c9a9f70af6f"
+    }
+  },
+  {
+    "id": "gm06_whole",
+    "site": "gm06",
+    "url": "https://www.kreml.ru/",
+    "kind": "whole",
+    "box": [
+      50,
+      10,
+      292,
+      64
+    ],
+    "before_box": [
+      50,
+      10,
+      324,
+      64
+    ],
+    "before": {
+      "file": "gm06_line_before.png",
+      "width": 408,
+      "height": 84,
+      "sha256": "1d62aaff4ebe7814cc963719652d68d0f783c35d58451ffdb7493807b7de94e4"
+    },
+    "after": {
+      "file": "gm06_whole.png",
+      "width": 342,
+      "height": 84,
+      "sha256": "51075866929136efba24f8a38048e4099d710b254b6d84c1ad72b53459479e29"
+    }
+  },
+  {
+    "id": "gm06_partial",
+    "site": "gm06",
+    "url": "https://www.kreml.ru/",
+    "kind": "partial",
+    "box": [
+      50,
+      10,
+      306,
+      64
+    ],
+    "before_box": [
+      50,
+      10,
+      324,
+      64
+    ],
+    "before": {
+      "file": "gm06_line_before.png",
+      "width": 408,
+      "height": 84,
+      "sha256": "1d62aaff4ebe7814cc963719652d68d0f783c35d58451ffdb7493807b7de94e4"
+    },
+    "after": {
+      "file": "gm06_partial.png",
+      "width": 356,
+      "height": 84,
+      "sha256": "16d294b1933c639e7328a1d2361ce13a649e719f2cb99ddb213f1fddda654e31"
+    }
+  },
+  {
+    "id": "gm06_word",
+    "site": "gm06",
+    "url": "https://www.kreml.ru/",
+    "kind": "word",
+    "box": [
+      50,
+      22,
+      252,
+      20
+    ],
+    "before_box": [
+      50,
+      22,
+      262,
+      20
+    ],
+    "before": {
+      "file": "gm06_word_before.png",
+      "width": 349,
+      "height": 64,
+      "sha256": "948b3ce2aaa5bf9f823ec87ab43eb10bb023facd8950da8304229275b6725798"
+    },
+    "after": {
+      "file": "gm06_word.png",
+      "width": 302,
+      "height": 64,
+      "sha256": "790e58415cf4168441168539822125096fec266cd88c9e743b4ddab0f22afaad"
+    }
+  },
+  {
+    "id": "gm07_clean",
+    "site": "gm07",
+    "url": "https://www.darwinmuseum.ru/",
+    "kind": "clean",
+    "box": [
+      50,
+      19,
+      232,
+      25
+    ],
+    "before_box": [
+      50,
+      19,
+      232,
+      25
+    ],
+    "before": {
+      "file": "gm07_line_before.png",
+      "width": 318,
+      "height": 64,
+      "sha256": "fab123a474ce86cfb71bad11671668100cd0e3e4c719060447045b84eaa5dbde"
+    },
+    "after": {
+      "file": "gm07_clean.png",
+      "width": 286,
+      "height": 64,
+      "sha256": "d2befa551a40553476817f994bd7bc41385be9dba1ee0b8e273d381fdf3e70bd"
+    }
+  },
+  {
+    "id": "gm07_shift",
+    "site": "gm07",
+    "url": "https://www.darwinmuseum.ru/",
+    "kind": "shift",
+    "box": [
+      39,
+      19,
+      232,
+      25
+    ],
+    "before_box": [
+      50,
+      19,
+      232,
+      25
+    ],
+    "before": {
+      "file": "gm07_line_before.png",
+      "width": 318,
+      "height": 64,
+      "sha256": "fab123a474ce86cfb71bad11671668100cd0e3e4c719060447045b84eaa5dbde"
+    },
+    "after": {
+      "file": "gm07_shift.png",
+      "width": 271,
+      "height": 64,
+      "sha256": "f24db8ba89c5c902dc1fcca704adbaf9185fef5826cb869412a4545c84d6840f"
+    }
+  },
+  {
+    "id": "gm07_whole",
+    "site": "gm07",
+    "url": "https://www.darwinmuseum.ru/",
+    "kind": "whole",
+    "box": [
+      50,
+      19,
+      221,
+      25
+    ],
+    "before_box": [
+      50,
+      19,
+      232,
+      25
+    ],
+    "before": {
+      "file": "gm07_line_before.png",
+      "width": 318,
+      "height": 64,
+      "sha256": "fab123a474ce86cfb71bad11671668100cd0e3e4c719060447045b84eaa5dbde"
+    },
+    "after": {
+      "file": "gm07_whole.png",
+      "width": 271,
+      "height": 64,
+      "sha256": "b7ff5a9b959273a1077daeb8343e1925a372f29d67656b7d89807bc9d8a7e922"
+    }
+  },
+  {
+    "id": "gm07_partial",
+    "site": "gm07",
+    "url": "https://www.darwinmuseum.ru/",
+    "kind": "partial",
+    "box": [
+      50,
+      19,
+      226,
+      25
+    ],
+    "before_box": [
+      50,
+      19,
+      232,
+      25
+    ],
+    "before": {
+      "file": "gm07_line_before.png",
+      "width": 318,
+      "height": 64,
+      "sha256": "fab123a474ce86cfb71bad11671668100cd0e3e4c719060447045b84eaa5dbde"
+    },
+    "after": {
+      "file": "gm07_partial.png",
+      "width": 276,
+      "height": 64,
+      "sha256": "636e48f3a25f54eb68f3f277879d6b20457a1548aab9834b67b40f66ed746750"
+    }
+  },
+  {
+    "id": "gm07_word",
+    "site": "gm07",
+    "url": "https://www.darwinmuseum.ru/",
+    "kind": "word",
+    "box": [
+      50,
+      19,
+      234,
+      25
+    ],
+    "before_box": [
+      50,
+      19,
+      246,
+      25
+    ],
+    "before": {
+      "file": "gm07_word_before.png",
+      "width": 333,
+      "height": 64,
+      "sha256": "e9be7730712924ffec7719d0da1da33f45bfeb809c2082f52854c5858d855dea"
+    },
+    "after": {
+      "file": "gm07_word.png",
+      "width": 284,
+      "height": 64,
+      "sha256": "d88385930181423a90aab070792c369e2f52032037bc857a4cfc128540890856"
+    }
+  },
+  {
+    "id": "gm10_clean",
+    "site": "gm10",
+    "url": "https://victorymuseum.ru/",
+    "kind": "clean",
+    "box": [
+      50,
+      19,
+      332,
+      26
+    ],
+    "before_box": [
+      50,
+      19,
+      332,
+      26
+    ],
+    "before": {
+      "file": "gm10_line_before.png",
+      "width": 418,
+      "height": 64,
+      "sha256": "7cfb95d1400484768c3488ccd85e5e367314f2fac81d286be122ced010e114c4"
+    },
+    "after": {
+      "file": "gm10_clean.png",
+      "width": 386,
+      "height": 64,
+      "sha256": "7bce184c3ed4529d8b89aa0cc2cdbacb3aca554cfd07b2fcf4e9a799eb77e34e"
+    }
+  },
+  {
+    "id": "gm10_shift",
+    "site": "gm10",
+    "url": "https://victorymuseum.ru/",
+    "kind": "shift",
+    "box": [
+      39,
+      19,
+      332,
+      26
+    ],
+    "before_box": [
+      50,
+      19,
+      332,
+      26
+    ],
+    "before": {
+      "file": "gm10_line_before.png",
+      "width": 418,
+      "height": 64,
+      "sha256": "7cfb95d1400484768c3488ccd85e5e367314f2fac81d286be122ced010e114c4"
+    },
+    "after": {
+      "file": "gm10_shift.png",
+      "width": 371,
+      "height": 64,
+      "sha256": "5358939ad9e2cd8dda36968815836d22cd15490479d117ca7e2cf8762edbccf0"
+    }
+  },
+  {
+    "id": "gm10_whole",
+    "site": "gm10",
+    "url": "https://victorymuseum.ru/",
+    "kind": "whole",
+    "box": [
+      50,
+      19,
+      321,
+      26
+    ],
+    "before_box": [
+      50,
+      19,
+      332,
+      26
+    ],
+    "before": {
+      "file": "gm10_line_before.png",
+      "width": 418,
+      "height": 64,
+      "sha256": "7cfb95d1400484768c3488ccd85e5e367314f2fac81d286be122ced010e114c4"
+    },
+    "after": {
+      "file": "gm10_whole.png",
+      "width": 371,
+      "height": 64,
+      "sha256": "331725420b795cf8d4d7f6346fb8a95e79a221e4c02c5fe0a0c6c3c029e42de0"
+    }
+  },
+  {
+    "id": "gm10_partial",
+    "site": "gm10",
+    "url": "https://victorymuseum.ru/",
+    "kind": "partial",
+    "box": [
+      50,
+      19,
+      326,
+      26
+    ],
+    "before_box": [
+      50,
+      19,
+      332,
+      26
+    ],
+    "before": {
+      "file": "gm10_line_before.png",
+      "width": 418,
+      "height": 64,
+      "sha256": "7cfb95d1400484768c3488ccd85e5e367314f2fac81d286be122ced010e114c4"
+    },
+    "after": {
+      "file": "gm10_partial.png",
+      "width": 376,
+      "height": 64,
+      "sha256": "b1204de3efc1670de5e65693504888bd78fdc4df1f1696a9275828c1c549adb4"
+    }
+  },
+  {
+    "id": "gm10_word",
+    "site": "gm10",
+    "url": "https://victorymuseum.ru/",
+    "kind": "word",
+    "box": [
+      50,
+      22,
+      223,
+      20
+    ],
+    "before_box": [
+      50,
+      22,
+      235,
+      20
+    ],
+    "before": {
+      "file": "gm10_word_before.png",
+      "width": 321,
+      "height": 64,
+      "sha256": "81ecde025fc2a49cbcd65a8895c1d574a29e59b3f6303d473e62c137b791d984"
+    },
+    "after": {
+      "file": "gm10_word.png",
+      "width": 273,
+      "height": 64,
+      "sha256": "a0f80242461a01c19a4f39d3cd36a01e8c8004c67913a23f60b06466cdc0fb12"
+    }
+  },
+  {
+    "id": "gm20_clean",
+    "site": "gm20",
+    "url": "https://lensov-theatre.spb.ru/",
+    "kind": "clean",
+    "box": [
+      50,
+      22,
+      101,
+      19
+    ],
+    "before_box": [
+      50,
+      22,
+      101,
+      19
+    ],
+    "before": {
+      "file": "gm20_line_before.png",
+      "width": 188,
+      "height": 64,
+      "sha256": "9e05d822cf0b3340156f141637bbcfba4f60fdbf35d651a8ef8cfcf493f3db7e"
+    },
+    "after": {
+      "file": "gm20_clean.png",
+      "width": 156,
+      "height": 64,
+      "sha256": "ab938ed728aab304ec74ea8514ffd9851db2cb399a175e7592ea99e001dcbefd"
+    }
+  },
+  {
+    "id": "gm20_shift",
+    "site": "gm20",
+    "url": "https://lensov-theatre.spb.ru/",
+    "kind": "shift",
+    "box": [
+      40,
+      22,
+      101,
+      19
+    ],
+    "before_box": [
+      50,
+      22,
+      101,
+      19
+    ],
+    "before": {
+      "file": "gm20_line_before.png",
+      "width": 188,
+      "height": 64,
+      "sha256": "9e05d822cf0b3340156f141637bbcfba4f60fdbf35d651a8ef8cfcf493f3db7e"
+    },
+    "after": {
+      "file": "gm20_shift.png",
+      "width": 142,
+      "height": 64,
+      "sha256": "3431d9e193a2a690bef5b64c762f8f4d5608d9d0e688b035b1ec84fab936aa63"
+    }
+  },
+  {
+    "id": "gm20_whole",
+    "site": "gm20",
+    "url": "https://lensov-theatre.spb.ru/",
+    "kind": "whole",
+    "box": [
+      50,
+      22,
+      92,
+      19
+    ],
+    "before_box": [
+      50,
+      22,
+      101,
+      19
+    ],
+    "before": {
+      "file": "gm20_line_before.png",
+      "width": 188,
+      "height": 64,
+      "sha256": "9e05d822cf0b3340156f141637bbcfba4f60fdbf35d651a8ef8cfcf493f3db7e"
+    },
+    "after": {
+      "file": "gm20_whole.png",
+      "width": 142,
+      "height": 64,
+      "sha256": "3d694075bea2320c132edb7e65419c90375fa4c32d8cb1c6269d356d82d78357"
+    }
+  },
+  {
+    "id": "gm20_partial",
+    "site": "gm20",
+    "url": "https://lensov-theatre.spb.ru/",
+    "kind": "partial",
+    "box": [
+      50,
+      22,
+      96,
+      19
+    ],
+    "before_box": [
+      50,
+      22,
+      101,
+      19
+    ],
+    "before": {
+      "file": "gm20_line_before.png",
+      "width": 188,
+      "height": 64,
+      "sha256": "9e05d822cf0b3340156f141637bbcfba4f60fdbf35d651a8ef8cfcf493f3db7e"
+    },
+    "after": {
+      "file": "gm20_partial.png",
+      "width": 146,
+      "height": 64,
+      "sha256": "896fc287574a9122af5beedb7bc3a7514c55dd938ec2f36f1a1d6e084031c6f7"
+    }
+  },
+  {
+    "id": "gm20_word",
+    "site": "gm20",
+    "url": "https://lensov-theatre.spb.ru/",
+    "kind": "word",
+    "box": [
+      50,
+      12,
+      157,
+      40
+    ],
+    "before_box": [
+      50,
+      12,
+      179,
+      40
+    ],
+    "before": {
+      "file": "gm20_word_before.png",
+      "width": 266,
+      "height": 64,
+      "sha256": "d6f4fa0db9ab766bba630a94d7a808b021e345792e77a91eac026b8daf220894"
+    },
+    "after": {
+      "file": "gm20_word.png",
+      "width": 207,
+      "height": 64,
+      "sha256": "f2de9ab2aff495b1e99243b0db7242018d0835277cd1dc87092b0cf78e27626f"
+    }
+  },
+  {
+    "id": "gm23_clean",
+    "site": "gm23",
+    "url": "https://bdt.spb.ru/",
+    "kind": "clean",
+    "box": [
+      50,
+      18,
+      380,
+      27
+    ],
+    "before_box": [
+      50,
+      18,
+      380,
+      27
+    ],
+    "before": {
+      "file": "gm23_line_before.png",
+      "width": 467,
+      "height": 64,
+      "sha256": "05e7bf0de14b0162a2b52728f12eb943bc18299553f5dd99a57c5e553f9ec224"
+    },
+    "after": {
+      "file": "gm23_clean.png",
+      "width": 435,
+      "height": 64,
+      "sha256": "a795bb5852862eabeebd4a24e7c8de3331aa68c6f02534ba52a826987ebfdcb5"
+    }
+  },
+  {
+    "id": "gm23_shift",
+    "site": "gm23",
+    "url": "https://bdt.spb.ru/",
+    "kind": "shift",
+    "box": [
+      35,
+      18,
+      380,
+      27
+    ],
+    "before_box": [
+      50,
+      18,
+      380,
+      27
+    ],
+    "before": {
+      "file": "gm23_line_before.png",
+      "width": 467,
+      "height": 64,
+      "sha256": "05e7bf0de14b0162a2b52728f12eb943bc18299553f5dd99a57c5e553f9ec224"
+    },
+    "after": {
+      "file": "gm23_shift.png",
+      "width": 416,
+      "height": 64,
+      "sha256": "525b6f9de76d318009bab9a6387655180a42967b0f94f9d68a946502d3e42a88"
+    }
+  },
+  {
+    "id": "gm23_whole",
+    "site": "gm23",
+    "url": "https://bdt.spb.ru/",
+    "kind": "whole",
+    "box": [
+      50,
+      18,
+      366,
+      27
+    ],
+    "before_box": [
+      50,
+      18,
+      380,
+      27
+    ],
+    "before": {
+      "file": "gm23_line_before.png",
+      "width": 467,
+      "height": 64,
+      "sha256": "05e7bf0de14b0162a2b52728f12eb943bc18299553f5dd99a57c5e553f9ec224"
+    },
+    "after": {
+      "file": "gm23_whole.png",
+      "width": 416,
+      "height": 64,
+      "sha256": "b6f6da17aba1f1a56d2e2b0aa28b8a81954e5c985ba425d266f3819372fed971"
+    }
+  },
+  {
+    "id": "gm23_partial",
+    "site": "gm23",
+    "url": "https://bdt.spb.ru/",
+    "kind": "partial",
+    "box": [
+      50,
+      18,
+      373,
+      27
+    ],
+    "before_box": [
+      50,
+      18,
+      380,
+      27
+    ],
+    "before": {
+      "file": "gm23_line_before.png",
+      "width": 467,
+      "height": 64,
+      "sha256": "05e7bf0de14b0162a2b52728f12eb943bc18299553f5dd99a57c5e553f9ec224"
+    },
+    "after": {
+      "file": "gm23_partial.png",
+      "width": 423,
+      "height": 64,
+      "sha256": "bb6da7936e25340dcbdf8e86e9af63acd8b9fdb2ab8af5d17c64b770c76b5a70"
+    }
+  },
+  {
+    "id": "gm23_word",
+    "site": "gm23",
+    "url": "https://bdt.spb.ru/",
+    "kind": "word",
+    "box": [
+      50,
+      20,
+      113,
+      24
+    ],
+    "before_box": [
+      50,
+      20,
+      129,
+      24
+    ],
+    "before": {
+      "file": "gm23_word_before.png",
+      "width": 214,
+      "height": 64,
+      "sha256": "7b0302d9dfa4cd80090f645dd4196245d139d601d0d1b1dafeafee1aadb0969d"
+    },
+    "after": {
+      "file": "gm23_word.png",
+      "width": 163,
+      "height": 64,
+      "sha256": "1c27968e8f0c543a2608aeee77a7b91484a0ec0ed596206397bab10e410f0d86"
+    }
+  },
+  {
+    "id": "gm32_clean",
+    "site": "gm32",
+    "url": "https://peterhofmuseum.ru/",
+    "kind": "clean",
+    "box": [
+      50,
+      13,
+      343,
+      37
+    ],
+    "before_box": [
+      50,
+      13,
+      343,
+      37
+    ],
+    "before": {
+      "file": "gm32_line_before.png",
+      "width": 429,
+      "height": 64,
+      "sha256": "cc3c62bba05a60e0a4d4f397f69fd9170db7bd0bd521ec2c55f6f29fddaa5589"
+    },
+    "after": {
+      "file": "gm32_clean.png",
+      "width": 397,
+      "height": 64,
+      "sha256": "acd015825b1292b4c4934e0bb1d71f227c98edf7c122b034c231fda36195ce09"
+    }
+  },
+  {
+    "id": "gm32_shift",
+    "site": "gm32",
+    "url": "https://peterhofmuseum.ru/",
+    "kind": "shift",
+    "box": [
+      35,
+      13,
+      343,
+      37
+    ],
+    "before_box": [
+      50,
+      13,
+      343,
+      37
+    ],
+    "before": {
+      "file": "gm32_line_before.png",
+      "width": 429,
+      "height": 64,
+      "sha256": "cc3c62bba05a60e0a4d4f397f69fd9170db7bd0bd521ec2c55f6f29fddaa5589"
+    },
+    "after": {
+      "file": "gm32_shift.png",
+      "width": 378,
+      "height": 64,
+      "sha256": "bde9262de86c6952b6786b4485a6d9f46e90db91220ae672d11f38686958ab2c"
+    }
+  },
+  {
+    "id": "gm32_whole",
+    "site": "gm32",
+    "url": "https://peterhofmuseum.ru/",
+    "kind": "whole",
+    "box": [
+      50,
+      13,
+      328,
+      37
+    ],
+    "before_box": [
+      50,
+      13,
+      343,
+      37
+    ],
+    "before": {
+      "file": "gm32_line_before.png",
+      "width": 429,
+      "height": 64,
+      "sha256": "cc3c62bba05a60e0a4d4f397f69fd9170db7bd0bd521ec2c55f6f29fddaa5589"
+    },
+    "after": {
+      "file": "gm32_whole.png",
+      "width": 378,
+      "height": 64,
+      "sha256": "3fddc122bc6e95b96d654dee1fc32a2f12534db71dc63f6f9914c826c5c17655"
+    }
+  },
+  {
+    "id": "gm32_partial",
+    "site": "gm32",
+    "url": "https://peterhofmuseum.ru/",
+    "kind": "partial",
+    "box": [
+      50,
+      13,
+      335,
+      37
+    ],
+    "before_box": [
+      50,
+      13,
+      343,
+      37
+    ],
+    "before": {
+      "file": "gm32_line_before.png",
+      "width": 429,
+      "height": 64,
+      "sha256": "cc3c62bba05a60e0a4d4f397f69fd9170db7bd0bd521ec2c55f6f29fddaa5589"
+    },
+    "after": {
+      "file": "gm32_partial.png",
+      "width": 385,
+      "height": 64,
+      "sha256": "709a51a16e5ffd4e30b3e19c48668191b9f342757657dac4c34992b7fc1bcfec"
+    }
+  },
+  {
+    "id": "gm32_word",
+    "site": "gm32",
+    "url": "https://peterhofmuseum.ru/",
+    "kind": "word",
+    "box": [
+      50,
+      20,
+      141,
+      23
+    ],
+    "before_box": [
+      50,
+      20,
+      153,
+      23
+    ],
+    "before": {
+      "file": "gm32_word_before.png",
+      "width": 240,
+      "height": 64,
+      "sha256": "0b683e248c4440d8658abe177e1c79561df8f28032c51347c4cd3630baf6db49"
+    },
+    "after": {
+      "file": "gm32_word.png",
+      "width": 191,
+      "height": 64,
+      "sha256": "abbbd4cdf3e1698e9ac13e83b254b67b9c8dfb5a07ad4feae5d4a01b288d85d5"
+    }
+  },
+  {
+    "id": "gm34_clean",
+    "site": "gm34",
+    "url": "https://pavlovskmuseum.ru/",
+    "kind": "clean",
+    "box": [
+      50,
+      19,
+      262,
+      25
+    ],
+    "before_box": [
+      50,
+      19,
+      262,
+      25
+    ],
+    "before": {
+      "file": "gm34_line_before.png",
+      "width": 349,
+      "height": 64,
+      "sha256": "1bf935713677395916e3b4981b50ef9c91499977707653bec4b7ac2fada9eb42"
+    },
+    "after": {
+      "file": "gm34_clean.png",
+      "width": 317,
+      "height": 64,
+      "sha256": "1ad832659ef62f74f517f1cfcf9afe82d8fa39f7e0e00bdcdb99d3082323de75"
+    }
+  },
+  {
+    "id": "gm34_shift",
+    "site": "gm34",
+    "url": "https://pavlovskmuseum.ru/",
+    "kind": "shift",
+    "box": [
+      32,
+      19,
+      262,
+      25
+    ],
+    "before_box": [
+      50,
+      19,
+      262,
+      25
+    ],
+    "before": {
+      "file": "gm34_line_before.png",
+      "width": 349,
+      "height": 64,
+      "sha256": "1bf935713677395916e3b4981b50ef9c91499977707653bec4b7ac2fada9eb42"
+    },
+    "after": {
+      "file": "gm34_shift.png",
+      "width": 295,
+      "height": 64,
+      "sha256": "5f8f764f24fa334e15577b8969078e5c56568407c19a270a7c73b75080bb626d"
+    }
+  },
+  {
+    "id": "gm34_whole",
+    "site": "gm34",
+    "url": "https://pavlovskmuseum.ru/",
+    "kind": "whole",
+    "box": [
+      50,
+      19,
+      245,
+      25
+    ],
+    "before_box": [
+      50,
+      19,
+      262,
+      25
+    ],
+    "before": {
+      "file": "gm34_line_before.png",
+      "width": 349,
+      "height": 64,
+      "sha256": "1bf935713677395916e3b4981b50ef9c91499977707653bec4b7ac2fada9eb42"
+    },
+    "after": {
+      "file": "gm34_whole.png",
+      "width": 295,
+      "height": 64,
+      "sha256": "8ecfd2b3c9d71214196e7f51af6e9846808e391ea05581e63d3365afbe84a34c"
+    }
+  },
+  {
+    "id": "gm34_partial",
+    "site": "gm34",
+    "url": "https://pavlovskmuseum.ru/",
+    "kind": "partial",
+    "box": [
+      50,
+      19,
+      253,
+      25
+    ],
+    "before_box": [
+      50,
+      19,
+      262,
+      25
+    ],
+    "before": {
+      "file": "gm34_line_before.png",
+      "width": 349,
+      "height": 64,
+      "sha256": "1bf935713677395916e3b4981b50ef9c91499977707653bec4b7ac2fada9eb42"
+    },
+    "after": {
+      "file": "gm34_partial.png",
+      "width": 303,
+      "height": 64,
+      "sha256": "b813646a29ca68db5f2d319f03625ca55b037390a1bd466d58fba01312137a37"
+    }
+  },
+  {
+    "id": "gm36_clean",
+    "site": "gm36",
+    "url": "https://museum-izborsk.ru/",
+    "kind": "clean",
+    "box": [
+      50,
+      21,
+      348,
+      22
+    ],
+    "before_box": [
+      50,
+      21,
+      348,
+      22
+    ],
+    "before": {
+      "file": "gm36_line_before.png",
+      "width": 435,
+      "height": 64,
+      "sha256": "46e6e50e8445f013d3d698c5f6ef5222588ac230b92463daa4d354900fdc4ec5"
+    },
+    "after": {
+      "file": "gm36_clean.png",
+      "width": 403,
+      "height": 64,
+      "sha256": "2e986f06bfde60ccc7789ada5e6ca8c509d19c01747436e543e2b6c84544340a"
+    }
+  },
+  {
+    "id": "gm36_shift",
+    "site": "gm36",
+    "url": "https://museum-izborsk.ru/",
+    "kind": "shift",
+    "box": [
+      41,
+      21,
+      348,
+      22
+    ],
+    "before_box": [
+      50,
+      21,
+      348,
+      22
+    ],
+    "before": {
+      "file": "gm36_line_before.png",
+      "width": 435,
+      "height": 64,
+      "sha256": "46e6e50e8445f013d3d698c5f6ef5222588ac230b92463daa4d354900fdc4ec5"
+    },
+    "after": {
+      "file": "gm36_shift.png",
+      "width": 390,
+      "height": 64,
+      "sha256": "dfd274e3f5f74a6c2e592716170e490343fd9876bb07cad3f2aec97374fb72dd"
+    }
+  },
+  {
+    "id": "gm36_whole",
+    "site": "gm36",
+    "url": "https://museum-izborsk.ru/",
+    "kind": "whole",
+    "box": [
+      50,
+      21,
+      340,
+      22
+    ],
+    "before_box": [
+      50,
+      21,
+      348,
+      22
+    ],
+    "before": {
+      "file": "gm36_line_before.png",
+      "width": 435,
+      "height": 64,
+      "sha256": "46e6e50e8445f013d3d698c5f6ef5222588ac230b92463daa4d354900fdc4ec5"
+    },
+    "after": {
+      "file": "gm36_whole.png",
+      "width": 390,
+      "height": 64,
+      "sha256": "bf1e1a42c9c17ce13f626bfd47eac1dce13028bd7a2a432491b97d25f382cd54"
+    }
+  },
+  {
+    "id": "gm36_partial",
+    "site": "gm36",
+    "url": "https://museum-izborsk.ru/",
+    "kind": "partial",
+    "box": [
+      50,
+      21,
+      344,
+      22
+    ],
+    "before_box": [
+      50,
+      21,
+      348,
+      22
+    ],
+    "before": {
+      "file": "gm36_line_before.png",
+      "width": 435,
+      "height": 64,
+      "sha256": "46e6e50e8445f013d3d698c5f6ef5222588ac230b92463daa4d354900fdc4ec5"
+    },
+    "after": {
+      "file": "gm36_partial.png",
+      "width": 394,
+      "height": 64,
+      "sha256": "60831976c83f636247a17910e46926948ad3c6165f1a029e6f444a5b44fee898"
+    }
+  },
+  {
+    "id": "gm36_word",
+    "site": "gm36",
+    "url": "https://museum-izborsk.ru/",
+    "kind": "word",
+    "box": [
+      50,
+      21,
+      385,
+      22
+    ],
+    "before_box": [
+      50,
+      21,
+      396,
+      22
+    ],
+    "before": {
+      "file": "gm36_word_before.png",
+      "width": 483,
+      "height": 64,
+      "sha256": "4f3044aebade306bf05e6e7d2a2fd81d7988b1d2ec86961eb93311fce9e9a1a3"
+    },
+    "after": {
+      "file": "gm36_word.png",
+      "width": 435,
+      "height": 64,
+      "sha256": "c9531f3a0ab284348c77a1e377137e44eb008134492a6d4a366adf813c36dbbe"
+    }
+  },
+  {
+    "id": "gm42_clean",
+    "site": "gm42",
+    "url": "https://mosoperetta.ru/",
+    "kind": "clean",
+    "box": [
+      50,
+      18,
+      101,
+      28
+    ],
+    "before_box": [
+      50,
+      18,
+      101,
+      28
+    ],
+    "before": {
+      "file": "gm42_line_before.png",
+      "width": 188,
+      "height": 64,
+      "sha256": "b04a183d3bbea300a307ef33104b169883fe43f2a7bb3e9c5a162fc3a518240c"
+    },
+    "after": {
+      "file": "gm42_clean.png",
+      "width": 156,
+      "height": 64,
+      "sha256": "f116d46de0ce4cd0dc1448d70e8e5079b4baf34a25a1160a47111d41c7b85a57"
+    }
+  },
+  {
+    "id": "gm42_shift",
+    "site": "gm42",
+    "url": "https://mosoperetta.ru/",
+    "kind": "shift",
+    "box": [
+      37,
+      18,
+      101,
+      28
+    ],
+    "before_box": [
+      50,
+      18,
+      101,
+      28
+    ],
+    "before": {
+      "file": "gm42_line_before.png",
+      "width": 188,
+      "height": 64,
+      "sha256": "b04a183d3bbea300a307ef33104b169883fe43f2a7bb3e9c5a162fc3a518240c"
+    },
+    "after": {
+      "file": "gm42_shift.png",
+      "width": 139,
+      "height": 64,
+      "sha256": "44b30c64243bf1fedc6e59280722ea8d863c68ac8c5845b2753c304fac1b67ff"
+    }
+  },
+  {
+    "id": "gm42_whole",
+    "site": "gm42",
+    "url": "https://mosoperetta.ru/",
+    "kind": "whole",
+    "box": [
+      50,
+      18,
+      89,
+      28
+    ],
+    "before_box": [
+      50,
+      18,
+      101,
+      28
+    ],
+    "before": {
+      "file": "gm42_line_before.png",
+      "width": 188,
+      "height": 64,
+      "sha256": "b04a183d3bbea300a307ef33104b169883fe43f2a7bb3e9c5a162fc3a518240c"
+    },
+    "after": {
+      "file": "gm42_whole.png",
+      "width": 139,
+      "height": 64,
+      "sha256": "df5a359d7917fe0e24600e6f520ef40d31b1d2a8120c5c84ae9d89abb10ed370"
+    }
+  },
+  {
+    "id": "gm42_partial",
+    "site": "gm42",
+    "url": "https://mosoperetta.ru/",
+    "kind": "partial",
+    "box": [
+      50,
+      18,
+      95,
+      28
+    ],
+    "before_box": [
+      50,
+      18,
+      101,
+      28
+    ],
+    "before": {
+      "file": "gm42_line_before.png",
+      "width": 188,
+      "height": 64,
+      "sha256": "b04a183d3bbea300a307ef33104b169883fe43f2a7bb3e9c5a162fc3a518240c"
+    },
+    "after": {
+      "file": "gm42_partial.png",
+      "width": 145,
+      "height": 64,
+      "sha256": "cc41e8df0102a54208b2790bad62f3d3dceebedba045740ce5694533f4939943"
+    }
+  },
+  {
+    "id": "gm42_word",
+    "site": "gm42",
+    "url": "https://mosoperetta.ru/",
+    "kind": "word",
+    "box": [
+      50,
+      23,
+      381,
+      18
+    ],
+    "before_box": [
+      50,
+      23,
+      393,
+      18
+    ],
+    "before": {
+      "file": "gm42_word_before.png",
+      "width": 480,
+      "height": 64,
+      "sha256": "40fb5d39d04fcd54a9355a34c6f290c529d0b1855b2a9a1cb2b3abf158642b89"
+    },
+    "after": {
+      "file": "gm42_word.png",
+      "width": 431,
+      "height": 64,
+      "sha256": "b380f4ab81e4f645e5f58c22fe0b85538a8c644d770c2146007941b54bdd15cc"
+    }
+  },
+  {
+    "id": "gm44_clean",
+    "site": "gm44",
+    "url": "https://www.orientmuseum.ru/",
+    "kind": "clean",
+    "box": [
+      50,
+      21,
+      261,
+      21
+    ],
+    "before_box": [
+      50,
+      21,
+      261,
+      21
+    ],
+    "before": {
+      "file": "gm44_line_before.png",
+      "width": 346,
+      "height": 64,
+      "sha256": "417d80a9f01804f9e3455351d0a5669e5f0d6acff30537cd63dbfd31a37faaa8"
+    },
+    "after": {
+      "file": "gm44_clean.png",
+      "width": 314,
+      "height": 64,
+      "sha256": "cdfe55d459ff8cc07511a04fe7ad167e71404ba3484d5d7e76edbc999ec3bbfd"
+    }
+  },
+  {
+    "id": "gm44_shift",
+    "site": "gm44",
+    "url": "https://www.orientmuseum.ru/",
+    "kind": "shift",
+    "box": [
+      33,
+      21,
+      260,
+      21
+    ],
+    "before_box": [
+      50,
+      21,
+      261,
+      21
+    ],
+    "before": {
+      "file": "gm44_line_before.png",
+      "width": 346,
+      "height": 64,
+      "sha256": "417d80a9f01804f9e3455351d0a5669e5f0d6acff30537cd63dbfd31a37faaa8"
+    },
+    "after": {
+      "file": "gm44_shift.png",
+      "width": 293,
+      "height": 64,
+      "sha256": "a7a144d635f1b13502ac0ba08b0bd6c2a418f4737f80312bb89c15e2604f17ac"
+    }
+  },
+  {
+    "id": "gm44_whole",
+    "site": "gm44",
+    "url": "https://www.orientmuseum.ru/",
+    "kind": "whole",
+    "box": [
+      50,
+      21,
+      243,
+      21
+    ],
+    "before_box": [
+      50,
+      21,
+      261,
+      21
+    ],
+    "before": {
+      "file": "gm44_line_before.png",
+      "width": 346,
+      "height": 64,
+      "sha256": "417d80a9f01804f9e3455351d0a5669e5f0d6acff30537cd63dbfd31a37faaa8"
+    },
+    "after": {
+      "file": "gm44_whole.png",
+      "width": 293,
+      "height": 64,
+      "sha256": "7e066afa5b79b8debda0dfb217156b8d1b0c80f27978c68b016f2932a234fbd2"
+    }
+  },
+  {
+    "id": "gm44_partial",
+    "site": "gm44",
+    "url": "https://www.orientmuseum.ru/",
+    "kind": "partial",
+    "box": [
+      50,
+      21,
+      251,
+      21
+    ],
+    "before_box": [
+      50,
+      21,
+      261,
+      21
+    ],
+    "before": {
+      "file": "gm44_line_before.png",
+      "width": 346,
+      "height": 64,
+      "sha256": "417d80a9f01804f9e3455351d0a5669e5f0d6acff30537cd63dbfd31a37faaa8"
+    },
+    "after": {
+      "file": "gm44_partial.png",
+      "width": 301,
+      "height": 64,
+      "sha256": "b50760909342953dfd7a1656eb7f191ba4fe6959b976dbc441a7555e19b644a6"
+    }
+  },
+  {
+    "id": "gm44_word",
+    "site": "gm44",
+    "url": "https://www.orientmuseum.ru/",
+    "kind": "word",
+    "box": [
+      50,
+      20,
+      169,
+      24
+    ],
+    "before_box": [
+      50,
+      20,
+      183,
+      24
+    ],
+    "before": {
+      "file": "gm44_word_before.png",
+      "width": 271,
+      "height": 64,
+      "sha256": "9c29a07f9e7c57aa54e5400e63300c7a0b21b766fee7fe598d7f6faab218a4ac"
+    },
+    "after": {
+      "file": "gm44_word.png",
+      "width": 219,
+      "height": 64,
+      "sha256": "9132013723fd4193cc49c03920f5aab9432318abafb2ecc99b12ae0855360b5f"
+    }
+  },
+  {
+    "id": "gm46_clean",
+    "site": "gm46",
+    "url": "https://damuseum.ru/",
+    "kind": "clean",
+    "box": [
+      50,
+      22,
+      303,
+      20
+    ],
+    "before_box": [
+      50,
+      22,
+      303,
+      20
+    ],
+    "before": {
+      "file": "gm46_line_before.png",
+      "width": 390,
+      "height": 64,
+      "sha256": "9407e1e3e753db756364b9ac21ec39866c397886d544168de8aa20fa480d1b8a"
+    },
+    "after": {
+      "file": "gm46_clean.png",
+      "width": 358,
+      "height": 64,
+      "sha256": "05f179d072b9fdf4d2e0d7e7a1c6de0b08f8b3596830ea7e31e1e3e982ad7a3c"
+    }
+  },
+  {
+    "id": "gm46_shift",
+    "site": "gm46",
+    "url": "https://damuseum.ru/",
+    "kind": "shift",
+    "box": [
+      40,
+      22,
+      303,
+      20
+    ],
+    "before_box": [
+      50,
+      22,
+      303,
+      20
+    ],
+    "before": {
+      "file": "gm46_line_before.png",
+      "width": 390,
+      "height": 64,
+      "sha256": "9407e1e3e753db756364b9ac21ec39866c397886d544168de8aa20fa480d1b8a"
+    },
+    "after": {
+      "file": "gm46_shift.png",
+      "width": 344,
+      "height": 64,
+      "sha256": "c4ecff48677bca990389ea1e2a4bc97c03c2145bf107b505540a09ac383aa879"
+    }
+  },
+  {
+    "id": "gm46_whole",
+    "site": "gm46",
+    "url": "https://damuseum.ru/",
+    "kind": "whole",
+    "box": [
+      50,
+      22,
+      294,
+      20
+    ],
+    "before_box": [
+      50,
+      22,
+      303,
+      20
+    ],
+    "before": {
+      "file": "gm46_line_before.png",
+      "width": 390,
+      "height": 64,
+      "sha256": "9407e1e3e753db756364b9ac21ec39866c397886d544168de8aa20fa480d1b8a"
+    },
+    "after": {
+      "file": "gm46_whole.png",
+      "width": 344,
+      "height": 64,
+      "sha256": "8bbbbef27ceaf1f58fb40d35adc6fcab8a43ba032243b78351b8ad9ec9bc5026"
+    }
+  },
+  {
+    "id": "gm46_partial",
+    "site": "gm46",
+    "url": "https://damuseum.ru/",
+    "kind": "partial",
+    "box": [
+      50,
+      22,
+      298,
+      20
+    ],
+    "before_box": [
+      50,
+      22,
+      303,
+      20
+    ],
+    "before": {
+      "file": "gm46_line_before.png",
+      "width": 390,
+      "height": 64,
+      "sha256": "9407e1e3e753db756364b9ac21ec39866c397886d544168de8aa20fa480d1b8a"
+    },
+    "after": {
+      "file": "gm46_partial.png",
+      "width": 348,
+      "height": 64,
+      "sha256": "f16ba07da39b9112d0957973d337483fe1eca527791b1fb7d378879baebf642b"
+    }
+  },
+  {
+    "id": "gm46_word",
+    "site": "gm46",
+    "url": "https://damuseum.ru/",
+    "kind": "word",
+    "box": [
+      50,
+      22,
+      333,
+      20
+    ],
+    "before_box": [
+      50,
+      22,
+      347,
+      20
+    ],
+    "before": {
+      "file": "gm46_word_before.png",
+      "width": 433,
+      "height": 64,
+      "sha256": "d925b52f50fc22cbd75ef62170a859e2a497f1fef026c3cb9473b94ac5f3b446"
+    },
+    "after": {
+      "file": "gm46_word.png",
+      "width": 383,
+      "height": 64,
+      "sha256": "d7c7dd40125e6c1fa5857c1204df416d4c91d83cf5fcb5727cbeb93678bad3de"
+    }
+  }
+]

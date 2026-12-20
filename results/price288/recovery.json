@@ -1,0 +1,9 @@
+{
+  "freeze_sha256": "c4cd4455d343e13bb04b1593f87a19987e9f663da27ec778d80fb909057d00c8",
+  "aborted_commit": "55d4ce1",
+  "original": "e61ad72f4647c68b8513699e8db0a0d40b9cd9b99c5da89edcda1d52a047d968",
+  "repaired": "6449e7a132ec751c05f3e4f79d3c2919cfbf999a4c633bbc74695988a21964b8",
+  "completed_seed_files": 0,
+  "previous_outcome": "Bad detection in check_boxes, before any metrics or prediction files were saved.",
+  "change": "Retain any alert on allowed edits. Treat nonpositive area as no overlap. Require identical validation metrics, thresholds, weights, settings and inputs."
+}

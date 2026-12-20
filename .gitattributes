@@ -1,0 +1,101 @@
+# Keep provenance bytes stable when checking out on Windows or macOS.
+upstream/** -text
+data/manifests/** -text
+docs/research/audit_results.json -text
+results/yolo26s_v2.2_960_s0/*.json -text
+data/manifests/*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve the original class and keep generated article sources portable.
+misisarticle.cls -text
+paper/LICENSE.misisarticle -text -whitespace
+paper/figures/*.svg text eol=lf
+article.tex text eol=lf
+results/paired/challenge.csv -text
+
+# Preserve the recorded hashes of the price trials.
+results/price288/*.json -text
+results/price288/*.csv -text
+results/price-equivalence/*.json -text
+scripts/price*.py text eol=lf
+scripts/price_equivalence/*.py text eol=lf
+experiments/price288/README.md text eol=lf
+scripts/check_price_tables.py text eol=lf
+
+# Fixed rules, geometric labels and forecasts for offline website replay.
+experiments/ru-pages/** text eol=lf
+scripts/ru_*.py text eol=lf
+results/ru-pages/*.json -text
+
+experiments/screen-only/** text eol=lf
+scripts/screen_*.py text eol=lf
+results/screen-only/*.json -text
+results/screen-only/*/*.json -text
+experiments/natural-layout/** text eol=lf
+results/natural-layout/*.json -text
+scripts/natural_*.py text eol=lf
+scripts/shift_baseline.py text eol=lf
+scripts/reference_input.py text eol=lf
+scripts/run_reference.py text eol=lf
+results/final/selection.json -text
+
+experiments/local-pair/** text eol=lf
+scripts/local_pair*.py text eol=lf
+scripts/line_net*.py text eol=lf
+results/local-pair/** -text
+results/line-net/** -text
+scripts/local_order.py text eol=lf
+scripts/local_confirm*.py text eol=lf
+experiments/local-confirm/** text eol=lf
+results/local-confirm/** -text
+scripts/box_rank*.py text eol=lf
+experiments/box-rank/** text eol=lf
+results/box-rank/** -text
+
+scripts/overlap_*.py text eol=lf
+experiments/text-overlap/** text eol=lf
+results/text-overlap/** -text
+
+# Preserve browser measurements and evidence hashes on Windows.
+scripts/scroll_* text eol=lf
+experiments/scroll-audit/** text eol=lf
+results/scroll-audit/** -text
+
+# Image-only comparison, OCR and two disjoint validation collections.
+scripts/ink*.py text eol=lf
+scripts/glyphs_*.py text eol=lf
+scripts/freshnat* text eol=lf
+experiments/ink/** text eol=lf
+experiments/glyphs/** text eol=lf
+experiments/freshnat/** text eol=lf
+results/ink/** -text
+results/glyphs/** -text
+results/freshnat/** -text
+scripts/wrap_cases.py text eol=lf
+experiments/wrap/** text eol=lf
+results/wrap/** -text
+
+# Keep the control review and browser reflow study reproducible.
+scripts/guard*.py text eol=lf
+experiments/guard/** text eol=lf
+results/guard/** -text
+
+# Screenshot-only holdout and scroll evidence.
+scripts/visible*.py text eol=lf
+experiments/visible/** text eol=lf
+results/visible/** -text
+
+# Suffix recovery and transfer checks.
+scripts/suffix*.py text eol=lf
+experiments/suffix/** text eol=lf
+results/suffix/** -text
+
+experiments/price-factors/** text eol=lf
+scripts/factors_*.py text eol=lf
+results/price-factors/*.json -text
+scripts/localize_price.py text eol=lf
+
+# Preserve the recorded hashes of the original scripts and reports.
+scripts/price_pages.py whitespace=-blank-at-eof
+results/r2/** -text
+results/paired/training/** -text
+results/final/*.json -text

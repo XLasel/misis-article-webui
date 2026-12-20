@@ -1,0 +1,214 @@
+{
+  "exploratory": true,
+  "scenarios": 120,
+  "label_scenarios": 24,
+  "confidence": 0.03,
+  "iou": 0.5,
+  "manifest_sha256": "ebfc811935f92842b5791b1bfd191b8490f3c4b88788bd6e69830f312203c0d1",
+  "scores_sha256": "c006032a422942ce03b327318c4b447a233a54de5556028d7f1df68f84e39da3",
+  "controls": {
+    "same_element": 1,
+    "control_starts_in_top_quarter": 88,
+    "shifted_starts_in_top_quarter": 52
+  },
+  "runs": {
+    "single_s0": {
+      "hit": {
+        "full": 3,
+        "text": 0,
+        "both": 0,
+        "full_only": 3,
+        "text_only": 0,
+        "neither": 21
+      },
+      "success": {
+        "full": 3,
+        "text": 0,
+        "both": 0,
+        "full_only": 3,
+        "text_only": 0,
+        "neither": 21
+      }
+    },
+    "pair_s0": {
+      "hit": {
+        "full": 16,
+        "text": 5,
+        "both": 2,
+        "full_only": 14,
+        "text_only": 3,
+        "neither": 5
+      },
+      "success": {
+        "full": 1,
+        "text": 0,
+        "both": 0,
+        "full_only": 1,
+        "text_only": 0,
+        "neither": 23
+      }
+    },
+    "delta_s0": {
+      "hit": {
+        "full": 14,
+        "text": 3,
+        "both": 2,
+        "full_only": 12,
+        "text_only": 1,
+        "neither": 9
+      },
+      "success": {
+        "full": 3,
+        "text": 0,
+        "both": 0,
+        "full_only": 3,
+        "text_only": 0,
+        "neither": 21
+      }
+    },
+    "single_s1": {
+      "hit": {
+        "full": 3,
+        "text": 0,
+        "both": 0,
+        "full_only": 3,
+        "text_only": 0,
+        "neither": 21
+      },
+      "success": {
+        "full": 3,
+        "text": 0,
+        "both": 0,
+        "full_only": 3,
+        "text_only": 0,
+        "neither": 21
+      }
+    },
+    "pair_s1": {
+      "hit": {
+        "full": 18,
+        "text": 4,
+        "both": 2,
+        "full_only": 16,
+        "text_only": 2,
+        "neither": 4
+      },
+      "success": {
+        "full": 2,
+        "text": 0,
+        "both": 0,
+        "full_only": 2,
+        "text_only": 0,
+        "neither": 22
+      }
+    },
+    "delta_s1": {
+      "hit": {
+        "full": 17,
+        "text": 2,
+        "both": 2,
+        "full_only": 15,
+        "text_only": 0,
+        "neither": 7
+      },
+      "success": {
+        "full": 1,
+        "text": 0,
+        "both": 0,
+        "full_only": 1,
+        "text_only": 0,
+        "neither": 23
+      }
+    },
+    "single_s2": {
+      "hit": {
+        "full": 2,
+        "text": 0,
+        "both": 0,
+        "full_only": 2,
+        "text_only": 0,
+        "neither": 22
+      },
+      "success": {
+        "full": 2,
+        "text": 0,
+        "both": 0,
+        "full_only": 2,
+        "text_only": 0,
+        "neither": 22
+      }
+    },
+    "pair_s2": {
+      "hit": {
+        "full": 16,
+        "text": 8,
+        "both": 4,
+        "full_only": 12,
+        "text_only": 4,
+        "neither": 4
+      },
+      "success": {
+        "full": 1,
+        "text": 0,
+        "both": 0,
+        "full_only": 1,
+        "text_only": 0,
+        "neither": 23
+      }
+    },
+    "delta_s2": {
+      "hit": {
+        "full": 17,
+        "text": 9,
+        "both": 5,
+        "full_only": 12,
+        "text_only": 4,
+        "neither": 3
+      },
+      "success": {
+        "full": 1,
+        "text": 0,
+        "both": 0,
+        "full_only": 1,
+        "text_only": 0,
+        "neither": 23
+      }
+    },
+    "raw_diff": {
+      "hit": {
+        "full": 3,
+        "text": 11,
+        "both": 2,
+        "full_only": 1,
+        "text_only": 9,
+        "neither": 12
+      },
+      "success": {
+        "full": 0,
+        "text": 0,
+        "both": 0,
+        "full_only": 0,
+        "text_only": 0,
+        "neither": 24
+      }
+    },
+    "movement": {
+      "hit": {
+        "full": 8,
+        "text": 20,
+        "both": 4,
+        "full_only": 4,
+        "text_only": 16,
+        "neither": 0
+      },
+      "success": {
+        "full": 8,
+        "text": 20,
+        "both": 4,
+        "full_only": 4,
+        "text_only": 16,
+        "neither": 0
+      }
+    }
+  }
+}

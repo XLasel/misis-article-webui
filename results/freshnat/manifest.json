@@ -1,0 +1,830 @@
+[
+  {
+    "id": "fn_notary",
+    "kind": "clip",
+    "note": "У заголовка ссылки «НОТАРИУСЫ» виден фрагмент последней буквы.",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "browser": "159.0.8154.108",
+    "url": "https://kazan-advocat.ru/uslugi-notarius/271.html",
+    "selector": "body>table:nth-child(2)>tbody:nth-child(1)>tr:nth-child(1)>td:nth-child(1)>a:nth-child(5)",
+    "box": [
+      235,
+      87,
+      94,
+      19
+    ],
+    "bad": {
+      "width": 329,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "acb1299a030348dde78950a7164103c004a8e870824c3d4e278cd6adaf39f3f5",
+      "utc": "2026-12-19T23:18:30.807999+00:00"
+    },
+    "repeat_box": [
+      235,
+      87,
+      94,
+      19
+    ],
+    "bad2": {
+      "width": 329,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "acb1299a030348dde78950a7164103c004a8e870824c3d4e278cd6adaf39f3f5",
+      "utc": "2026-12-19T23:18:59.528477+00:00"
+    },
+    "good_box": [
+      235,
+      87,
+      106,
+      19
+    ],
+    "good": {
+      "width": 379,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "d920109c830a6d044c67d055095922d458e84538d6b7fb96aed73867684ac6b7",
+      "utc": "2026-12-19T23:18:46.583819+00:00"
+    },
+    "good2": {
+      "width": 379,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "d920109c830a6d044c67d055095922d458e84538d6b7fb96aed73867684ac6b7",
+      "utc": "2026-12-19T23:19:15.167385+00:00"
+    },
+    "ok_box": [
+      235,
+      87,
+      106,
+      19
+    ],
+    "ok": {
+      "width": 429,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "49523633341edcfb2e67a767a89bf3783180678121159287329a882b4c331746",
+      "utc": "2026-12-19T23:19:29.132855+00:00"
+    }
+  },
+  {
+    "id": "fn_warranty",
+    "kind": "clip",
+    "note": "В меню обрезано слово «Гарантия». Видна часть «и», буква «я» исчезла.",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "browser": "159.0.8154.108",
+    "url": "https://kemerovo.divangroup.ru/",
+    "selector": "body>div:nth-child(2)>header:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>ul:nth-child(1)>li:nth-child(3)>a:nth-child(1)>span:nth-child(1)",
+    "box": [
+      360,
+      17,
+      47,
+      15
+    ],
+    "bad": {
+      "width": 407,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "171646bf7bffd4b84492b5f1a3f829d5b65b0305dfc6ba51e9839f449db64455",
+      "utc": "2026-12-19T23:18:05.596311+00:00"
+    },
+    "repeat_box": [
+      360,
+      17,
+      47,
+      15
+    ],
+    "bad2": {
+      "width": 407,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "3263879fc7f9dc920fe84a8062d16f9f9468d45069408335cb88eb0998742994",
+      "utc": "2026-12-19T23:18:35.149017+00:00"
+    },
+    "good_box": [
+      360,
+      17,
+      56,
+      15
+    ],
+    "good": {
+      "width": 447,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "6a5a13baef43a05dafc861ebbf4b731b52d1e29e7e35f6b889e53dd22d082012",
+      "utc": "2026-12-19T23:18:21.396742+00:00"
+    },
+    "good2": {
+      "width": 447,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "76fdbbe6ea02f73cbc39cbd7fc78fab307bc1c1787093048d4e0d925a744b71c",
+      "utc": "2026-12-19T23:18:51.547502+00:00"
+    },
+    "ok_box": [
+      360,
+      17,
+      56,
+      15
+    ],
+    "ok": {
+      "width": 487,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "9c6b4dbd956ea9c5f93f452689349d35103f0ea24ec5c8a22e373305e30c20bb",
+      "utc": "2026-12-19T23:19:05.356918+00:00"
+    }
+  },
+  {
+    "id": "fn_contacts",
+    "kind": "clip",
+    "note": "У ссылки «Контакты» видна часть последней буквы «ы».",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "browser": "159.0.8154.108",
+    "url": "https://titan66.ru/",
+    "selector": "body>div:nth-child(3)>div:nth-child(1)>div:nth-child(3)>div:nth-child(1)>span:nth-child(6)>a:nth-child(1)",
+    "box": [
+      737,
+      74,
+      69,
+      20
+    ],
+    "bad": {
+      "width": 806,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "6bc2608c7e21f76297a71838e2c35f3262da834d625349d51392a11a5331b64e",
+      "utc": "2026-12-19T23:17:56.793701+00:00"
+    },
+    "repeat_box": [
+      737,
+      74,
+      69,
+      20
+    ],
+    "bad2": {
+      "width": 806,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "5a4a14d4e2bff9c032e4a252b5e77bd78dbfcc232ddda5fd5c9236cfee4c6584",
+      "utc": "2026-12-19T23:18:07.740289+00:00"
+    },
+    "good_box": [
+      737,
+      74,
+      78,
+      20
+    ],
+    "good": {
+      "width": 856,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "30690b9b189934e5a85e20d6e0ee1eb3a799bab5f147719c894b558455d16c57",
+      "utc": "2026-12-19T23:18:03.954885+00:00"
+    },
+    "good2": {
+      "width": 856,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "4bcdc030371a9b452320ba83d3460ed94af9f5c04e2d6d7c5b00b98947d7ed99",
+      "utc": "2026-12-19T23:18:13.518147+00:00"
+    },
+    "ok_box": [
+      737,
+      74,
+      78,
+      20
+    ],
+    "ok": {
+      "width": 906,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "1a7f96de30305674de26021a646a560cc31985af4c2cb634ac914e396fbadab2",
+      "utc": "2026-12-19T23:18:16.964498+00:00"
+    }
+  },
+  {
+    "id": "fn_parts",
+    "kind": "clip",
+    "note": "У слова «коммерческого» от «г» остаётся штрих, последняя «о» пропадает. При сужении заголовок меняет число строк.",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "browser": "159.0.8154.108",
+    "url": "https://rts-trade.ru/",
+    "selector": "body>div:nth-child(4)>div:nth-child(2)>main:nth-child(1)>div:nth-child(1)>article:nth-child(1)>h1:nth-child(3)",
+    "box": [
+      15,
+      376,
+      335,
+      52
+    ],
+    "bad": {
+      "width": 350,
+      "height": 900,
+      "scroll_y": 1300,
+      "sha256": "c8ccba0878e5ecc0f0d98e6e908aa19c17151c9233695eade3b8f7f2d8c7b571",
+      "utc": "2026-12-19T23:18:04.276347+00:00"
+    },
+    "repeat_box": [
+      15,
+      376,
+      335,
+      52
+    ],
+    "bad2": {
+      "width": 350,
+      "height": 900,
+      "scroll_y": 1300,
+      "sha256": "c8ccba0878e5ecc0f0d98e6e908aa19c17151c9233695eade3b8f7f2d8c7b571",
+      "utc": "2026-12-19T23:18:10.056863+00:00"
+    },
+    "good_box": [
+      15,
+      196,
+      365,
+      52
+    ],
+    "good": {
+      "width": 400,
+      "height": 900,
+      "scroll_y": 1300,
+      "sha256": "6241fcf1d0dd549b72b9cbe4dcecc87875fe0dbe3958fdb58f9dc78abd33e310",
+      "utc": "2026-12-19T23:18:07.689035+00:00"
+    },
+    "good2": {
+      "width": 400,
+      "height": 900,
+      "scroll_y": 1300,
+      "sha256": "6241fcf1d0dd549b72b9cbe4dcecc87875fe0dbe3958fdb58f9dc78abd33e310",
+      "utc": "2026-12-19T23:18:14.013555+00:00"
+    },
+    "ok_box": [
+      15,
+      134,
+      365,
+      52
+    ],
+    "ok": {
+      "width": 450,
+      "height": 900,
+      "scroll_y": 1300,
+      "sha256": "520e35d01522c7703d070d82aab7a20d43416defc5633d38ce0e41411de1bd46",
+      "utc": "2026-12-19T23:18:16.907127+00:00"
+    }
+  },
+  {
+    "id": "fn_estimate",
+    "kind": "clip",
+    "note": "В конце надписи «Составим смету за сутки» обрезана «к», последняя «и» исчезла.",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "browser": "159.0.8154.108",
+    "url": "https://chelyabinsk.korona-remont.ru/",
+    "selector": "body>div:nth-child(1)>section:nth-child(6)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(4)>span:nth-child(2)",
+    "box": [
+      130,
+      474,
+      190,
+      19
+    ],
+    "bad": {
+      "width": 320,
+      "height": 900,
+      "scroll_y": 1080,
+      "sha256": "ddf97a05308db80569c31d3b7ef37e9871f59f324466dd694d43315ebad3cbc0",
+      "utc": "2026-12-19T23:18:22.198326+00:00"
+    },
+    "repeat_box": [
+      130,
+      474,
+      190,
+      19
+    ],
+    "bad2": {
+      "width": 320,
+      "height": 900,
+      "scroll_y": 1080,
+      "sha256": "9a246fa5ad660eab1e69901964a48e6424b6853bc0f511530358bc6a09828c74",
+      "utc": "2026-12-19T23:18:29.030309+00:00"
+    },
+    "good_box": [
+      130,
+      323,
+      204,
+      19
+    ],
+    "good": {
+      "width": 355,
+      "height": 900,
+      "scroll_y": 1080,
+      "sha256": "76693eea6a12f1f45d3c7c3ac641e9a93e10587aded20357fdce195b2bd04583",
+      "utc": "2026-12-19T23:18:26.252186+00:00"
+    },
+    "good2": {
+      "width": 355,
+      "height": 900,
+      "scroll_y": 1080,
+      "sha256": "195ceee6f8579bca287de77f683f0429a4700287f2b19ca56445be67a6761e6e",
+      "utc": "2026-12-19T23:18:35.345172+00:00"
+    },
+    "ok_box": [
+      130,
+      261,
+      204,
+      19
+    ],
+    "ok": {
+      "width": 390,
+      "height": 900,
+      "scroll_y": 1080,
+      "sha256": "e3249da58beb5b7c7a28295e83c4d63dd6e5140b97ce11eeafb2eb16fcbc1dc4",
+      "utc": "2026-12-19T23:18:39.065489+00:00"
+    }
+  },
+  {
+    "id": "fn_shoe",
+    "kind": "clip",
+    "note": "В абзаце о ремонте обуви конец слова «переделку» скрыт у вертикальной полосы прокрутки. Граница последней видимой буквы спорна.",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "browser": "159.0.8154.108",
+    "url": "https://ledasb.ru/remont-obuvi/",
+    "selector": "body>div:nth-child(3)>div:nth-child(1)>div:nth-child(3)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>p:nth-child(1)",
+    "box": [
+      15,
+      681,
+      390,
+      12
+    ],
+    "bad": {
+      "width": 420,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "1f132ff78bcd59c4de89c3406f550d6dffcd96b6534dc17e832aae10b673220c",
+      "utc": "2026-12-19T23:18:23.579873+00:00"
+    },
+    "repeat_box": [
+      15,
+      681,
+      390,
+      12
+    ],
+    "bad2": {
+      "width": 420,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "084891f2b58c15b82a48ad9e13c3df488387d05baffba964b7746dcdd94aa324",
+      "utc": "2026-12-19T23:18:35.114117+00:00"
+    },
+    "good_box": [
+      15,
+      705,
+      390,
+      12
+    ],
+    "good": {
+      "width": 450,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "13d1edd854d036d5e85f6a46cf816b71095729ddbff347dbf5fdb4f8fa8ad11c",
+      "utc": "2026-12-19T23:18:28.148259+00:00"
+    },
+    "good2": {
+      "width": 450,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "af96e7bc68ddd0486c9d9f218892fc38a7bd75cdb7f785f1329b1562169a9fc4",
+      "utc": "2026-12-19T23:18:41.235899+00:00"
+    },
+    "ok_box": [
+      15,
+      730,
+      390,
+      12
+    ],
+    "ok": {
+      "width": 480,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "143592e312e1c531f7b7a22ba0774b0efffcde6f2682cba3aa4b8760d3f6de3b",
+      "utc": "2026-12-19T23:18:47.121731+00:00"
+    }
+  },
+  {
+    "id": "fn_school",
+    "kind": "clip",
+    "note": "В вопросе «Есть проблемы с» исчезает предлог «с». Другие строки того же блока также обрываются.",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "browser": "159.0.8154.108",
+    "url": "https://dshi1cherkessk.ru/",
+    "selector": "body>div:nth-child(2)>div:nth-child(2)>div:nth-child(1)>div:nth-child(3)>div:nth-child(2)>div:nth-child(3)>div:nth-child(2)>div:nth-child(1)>ul:nth-child(1)>li:nth-child(1)>div:nth-child(1)>div:nth-child(4)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>span:nth-child(1)",
+    "box": [
+      592,
+      384,
+      228,
+      24
+    ],
+    "bad": {
+      "width": 820,
+      "height": 900,
+      "scroll_y": 570,
+      "sha256": "5931bf7c76f1e9b048ce1ef60ca0400986bf7241dd7e833cc2161c332b5b974b",
+      "utc": "2026-12-19T23:19:07.178290+00:00"
+    },
+    "repeat_box": [
+      592,
+      384,
+      228,
+      24
+    ],
+    "bad2": {
+      "width": 820,
+      "height": 900,
+      "scroll_y": 570,
+      "sha256": "5931bf7c76f1e9b048ce1ef60ca0400986bf7241dd7e833cc2161c332b5b974b",
+      "utc": "2026-12-19T23:19:39.510066+00:00"
+    },
+    "good_box": [
+      632,
+      384,
+      245,
+      24
+    ],
+    "good": {
+      "width": 880,
+      "height": 900,
+      "scroll_y": 570,
+      "sha256": "61303fb71f43d9cc1d9468b50555e9536f4602b9ca538c1c47d2cc842f3d8cbe",
+      "utc": "2026-12-19T23:19:24.616323+00:00"
+    },
+    "good2": {
+      "width": 880,
+      "height": 900,
+      "scroll_y": 570,
+      "sha256": "61303fb71f43d9cc1d9468b50555e9536f4602b9ca538c1c47d2cc842f3d8cbe",
+      "utc": "2026-12-19T23:19:57.396950+00:00"
+    },
+    "ok_box": [
+      673,
+      384,
+      245,
+      24
+    ],
+    "ok": {
+      "width": 940,
+      "height": 900,
+      "scroll_y": 570,
+      "sha256": "c6354bea6d4a74b7d956d234c69e10e8e90507e641825896061a94c04c4eab13",
+      "utc": "2026-12-19T23:20:12.081149+00:00"
+    }
+  },
+  {
+    "id": "fn_news",
+    "kind": "clip",
+    "note": "В меню исчезает «я» в конце слова «Происшествия».",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "browser": "159.0.8154.108",
+    "url": "https://47news.ru/",
+    "selector": "body>div:nth-child(5)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>ul:nth-child(1)>li:nth-child(3)>a:nth-child(1)",
+    "box": [
+      460,
+      266,
+      105,
+      13
+    ],
+    "bad": {
+      "width": 565,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "6e93d3d301f12db6afdebf7c271e51de55d1c975262adfda93b17cfb92c835c2",
+      "utc": "2026-12-19T23:20:00.450450+00:00"
+    },
+    "repeat_box": [
+      460,
+      266,
+      105,
+      13
+    ],
+    "bad2": {
+      "width": 565,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "8c0b5beeeec785f3518d471cbc40e4e2cb8e0feb4a32cb7cc9180ff16561e4c5",
+      "utc": "2026-12-19T23:20:29.377822+00:00"
+    },
+    "good_box": [
+      460,
+      16,
+      115,
+      13
+    ],
+    "good": {
+      "width": 640,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "7874f6d6ce0d1f909cfcb0cadfed4c71914e4efa574e4ebfb9444cf8da988c10",
+      "utc": "2026-12-19T23:20:16.133181+00:00"
+    },
+    "good2": {
+      "width": 640,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "bf6c7f554762a9994586b5d099708a5be0e0284207d221c791cb209cf9dd05b4",
+      "utc": "2026-12-19T23:20:45.214611+00:00"
+    },
+    "ok_box": [
+      460,
+      266,
+      115,
+      13
+    ],
+    "ok": {
+      "width": 715,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "972d2af000a047dbf8711343f381d22446291c5464f66a12f4a434123f57f55f",
+      "utc": "2026-12-19T23:20:58.741436+00:00"
+    }
+  },
+  {
+    "id": "fn_regional",
+    "kind": "clip",
+    "note": "В начале заголовка карточки обрывается слово «Реконструкция».",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "browser": "159.0.8154.108",
+    "url": "https://primamedia.ru/",
+    "selector": "body>main:nth-child(4)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>div:nth-child(3)>div:nth-child(1)>span:nth-child(2)>a:nth-child(1)",
+    "box": [
+      284,
+      338,
+      91,
+      22
+    ],
+    "bad": {
+      "width": 380,
+      "height": 900,
+      "scroll_y": 1700,
+      "sha256": "a7e126b3af4b1249c384759854e35402a93cf4d170eae86f2dab015f5405c43b",
+      "utc": "2026-12-19T23:20:11.818936+00:00"
+    },
+    "repeat_box": [
+      284,
+      338,
+      91,
+      22
+    ],
+    "bad2": {
+      "width": 380,
+      "height": 900,
+      "scroll_y": 1700,
+      "sha256": "a7e126b3af4b1249c384759854e35402a93cf4d170eae86f2dab015f5405c43b",
+      "utc": "2026-12-19T23:20:43.459904+00:00"
+    },
+    "good_box": [
+      351,
+      361,
+      117,
+      22
+    ],
+    "good": {
+      "width": 480,
+      "height": 900,
+      "scroll_y": 1700,
+      "sha256": "61b389c96e846afc2a8a7556cf90ca1be3fa00707f9d83923421f5ddeb78f3d1",
+      "utc": "2026-12-19T23:20:28.900231+00:00"
+    },
+    "good2": {
+      "width": 480,
+      "height": 900,
+      "scroll_y": 1700,
+      "sha256": "0890d9587915cb07c8ac847162fad357bc89ee00f0a77004d7dc0da3b208d2bb",
+      "utc": "2026-12-19T23:21:00.869068+00:00"
+    },
+    "ok_box": [
+      411,
+      313,
+      117,
+      22
+    ],
+    "ok": {
+      "width": 580,
+      "height": 900,
+      "scroll_y": 1700,
+      "sha256": "b030021f40ed11511a283bea6b639d2b332305e8bde1273ff72c611b348b0eff",
+      "utc": "2026-12-19T23:21:15.781417+00:00"
+    }
+  },
+  {
+    "id": "fn_announce",
+    "kind": "clip",
+    "note": "У кнопки «Подать объявление» скрыта часть последней «е».",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "browser": "159.0.8154.108",
+    "url": "https://mosaica.ru/",
+    "selector": "body>div:nth-child(1)>div:nth-child(2)>header:nth-child(2)>nav:nth-child(1)>div:nth-child(1)>div:nth-child(4)>a:nth-child(3)",
+    "box": [
+      641,
+      59,
+      127,
+      17
+    ],
+    "bad": {
+      "width": 768,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "421072b7bf27b5679f8c35390b3dec74b874f529ba86396e10722e5efc753528",
+      "utc": "2026-12-19T23:19:50.107298+00:00"
+    },
+    "repeat_box": [
+      641,
+      59,
+      127,
+      17
+    ],
+    "bad2": {
+      "width": 768,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "421072b7bf27b5679f8c35390b3dec74b874f529ba86396e10722e5efc753528",
+      "utc": "2026-12-19T23:19:57.142700+00:00"
+    },
+    "good_box": [
+      651,
+      59,
+      132,
+      17
+    ],
+    "good": {
+      "width": 818,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "c67a23a8e79d6d9a1b52803904a41b02679a3fcd140cb53a6f87ef2d7bbc76c6",
+      "utc": "2026-12-19T23:19:54.314987+00:00"
+    },
+    "good2": {
+      "width": 818,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "c67a23a8e79d6d9a1b52803904a41b02679a3fcd140cb53a6f87ef2d7bbc76c6",
+      "utc": "2026-12-19T23:20:01.315679+00:00"
+    },
+    "ok_box": [
+      685,
+      59,
+      132,
+      17
+    ],
+    "ok": {
+      "width": 868,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "c87209c41f7feb4e6135725282f0141ad4bb56af754817a0e9988af3df58b58b",
+      "utc": "2026-12-19T23:20:04.143151+00:00"
+    }
+  },
+  {
+    "id": "fn_olymp",
+    "kind": "clip",
+    "note": "Справа в шапке обрезано название города «Москва».",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "browser": "159.0.8154.108",
+    "url": "https://olimpiada.ru/activity/175",
+    "selector": "body>div:nth-child(6)>div:nth-child(2)>div:nth-child(2)>div:nth-child(1)>div:nth-child(6)>span:nth-child(1)",
+    "box": [
+      777,
+      15,
+      43,
+      21
+    ],
+    "bad": {
+      "width": 820,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "f4f55ee36bb2ea4792f00b35425e41701f4a0767027e8609b92ac1ebd4071f4e",
+      "utc": "2026-12-19T23:20:05.704986+00:00"
+    },
+    "repeat_box": [
+      777,
+      15,
+      43,
+      21
+    ],
+    "bad2": {
+      "width": 820,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "f4f55ee36bb2ea4792f00b35425e41701f4a0767027e8609b92ac1ebd4071f4e",
+      "utc": "2026-12-19T23:20:37.186164+00:00"
+    },
+    "good_box": [
+      777,
+      15,
+      59,
+      21
+    ],
+    "good": {
+      "width": 870,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "e18320ded9fb0952404ff1a53205c7adf185df2d4f8c60188a45da01311504bf",
+      "utc": "2026-12-19T23:20:22.791452+00:00"
+    },
+    "good2": {
+      "width": 870,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "b4c9e1156a1d328665c7f1dbd3b51b4920d9b927c78e3bdc38ef68d618e2198d",
+      "utc": "2026-12-19T23:20:53.236010+00:00"
+    },
+    "ok_box": [
+      777,
+      15,
+      59,
+      21
+    ],
+    "ok": {
+      "width": 920,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "f5422fa63c173b5bf1413d85356d22d2aaf3107034ce35d2aa297528372c0f16",
+      "utc": "2026-12-19T23:21:07.398725+00:00"
+    }
+  },
+  {
+    "id": "fn_dental",
+    "kind": "clip",
+    "note": "В заголовке исчезает последняя «Е» в слове «СТОМАТОЛОГИЧЕСКИЕ». Блок заканчивается внутри окна.",
+    "locale": "ru-RU",
+    "dpr": 1,
+    "browser": "159.0.8154.108",
+    "url": "https://nstomatolog.ru/price/",
+    "selector": "body>div:nth-child(2)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)>h1:nth-child(2)",
+    "box": [
+      25,
+      140,
+      288,
+      29
+    ],
+    "bad": {
+      "width": 323,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "a9f2493f7a3f9063e6b480bec9482023747a73fc9d5bf090df04bb781564ad11",
+      "utc": "2026-12-19T23:20:20.081120+00:00"
+    },
+    "repeat_box": [
+      25,
+      140,
+      288,
+      29
+    ],
+    "bad2": {
+      "width": 323,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "a9f2493f7a3f9063e6b480bec9482023747a73fc9d5bf090df04bb781564ad11",
+      "utc": "2026-12-19T23:20:28.456078+00:00"
+    },
+    "good_box": [
+      25,
+      140,
+      304,
+      29
+    ],
+    "good": {
+      "width": 365,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "cff2a7d40919673ebdda90bbb8db03c4b9f7dcf9e5aa746711981df885fa29fa",
+      "utc": "2026-12-19T23:20:25.160722+00:00"
+    },
+    "good2": {
+      "width": 365,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "cff2a7d40919673ebdda90bbb8db03c4b9f7dcf9e5aa746711981df885fa29fa",
+      "utc": "2026-12-19T23:20:33.575779+00:00"
+    },
+    "ok_box": [
+      25,
+      140,
+      304,
+      29
+    ],
+    "ok": {
+      "width": 407,
+      "height": 900,
+      "scroll_y": 0,
+      "sha256": "f3b3c78a357fbfc2ccd2568939b2135baff1f0abd06e6fc629ffd060d00633fa",
+      "utc": "2026-12-19T23:20:36.093683+00:00"
+    }
+  }
+]

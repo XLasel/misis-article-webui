@@ -1,0 +1,345 @@
+{
+  "started": "2026-12-19T20:51:41+00:00",
+  "code": {
+    "commit": "ac1b2a86337ca1769f770ced59941c367a1497ef",
+    "dirty": false,
+    "branch": "exp/local-pair"
+  },
+  "environment": {
+    "python": "3.12.15",
+    "platform": "macOS-26.7.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "cuda_available": false,
+    "mps_available": true,
+    "ultralytics": "8.4.207",
+    "albumentations": null,
+    "cpu": "Apple M5",
+    "numpy": "2.5.4",
+    "pillow": "13.0.0",
+    "opencv": "5.0.0",
+    "freetype": "2.14.3",
+    "threads": 3
+  },
+  "settings": {
+    "train": 25600,
+    "val": 2048,
+    "train_seed": 15231,
+    "val_seed": 94183,
+    "model_seed": 269,
+    "epochs": 12,
+    "batch": 64,
+    "peak_lr": 0.003,
+    "loss_weight": 6.0,
+    "weight_decay": 0.01,
+    "optimizer": "AdamW",
+    "schedule": "one-cycle cosine",
+    "from_scratch": true,
+    "size": [
+      96,
+      64
+    ],
+    "channels": [
+      "clip",
+      "overlap"
+    ]
+  },
+  "model": "37d1b55f9610fb4ed663fab0dbdadd0be1c38056683b1dd781650d0da4651176",
+  "training": "4b53bbc4c86c650033edeb63ec63e00baa0431a0a28593fb8ad1e1889cb4f059",
+  "device": "mps",
+  "history": [
+    {
+      "epoch": 1,
+      "elapsed_s": 64.87,
+      "train_loss": 0.3496133089065552,
+      "validation": {
+        "clip": {
+          "cutoff": 0.61,
+          "positive": 768,
+          "correct": 496,
+          "alerts": 817,
+          "false_on_negative": 255,
+          "f1": 0.6258675078864353
+        },
+        "overlap": {
+          "cutoff": 0.61,
+          "positive": 512,
+          "correct": 311,
+          "alerts": 513,
+          "false_on_negative": 163,
+          "f1": 0.6068292682926829
+        },
+        "mean_f1": 0.616348388089559
+      }
+    },
+    {
+      "epoch": 2,
+      "elapsed_s": 83.56,
+      "train_loss": 0.11246098577976227,
+      "validation": {
+        "clip": {
+          "cutoff": 0.88,
+          "positive": 768,
+          "correct": 549,
+          "alerts": 680,
+          "false_on_negative": 120,
+          "f1": 0.7582872928176796
+        },
+        "overlap": {
+          "cutoff": 0.92,
+          "positive": 512,
+          "correct": 383,
+          "alerts": 535,
+          "false_on_negative": 117,
+          "f1": 0.731614135625597
+        },
+        "mean_f1": 0.7449507142216383
+      }
+    },
+    {
+      "epoch": 3,
+      "elapsed_s": 91.1,
+      "train_loss": 0.08876807987689972,
+      "validation": {
+        "clip": {
+          "cutoff": 0.85,
+          "positive": 768,
+          "correct": 601,
+          "alerts": 748,
+          "false_on_negative": 130,
+          "f1": 0.7928759894459103
+        },
+        "overlap": {
+          "cutoff": 0.85,
+          "positive": 512,
+          "correct": 407,
+          "alerts": 528,
+          "false_on_negative": 99,
+          "f1": 0.7826923076923077
+        },
+        "mean_f1": 0.787784148569109
+      }
+    },
+    {
+      "epoch": 4,
+      "elapsed_s": 98.52,
+      "train_loss": 0.07737051695585251,
+      "validation": {
+        "clip": {
+          "cutoff": 0.9,
+          "positive": 768,
+          "correct": 605,
+          "alerts": 737,
+          "false_on_negative": 115,
+          "f1": 0.8039867109634552
+        },
+        "overlap": {
+          "cutoff": 0.93,
+          "positive": 512,
+          "correct": 413,
+          "alerts": 485,
+          "false_on_negative": 58,
+          "f1": 0.8284854563691073
+        },
+        "mean_f1": 0.8162360836662812
+      }
+    },
+    {
+      "epoch": 5,
+      "elapsed_s": 106.42,
+      "train_loss": 0.06905460357666016,
+      "validation": {
+        "clip": {
+          "cutoff": 0.93,
+          "positive": 768,
+          "correct": 601,
+          "alerts": 699,
+          "false_on_negative": 92,
+          "f1": 0.8193592365371506
+        },
+        "overlap": {
+          "cutoff": 0.97,
+          "positive": 512,
+          "correct": 403,
+          "alerts": 445,
+          "false_on_negative": 39,
+          "f1": 0.8422152560083594
+        },
+        "mean_f1": 0.830787246272755
+      }
+    },
+    {
+      "epoch": 6,
+      "elapsed_s": 113.89,
+      "train_loss": 0.06401893496513367,
+      "validation": {
+        "clip": {
+          "cutoff": 0.9,
+          "positive": 768,
+          "correct": 622,
+          "alerts": 746,
+          "false_on_negative": 108,
+          "f1": 0.821664464993395
+        },
+        "overlap": {
+          "cutoff": 0.93,
+          "positive": 512,
+          "correct": 437,
+          "alerts": 507,
+          "false_on_negative": 65,
+          "f1": 0.8577036310107949
+        },
+        "mean_f1": 0.839684048002095
+      }
+    },
+    {
+      "epoch": 7,
+      "elapsed_s": 121.68,
+      "train_loss": 0.05876009538769722,
+      "validation": {
+        "clip": {
+          "cutoff": 0.85,
+          "positive": 768,
+          "correct": 615,
+          "alerts": 745,
+          "false_on_negative": 112,
+          "f1": 0.8129543952412426
+        },
+        "overlap": {
+          "cutoff": 0.98,
+          "positive": 512,
+          "correct": 418,
+          "alerts": 492,
+          "false_on_negative": 70,
+          "f1": 0.8326693227091634
+        },
+        "mean_f1": 0.8228118589752029
+      }
+    },
+    {
+      "epoch": 8,
+      "elapsed_s": 129.11,
+      "train_loss": 0.05401260405778885,
+      "validation": {
+        "clip": {
+          "cutoff": 0.85,
+          "positive": 768,
+          "correct": 635,
+          "alerts": 746,
+          "false_on_negative": 94,
+          "f1": 0.8388375165125496
+        },
+        "overlap": {
+          "cutoff": 0.92,
+          "positive": 512,
+          "correct": 449,
+          "alerts": 501,
+          "false_on_negative": 45,
+          "f1": 0.8864758144126358
+        },
+        "mean_f1": 0.8626566654625927
+      }
+    },
+    {
+      "epoch": 9,
+      "elapsed_s": 136.52,
+      "train_loss": 0.04971575364470482,
+      "validation": {
+        "clip": {
+          "cutoff": 0.88,
+          "positive": 768,
+          "correct": 641,
+          "alerts": 769,
+          "false_on_negative": 111,
+          "f1": 0.8340923877683799
+        },
+        "overlap": {
+          "cutoff": 0.99,
+          "positive": 512,
+          "correct": 418,
+          "alerts": 437,
+          "false_on_negative": 16,
+          "f1": 0.880927291886196
+        },
+        "mean_f1": 0.857509839827288
+      }
+    },
+    {
+      "epoch": 10,
+      "elapsed_s": 144.71,
+      "train_loss": 0.04633964225649834,
+      "validation": {
+        "clip": {
+          "cutoff": 0.87,
+          "positive": 768,
+          "correct": 657,
+          "alerts": 774,
+          "false_on_negative": 106,
+          "f1": 0.8521400778210116
+        },
+        "overlap": {
+          "cutoff": 0.97,
+          "positive": 512,
+          "correct": 451,
+          "alerts": 482,
+          "false_on_negative": 31,
+          "f1": 0.9074446680080482
+        },
+        "mean_f1": 0.8797923729145299
+      }
+    },
+    {
+      "epoch": 11,
+      "elapsed_s": 152.53,
+      "train_loss": 0.044071584939956665,
+      "validation": {
+        "clip": {
+          "cutoff": 0.91,
+          "positive": 768,
+          "correct": 655,
+          "alerts": 755,
+          "false_on_negative": 89,
+          "f1": 0.8601444517399869
+        },
+        "overlap": {
+          "cutoff": 0.96,
+          "positive": 512,
+          "correct": 460,
+          "alerts": 510,
+          "false_on_negative": 44,
+          "f1": 0.9001956947162426
+        },
+        "mean_f1": 0.8801700732281148
+      }
+    },
+    {
+      "epoch": 12,
+      "elapsed_s": 160.18,
+      "train_loss": 0.04272283613681793,
+      "validation": {
+        "clip": {
+          "cutoff": 0.91,
+          "positive": 768,
+          "correct": 655,
+          "alerts": 758,
+          "false_on_negative": 91,
+          "f1": 0.8584534731323722
+        },
+        "overlap": {
+          "cutoff": 0.97,
+          "positive": 512,
+          "correct": 460,
+          "alerts": 507,
+          "false_on_negative": 43,
+          "f1": 0.9028459273797841
+        },
+        "mean_f1": 0.8806497002560781
+      }
+    }
+  ],
+  "manifest_sha256": "e03afa2663f55e5b618947c576e008ab8c4b4f22eda40496678eaf0ae6ad8f8e",
+  "parameters": 61026,
+  "selected": 12,
+  "checkpoint_sha256": "2dbac9f9bfb4a8882a15178cd00796dc65c69dac75bf8e0db85bba3d2e7cfe32",
+  "finished": "2026-12-19T20:54:21+00:00"
+}

@@ -1,0 +1,742 @@
+{
+  "development": {
+    "edge": {
+      "n": 16,
+      "alerts": {
+        "before": 9,
+        "after": 9,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 22,
+        "after": 22,
+        "gained": [],
+        "lost": []
+      },
+      "first_1": {
+        "before": 11,
+        "after": 12,
+        "gained": [
+          "rg062"
+        ],
+        "lost": []
+      },
+      "first_3": {
+        "before": 15,
+        "after": 16,
+        "gained": [
+          "rg042"
+        ],
+        "lost": []
+      },
+      "repeat_1": {
+        "before": 11,
+        "after": 12,
+        "gained": [
+          "rg062"
+        ],
+        "lost": []
+      },
+      "repeat_3": {
+        "before": 15,
+        "after": 16,
+        "gained": [
+          "rg042"
+        ],
+        "lost": []
+      },
+      "same": {
+        "before": 1,
+        "after": 1,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "flow": {
+      "n": 24,
+      "alerts": {
+        "before": 2,
+        "after": 2,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 2,
+        "after": 2,
+        "gained": [],
+        "lost": []
+      },
+      "either": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "freshnat": {
+      "n": 12,
+      "alerts": {
+        "before": 7,
+        "after": 7,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 14,
+        "after": 14,
+        "gained": [],
+        "lost": []
+      },
+      "first_1": {
+        "before": 7,
+        "after": 7,
+        "gained": [],
+        "lost": []
+      },
+      "first_3": {
+        "before": 7,
+        "after": 7,
+        "gained": [],
+        "lost": []
+      },
+      "repeat_1": {
+        "before": 7,
+        "after": 7,
+        "gained": [],
+        "lost": []
+      },
+      "repeat_3": {
+        "before": 7,
+        "after": 7,
+        "gained": [],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "box-rank": {
+      "n": 16,
+      "alerts": {
+        "before": 6,
+        "after": 6,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 9,
+        "after": 9,
+        "gained": [],
+        "lost": []
+      },
+      "first_1": {
+        "before": 9,
+        "after": 9,
+        "gained": [],
+        "lost": []
+      },
+      "first_3": {
+        "before": 10,
+        "after": 10,
+        "gained": [],
+        "lost": []
+      },
+      "repeat_1": {
+        "before": 9,
+        "after": 9,
+        "gained": [],
+        "lost": []
+      },
+      "repeat_3": {
+        "before": 10,
+        "after": 10,
+        "gained": [],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "text-overlap": {
+      "n": 9,
+      "alerts": {
+        "before": 1,
+        "after": 1,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 1,
+        "after": 1,
+        "gained": [],
+        "lost": []
+      },
+      "first_1": {
+        "before": 7,
+        "after": 7,
+        "gained": [],
+        "lost": []
+      },
+      "first_3": {
+        "before": 7,
+        "after": 7,
+        "gained": [],
+        "lost": []
+      },
+      "repeat_1": {
+        "before": 7,
+        "after": 7,
+        "gained": [],
+        "lost": []
+      },
+      "repeat_3": {
+        "before": 7,
+        "after": 7,
+        "gained": [],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "extra": {
+      "n": 26,
+      "alerts": {
+        "before": 2,
+        "after": 2,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 2,
+        "after": 2,
+        "gained": [],
+        "lost": []
+      },
+      "either": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "visible": {
+      "n": 24,
+      "alerts": {
+        "before": 15,
+        "after": 15,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 41,
+        "after": 41,
+        "gained": [],
+        "lost": []
+      },
+      "first_1": {
+        "before": 12,
+        "after": 19,
+        "gained": [
+          "a2",
+          "a28",
+          "a72",
+          "b166",
+          "e376",
+          "j1148",
+          "j1151"
+        ],
+        "lost": []
+      },
+      "first_3": {
+        "before": 20,
+        "after": 24,
+        "gained": [
+          "b88",
+          "b166",
+          "e376",
+          "j1148"
+        ],
+        "lost": []
+      },
+      "repeat_1": {
+        "before": 12,
+        "after": 19,
+        "gained": [
+          "a2",
+          "a28",
+          "a72",
+          "b166",
+          "e376",
+          "j1148",
+          "j1151"
+        ],
+        "lost": []
+      },
+      "repeat_3": {
+        "before": 20,
+        "after": 24,
+        "gained": [
+          "b88",
+          "b166",
+          "e376",
+          "j1148"
+        ],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "visible_readable": {
+      "n": 19,
+      "alerts": {
+        "before": 13,
+        "after": 13,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 36,
+        "after": 36,
+        "gained": [],
+        "lost": []
+      },
+      "first_1": {
+        "before": 10,
+        "after": 14,
+        "gained": [
+          "a2",
+          "a28",
+          "a72",
+          "j1151"
+        ],
+        "lost": []
+      },
+      "first_3": {
+        "before": 18,
+        "after": 19,
+        "gained": [
+          "b88"
+        ],
+        "lost": []
+      },
+      "repeat_1": {
+        "before": 10,
+        "after": 14,
+        "gained": [
+          "a2",
+          "a28",
+          "a72",
+          "j1151"
+        ],
+        "lost": []
+      },
+      "repeat_3": {
+        "before": 18,
+        "after": 19,
+        "gained": [
+          "b88"
+        ],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "visible_hidden": {
+      "n": 5,
+      "alerts": {
+        "before": 2,
+        "after": 2,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 5,
+        "after": 5,
+        "gained": [],
+        "lost": []
+      },
+      "first_1": {
+        "before": 2,
+        "after": 5,
+        "gained": [
+          "b166",
+          "e376",
+          "j1148"
+        ],
+        "lost": []
+      },
+      "first_3": {
+        "before": 2,
+        "after": 5,
+        "gained": [
+          "b166",
+          "e376",
+          "j1148"
+        ],
+        "lost": []
+      },
+      "repeat_1": {
+        "before": 2,
+        "after": 5,
+        "gained": [
+          "b166",
+          "e376",
+          "j1148"
+        ],
+        "lost": []
+      },
+      "repeat_3": {
+        "before": 2,
+        "after": 5,
+        "gained": [
+          "b166",
+          "e376",
+          "j1148"
+        ],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    }
+  },
+  "new": {
+    "natural": {
+      "n": 16,
+      "alerts": {
+        "before": 16,
+        "after": 16,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 46,
+        "after": 46,
+        "gained": [],
+        "lost": []
+      },
+      "first_1": {
+        "before": 4,
+        "after": 5,
+        "gained": [
+          "c882"
+        ],
+        "lost": []
+      },
+      "first_3": {
+        "before": 8,
+        "after": 9,
+        "gained": [
+          "c882"
+        ],
+        "lost": []
+      },
+      "repeat_1": {
+        "before": 4,
+        "after": 5,
+        "gained": [
+          "c882"
+        ],
+        "lost": []
+      },
+      "repeat_3": {
+        "before": 8,
+        "after": 9,
+        "gained": [
+          "c882"
+        ],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "letter": {
+      "n": 6,
+      "alerts": {
+        "before": 6,
+        "after": 6,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 16,
+        "after": 16,
+        "gained": [],
+        "lost": []
+      },
+      "first_1": {
+        "before": 3,
+        "after": 3,
+        "gained": [],
+        "lost": []
+      },
+      "first_3": {
+        "before": 4,
+        "after": 4,
+        "gained": [],
+        "lost": []
+      },
+      "repeat_1": {
+        "before": 3,
+        "after": 3,
+        "gained": [],
+        "lost": []
+      },
+      "repeat_3": {
+        "before": 4,
+        "after": 4,
+        "gained": [],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "readable": {
+      "n": 14,
+      "alerts": {
+        "before": 14,
+        "after": 14,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 42,
+        "after": 42,
+        "gained": [],
+        "lost": []
+      },
+      "first_1": {
+        "before": 3,
+        "after": 4,
+        "gained": [
+          "c882"
+        ],
+        "lost": []
+      },
+      "first_3": {
+        "before": 7,
+        "after": 8,
+        "gained": [
+          "c882"
+        ],
+        "lost": []
+      },
+      "repeat_1": {
+        "before": 3,
+        "after": 4,
+        "gained": [
+          "c882"
+        ],
+        "lost": []
+      },
+      "repeat_3": {
+        "before": 7,
+        "after": 8,
+        "gained": [
+          "c882"
+        ],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "word": {
+      "n": 10,
+      "alerts": {
+        "before": 10,
+        "after": 10,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 30,
+        "after": 30,
+        "gained": [],
+        "lost": []
+      },
+      "first_1": {
+        "before": 1,
+        "after": 2,
+        "gained": [
+          "c882"
+        ],
+        "lost": []
+      },
+      "first_3": {
+        "before": 4,
+        "after": 5,
+        "gained": [
+          "c882"
+        ],
+        "lost": []
+      },
+      "repeat_1": {
+        "before": 1,
+        "after": 2,
+        "gained": [
+          "c882"
+        ],
+        "lost": []
+      },
+      "repeat_3": {
+        "before": 4,
+        "after": 5,
+        "gained": [
+          "c882"
+        ],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "hidden": {
+      "n": 2,
+      "alerts": {
+        "before": 2,
+        "after": 2,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 4,
+        "after": 4,
+        "gained": [],
+        "lost": []
+      },
+      "first_1": {
+        "before": 1,
+        "after": 1,
+        "gained": [],
+        "lost": []
+      },
+      "first_3": {
+        "before": 1,
+        "after": 1,
+        "gained": [],
+        "lost": []
+      },
+      "repeat_1": {
+        "before": 1,
+        "after": 1,
+        "gained": [],
+        "lost": []
+      },
+      "repeat_3": {
+        "before": 1,
+        "after": 1,
+        "gained": [],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "crops": {
+      "n": 16,
+      "alerts": {
+        "before": 11,
+        "after": 11,
+        "gained": [],
+        "lost": []
+      },
+      "boxes": {
+        "before": 27,
+        "after": 27,
+        "gained": [],
+        "lost": []
+      },
+      "letter_1": {
+        "before": 6,
+        "after": 10,
+        "gained": [
+          "s7",
+          "s85",
+          "s133",
+          "s446"
+        ],
+        "lost": []
+      },
+      "letter_3": {
+        "before": 11,
+        "after": 12,
+        "gained": [
+          "s151"
+        ],
+        "lost": []
+      },
+      "same": {
+        "before": 0,
+        "after": 0,
+        "gained": [],
+        "lost": []
+      },
+      "word_1": {
+        "before": 2,
+        "after": 2,
+        "gained": [],
+        "lost": []
+      },
+      "word_3": {
+        "before": 5,
+        "after": 6,
+        "gained": [
+          "s85"
+        ],
+        "lost": []
+      }
+    }
+  }
+}

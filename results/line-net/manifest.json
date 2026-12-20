@@ -1,0 +1,38 @@
+{
+  "generator": "eafbb827a499e31f458d64f5cbef743bf1b3da0eaba6fd25778e64dbb5c11a4f",
+  "data": {
+    "train": {
+      "n": 25600,
+      "seed": 15231,
+      "holdout": false,
+      "rgb_valid_sha256": "17a4ca6089a69e92ec60e39dd6e4c6108b98a03ba427a29d6982881d10680017",
+      "masks_sha256": "0128c387434f8bf1fc535db85a1b22d3d939064680d94f9e39b83d49e486858e"
+    },
+    "val": {
+      "n": 2048,
+      "seed": 94183,
+      "holdout": true,
+      "rgb_valid_sha256": "4b755e35c2413baf68ad656948077c907ace205b39045155298365afd71b0216",
+      "masks_sha256": "ce0973294b29f96d571aa46c83c74e89b30cbf8cab64b3922e6faa09151c529f"
+    }
+  },
+  "fonts": {
+    "Arial": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9",
+    "Arial Bold": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0",
+    "Tahoma": "359413e76969fc8a03e0acf91b355a98bb13c42472614e54bff5c8e4f4817fbb",
+    "Tahoma Bold": "fc1863ab504b9c160abaa12b92296363db72f5b759311982510a85fe2aa9ff4f",
+    "Arial Narrow": "9e1d881c4e43b51868f5e235ea5a12c838e23cc8df6277df1a3c94e158999826",
+    "Arial Black": "7d7db3ad96a31373c1437c6ab14266f6605495544c8e663558b047521174c42e",
+    "Trebuchet MS": "ff1d49fde63aabd7f4fc7cd0a80ac7cdb1b9540058988fcbb64d7c23639a7386",
+    "Trebuchet MS Bold": "c7df0daa11665420461614fc22682c687852b2e1cf5c6ff9188096f5d2a8d0b2",
+    "Times New Roman": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3",
+    "Times New Roman Bold": "50f5b1f27b7d34621090e437e8b1dd4510a22d2823fc876b3286bed327b64bbb",
+    "Verdana": "0da8c12f3e15d95585434d2cf294b3113a3e3fc84bf9ba9d64f2ef834ef4bd98",
+    "Verdana Bold": "480f66b66430bdfa6e9a2199e4bf8f79d915221e60d58e7a32b4ff50645de2e0",
+    "Georgia": "4f54eb299fccea7f103edeb0d92437359bfd4441811d53222b82b335369f6218",
+    "Courier New": "c886ca3172d8ce9189976992d145ec090500a4ff516ecb9d4df56b1a78336247",
+    "Arial Narrow Bold": "fcf34b330033e26c06e9bd466bea5a3e4b2f39272972275369beb7d8b257ed57",
+    "Georgia Bold": "1cfa9abd55be746c798c22ef4eba88fce82257934897404be2dae53ed0a4142a",
+    "Courier New Bold": "500df4e46b554ae7d646e8727952fd8c7e60e94423481f6b82325cfddba2ee6a"
+  }
+}

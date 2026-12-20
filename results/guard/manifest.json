@@ -1,0 +1,1986 @@
+[
+  {
+    "id": "rg015",
+    "kind": "edge",
+    "url": "https://color-express.ru/pechat-chertezhej-vseh-formatov-spb/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 503,
+      "height": 900,
+      "utc": "2026-12-19T23:40:05.926780+00:00",
+      "sha256": "849943637a69dce3aea9cc8dc5343d5478de33e31e6a6f56a96003f6029f57ca",
+      "scroll_y": 640,
+      "geometry": "7ba527c97df12479ce73977d4126fb31e56e82fc840ae4f83710d744bae09463"
+    },
+    "good": {
+      "width": 463,
+      "height": 900,
+      "utc": "2026-12-19T23:40:09.664586+00:00",
+      "sha256": "8442769c8cd3ce330380d89287910db0f891323379c1d863074e8e93d6dbda7d",
+      "scroll_y": 640,
+      "geometry": "567280d80ecd1b620d1a5ed72ab2448c1eccb4a5b09a46450b7f496f6bd40b21"
+    },
+    "bad": {
+      "width": 423,
+      "height": 900,
+      "utc": "2026-12-19T23:40:14.123065+00:00",
+      "sha256": "4d40f5490aaa1b398e3614372526b252fd42eb8ac5473b1f09f0c83124a46b81",
+      "scroll_y": 640,
+      "geometry": "bba219947be48605a2758e8fa09f953835ac62db267b907389b63f39a09c6c17"
+    },
+    "good2": {
+      "width": 463,
+      "height": 900,
+      "utc": "2026-12-19T23:40:26.531133+00:00",
+      "sha256": "8442769c8cd3ce330380d89287910db0f891323379c1d863074e8e93d6dbda7d",
+      "scroll_y": 640,
+      "geometry": "b5c90eb0e4552b7cc586f611fc81671f4bc96faf3f39eba164b0210b3960e673"
+    },
+    "bad2": {
+      "width": 423,
+      "height": 900,
+      "utc": "2026-12-19T23:40:19.911105+00:00",
+      "sha256": "4d40f5490aaa1b398e3614372526b252fd42eb8ac5473b1f09f0c83124a46b81",
+      "scroll_y": 640,
+      "geometry": "c80bb550c565678b32f149a976147966b2438e623cf1f277dbcc42077bd53345"
+    },
+    "ok_box": [
+      383,
+      294,
+      52,
+      16
+    ],
+    "good_box": [
+      383,
+      294,
+      52,
+      16
+    ],
+    "box": [
+      383,
+      354,
+      40,
+      16
+    ]
+  },
+  {
+    "id": "rg017",
+    "kind": "edge",
+    "url": "https://krovelmarket.ru/services/krovelnye-raboty/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 1135,
+      "height": 900,
+      "utc": "2026-12-19T23:41:07.614658+00:00",
+      "sha256": "81ff6d9c9f9911268a0a0e368c6c5e2b1bb37f082c7afaaed43fc0f9ab0eaee5",
+      "scroll_y": 0,
+      "geometry": "9980e3517d75d917f15e363be8b81036b9bac1ce39a16187436e0512eee0c672"
+    },
+    "good": {
+      "width": 1095,
+      "height": 900,
+      "utc": "2026-12-19T23:41:24.656911+00:00",
+      "sha256": "b17a8bbe50040a60abf93f2351ad3843ab183dea620d3a8a00c22249f8f9f09b",
+      "scroll_y": 0,
+      "geometry": "ccaca7becb8aacf5347f27c5c562f9306068e099a9bc745dbae209761fade907"
+    },
+    "bad": {
+      "width": 1055,
+      "height": 900,
+      "utc": "2026-12-19T23:41:39.421187+00:00",
+      "sha256": "7339f1821c9f4e8f6a3752acc2e30474c3ff59727f5d0773576f83d32dcec5f8",
+      "scroll_y": 0,
+      "geometry": "12f765ef1fcfa25f99b323db381a421d949ce5e492555125fe96d7ed4161ada5"
+    },
+    "good2": {
+      "width": 1095,
+      "height": 900,
+      "utc": "2026-12-19T23:42:08.425323+00:00",
+      "sha256": "b17a8bbe50040a60abf93f2351ad3843ab183dea620d3a8a00c22249f8f9f09b",
+      "scroll_y": 0,
+      "geometry": "c152de9815e52b96422a296dbc34ac74ddd86f307ac5443c27c80b7160d16e4e"
+    },
+    "bad2": {
+      "width": 1055,
+      "height": 900,
+      "utc": "2026-12-19T23:41:54.288183+00:00",
+      "sha256": "7339f1821c9f4e8f6a3752acc2e30474c3ff59727f5d0773576f83d32dcec5f8",
+      "scroll_y": 0,
+      "geometry": "5a5b1295829cadde50dbdccf402dedda53e42372e725fb578ddc5bedf84702be"
+    },
+    "ok_box": [
+      915,
+      282,
+      152,
+      23
+    ],
+    "good_box": [
+      915,
+      282,
+      152,
+      23
+    ],
+    "box": [
+      915,
+      282,
+      140,
+      23
+    ]
+  },
+  {
+    "id": "rg021",
+    "kind": "edge",
+    "url": "https://noviedoma24.ru/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 460,
+      "height": 900,
+      "utc": "2026-12-19T23:41:09.070508+00:00",
+      "sha256": "93c8a31fb069397e08131117fdac04b0a53cf6ea7861dbe0e5869e96f0652ecb",
+      "scroll_y": 0,
+      "geometry": "4248edda041b88e9f3df929b41947b9a9365e79e7538efcb971792c7c9d5bef0"
+    },
+    "good": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:41:27.792433+00:00",
+      "sha256": "e6e9ccd0337e3606bd67f74fb390227bca9cc2d76fc31b683cac5c830a572e7d",
+      "scroll_y": 0,
+      "geometry": "a37a2812727daacc263f7776558aca14bc92a57d5ba1f27fa75e30b11f1c20d4"
+    },
+    "bad": {
+      "width": 380,
+      "height": 900,
+      "utc": "2026-12-19T23:41:43.976859+00:00",
+      "sha256": "d547aa7680b695fbf1f7a91142a8c58d5c195b78c2aa9f90504e2615f15a9844",
+      "scroll_y": 0,
+      "geometry": "2d3c0445d125b1d2ed7fec9916da97e985303abde327f77d54a5c6cc89b898da"
+    },
+    "good2": {
+      "width": 420,
+      "height": 900,
+      "utc": "2026-12-19T23:42:16.304125+00:00",
+      "sha256": "053e908c25382513a68b1c83a5927d51cb4cde0f144b798520f4a498ccbab250",
+      "scroll_y": 0,
+      "geometry": "42db66b66f6e2bf5cf99d93a1b63f84ac389e0b5c4948069487414892709f635"
+    },
+    "bad2": {
+      "width": 380,
+      "height": 900,
+      "utc": "2026-12-19T23:42:00.839664+00:00",
+      "sha256": "bd7ff18ec847d07dfc05ed02495eaa26cb4c3ae60863e476f2bc16d303dd5be0",
+      "scroll_y": 0,
+      "geometry": "afb6f9c35d4f598d0ddc709d6cd14c31abb9874c9408c21d03dc2d50c6866c1e"
+    },
+    "ok_box": [
+      343,
+      14,
+      49,
+      15
+    ],
+    "good_box": [
+      343,
+      14,
+      49,
+      15
+    ],
+    "box": [
+      343,
+      14,
+      37,
+      15
+    ]
+  },
+  {
+    "id": "rg042",
+    "kind": "edge",
+    "url": "https://www.mdoz.ru/%D0%BF%D1%80%D0%B0%D0%B9%D1%81-%D0%BB%D0%B8%D1%81%D1%82/%D0%BF%D0%B8%D0%BB%D0%BE%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 780,
+      "height": 900,
+      "utc": "2026-12-19T23:41:10.961664+00:00",
+      "sha256": "11c038dac34e6e7f8abdcdd749d7b37081ab75f0598b9317c3c8126311b8c38c",
+      "scroll_y": 0,
+      "geometry": "a642e4fd8f99f6d3e96eb59c695b71860cd6701a635881e2d6a73fff02ff4767"
+    },
+    "good": {
+      "width": 740,
+      "height": 900,
+      "utc": "2026-12-19T23:41:26.782415+00:00",
+      "sha256": "e3e83e9b5689d86d94bf3653b486f3706a845d72c72abe1221a8461664c3c0b0",
+      "scroll_y": 0,
+      "geometry": "99ebf9731c7b8c85c2c57ebba77054496fe85d7b6c71548523be7b5cbba2022a"
+    },
+    "bad": {
+      "width": 700,
+      "height": 900,
+      "utc": "2026-12-19T23:41:41.657951+00:00",
+      "sha256": "c96445d0d5f81a704d93d46c850ecbc1d1dc8e232525b0c37781bee86764a345",
+      "scroll_y": 0,
+      "geometry": "38e6389a8313233640b550fcbc1562e682516c5c47db168482839f62b45d2149"
+    },
+    "good2": {
+      "width": 740,
+      "height": 900,
+      "utc": "2026-12-19T23:42:16.207925+00:00",
+      "sha256": "2d4b2dde19f6f57c2ef558e30af7531da0077b4a3751567230b8a030a8e3a7cd",
+      "scroll_y": 0,
+      "geometry": "e9a5dc5c4a87cafd21104ab3e49686e050e4c4f2f294d5f9fe5d2b4c2f44ddfb"
+    },
+    "bad2": {
+      "width": 700,
+      "height": 900,
+      "utc": "2026-12-19T23:41:56.656890+00:00",
+      "sha256": "1221fd997d7bd5eb7a328a7b622b71e4d8d03cc9d2cd9acb723a8c1e33d7f9a2",
+      "scroll_y": 0,
+      "geometry": "31e91583b906e5e52b41e33d58a24c5130090fcc1c36074210a1182398601625"
+    },
+    "ok_box": [
+      523,
+      346,
+      189,
+      26
+    ],
+    "good_box": [
+      523,
+      326,
+      189,
+      26
+    ],
+    "box": [
+      523,
+      326,
+      177,
+      26
+    ]
+  },
+  {
+    "id": "rg045",
+    "kind": "edge",
+    "url": "https://www.medovik-nn.ru/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 581,
+      "height": 900,
+      "utc": "2026-12-19T23:40:23.597477+00:00",
+      "sha256": "d7c1f435720a60fe2ee304cc14b6a47885fbbd71d14ceec78124d8235bf03790",
+      "scroll_y": 0,
+      "geometry": "b502c04132ca0a443a2b650dda4f4df9eb8646a73af39bd26578c4ddce590748"
+    },
+    "good": {
+      "width": 541,
+      "height": 900,
+      "utc": "2026-12-19T23:40:32.200290+00:00",
+      "sha256": "1c22338cf17b45c32cca2012713b00707afb54459dd2794d986fa5b8aba45186",
+      "scroll_y": 0,
+      "geometry": "2ed25748b66210ce9f6ef642e1ce8c653dfb7abc681ca6f9220c56514d77348f"
+    },
+    "bad": {
+      "width": 501,
+      "height": 900,
+      "utc": "2026-12-19T23:40:38.237447+00:00",
+      "sha256": "64e5a89ff14df18c280debb5ecacad8c014aecd00728c61dc2b38c6f9be5dcd1",
+      "scroll_y": 0,
+      "geometry": "1e3bbd9f094bcce31809954a9d684db199dbd3189c108052c64e70411d1b015a"
+    },
+    "good2": {
+      "width": 541,
+      "height": 900,
+      "utc": "2026-12-19T23:40:54.193439+00:00",
+      "sha256": "4f656048ca159a9994d93f90a50f95fd325d653daca57a23798437ff90a8bdb1",
+      "scroll_y": 0,
+      "geometry": "e8f41b42d87a005502ab7389f4e5578660f94670c1bd13efb0fec60cea91c9a2"
+    },
+    "bad2": {
+      "width": 501,
+      "height": 900,
+      "utc": "2026-12-19T23:40:46.690755+00:00",
+      "sha256": "64e5a89ff14df18c280debb5ecacad8c014aecd00728c61dc2b38c6f9be5dcd1",
+      "scroll_y": 0,
+      "geometry": "f5b38c8aaba981e7012b7e3c4ea45000abcd939dd99b9daeb9cc165d21023d1e"
+    },
+    "ok_box": [
+      384,
+      30,
+      129,
+      20
+    ],
+    "good_box": [
+      384,
+      30,
+      129,
+      20
+    ],
+    "box": [
+      384,
+      30,
+      117,
+      20
+    ]
+  },
+  {
+    "id": "rg049",
+    "kind": "edge",
+    "url": "https://liderpac.ru/price",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 826,
+      "height": 900,
+      "utc": "2026-12-19T23:42:23.895362+00:00",
+      "sha256": "dc5fa1cd7b12493390046a6ae781e970df698f43eabb6fd7ff4a607424ae475b",
+      "scroll_y": 0,
+      "geometry": "442d57f3190ff54b09804d03587162075f10ad4dbe27cced6ab201d75603448f"
+    },
+    "good": {
+      "width": 786,
+      "height": 900,
+      "utc": "2026-12-19T23:42:38.631857+00:00",
+      "sha256": "36d0024a75931b333d9b6884976c56c2c9c669329dd5a72cf9043a9327719382",
+      "scroll_y": 0,
+      "geometry": "6c5ed2efba63e4bc37035d89a4ef20b4172151a54f5847d14c1edbce857f99ac"
+    },
+    "bad": {
+      "width": 746,
+      "height": 900,
+      "utc": "2026-12-19T23:42:53.652687+00:00",
+      "sha256": "db1ee479f232860cfb1411c65ab3c44397eadf0c70fd2d8f1833f35493574b50",
+      "scroll_y": 0,
+      "geometry": "400de5c7eb9f620e7c4e4fc3ff23840d5a3b5b82b11096f6a561882cab6820bd"
+    },
+    "good2": {
+      "width": 786,
+      "height": 900,
+      "utc": "2026-12-19T23:43:23.990111+00:00",
+      "sha256": "36d0024a75931b333d9b6884976c56c2c9c669329dd5a72cf9043a9327719382",
+      "scroll_y": 0,
+      "geometry": "1877c8b18f1bc715371bc5ad4b7e48780052e74661023ad0e8cd3658fe954f76"
+    },
+    "bad2": {
+      "width": 746,
+      "height": 900,
+      "utc": "2026-12-19T23:43:09.367294+00:00",
+      "sha256": "db1ee479f232860cfb1411c65ab3c44397eadf0c70fd2d8f1833f35493574b50",
+      "scroll_y": 0,
+      "geometry": "8b11dcb9aa1d38a7e3b13d362519dabff6c3dc5c3e1379098710ae459eb9f329"
+    },
+    "ok_box": [
+      546,
+      89,
+      212,
+      16
+    ],
+    "good_box": [
+      546,
+      89,
+      212,
+      16
+    ],
+    "box": [
+      546,
+      89,
+      200,
+      16
+    ]
+  },
+  {
+    "id": "rg050",
+    "kind": "edge",
+    "url": "https://komplektpak.ru/price/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 733,
+      "height": 900,
+      "utc": "2026-12-19T23:40:34.040404+00:00",
+      "sha256": "e6ce6de32f00130e7566478802313afc36835f5a4da0b03b9b04e801cd25feae",
+      "scroll_y": 470,
+      "geometry": "ecee1366d18c6bb76a709773cfe45c4400277913cadd99a505f2c92c8f7b694c"
+    },
+    "good": {
+      "width": 693,
+      "height": 900,
+      "utc": "2026-12-19T23:40:36.191515+00:00",
+      "sha256": "e89c324ac196680b32625ba9494cae95de71763c4a993cd3824c2c95e2111cc2",
+      "scroll_y": 470,
+      "geometry": "73cbccd471ef754c12f8441a7f5e8889da657a988b7d46ac43cd5f6544451960"
+    },
+    "bad": {
+      "width": 653,
+      "height": 900,
+      "utc": "2026-12-19T23:40:39.730437+00:00",
+      "sha256": "53621260492df793665804111e14ccf7974a5bc79ac107d6ac5bf1d1788e7973",
+      "scroll_y": 470,
+      "geometry": "2750dd64da6ef83260dca834a0325be63bd6318526fcd34786fc5801de2d53ac"
+    },
+    "good2": {
+      "width": 693,
+      "height": 900,
+      "utc": "2026-12-19T23:40:44.969899+00:00",
+      "sha256": "e89c324ac196680b32625ba9494cae95de71763c4a993cd3824c2c95e2111cc2",
+      "scroll_y": 470,
+      "geometry": "af0cb9ada8153ac9fc577179a709c8203885c1f99208c5824b67b49d46bb0edb"
+    },
+    "bad2": {
+      "width": 653,
+      "height": 900,
+      "utc": "2026-12-19T23:40:42.451874+00:00",
+      "sha256": "53621260492df793665804111e14ccf7974a5bc79ac107d6ac5bf1d1788e7973",
+      "scroll_y": 470,
+      "geometry": "bcbb23f16efaee6a9348a33ff83e943734c59361f16d88b11d07bed72415bf50"
+    },
+    "ok_box": [
+      605,
+      449,
+      88,
+      16
+    ],
+    "good_box": [
+      577,
+      449,
+      88,
+      16
+    ],
+    "box": [
+      577,
+      449,
+      76,
+      16
+    ]
+  },
+  {
+    "id": "rg052",
+    "kind": "edge",
+    "url": "https://ntt-chelny.ru/sveden/struct",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 1026,
+      "height": 900,
+      "utc": "2026-12-19T23:42:30.040620+00:00",
+      "sha256": "534d7c32b19ee9f28eea8d5015a457d5588260b88b5dbb91abe06b9015b87608",
+      "scroll_y": 0,
+      "geometry": "94a96e79452bd323b7890eab90ae7fdb0da0de9cc932e31ca2d027362d1ce7a0"
+    },
+    "good": {
+      "width": 986,
+      "height": 900,
+      "utc": "2026-12-19T23:42:43.758759+00:00",
+      "sha256": "6f5e4803937768c08ca2b7a94a88285af1506f5b970c5fb2e4cf83ac625b81b1",
+      "scroll_y": 0,
+      "geometry": "aca45e9f3ddfb422aab0b3139830fe682335db914c0e42e3fb4ce11bbdac2cf5"
+    },
+    "bad": {
+      "width": 946,
+      "height": 900,
+      "utc": "2026-12-19T23:42:57.574107+00:00",
+      "sha256": "bbd2bd33b91a5131a54a4798f2e653fdf4fafd65f9901292ddbece565f650df2",
+      "scroll_y": 0,
+      "geometry": "de42d7722b8029038023b2456861ed31ca63a7de6910682f3fcc0e961da6e2e3"
+    },
+    "good2": {
+      "width": 986,
+      "height": 900,
+      "utc": "2026-12-19T23:43:26.139031+00:00",
+      "sha256": "6f5e4803937768c08ca2b7a94a88285af1506f5b970c5fb2e4cf83ac625b81b1",
+      "scroll_y": 0,
+      "geometry": "af7b995ee43117f626c0479bf2a6afed931e152514ff665bf3e7fddd16380da6"
+    },
+    "bad2": {
+      "width": 946,
+      "height": 900,
+      "utc": "2026-12-19T23:43:11.889708+00:00",
+      "sha256": "bbd2bd33b91a5131a54a4798f2e653fdf4fafd65f9901292ddbece565f650df2",
+      "scroll_y": 0,
+      "geometry": "7f5d93f2517581404d3a68b16c77e3555bcaff90020155afbf869b5ab7bc7089"
+    },
+    "ok_box": [
+      883,
+      316,
+      107,
+      17
+    ],
+    "good_box": [
+      857,
+      316,
+      106,
+      17
+    ],
+    "box": [
+      851,
+      352,
+      95,
+      17
+    ]
+  },
+  {
+    "id": "rg056",
+    "kind": "edge",
+    "url": "https://tyumen-ctk.ru/ctk",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 883,
+      "height": 900,
+      "utc": "2026-12-19T23:42:06.103008+00:00",
+      "sha256": "4cf8dbb252406e098cd3e7a9965b8ff9a6e4d10d8e596a8b15f0b441947ca461",
+      "scroll_y": 0,
+      "geometry": "f1bd71f1ec3d42779ffd7583499f1fc6f5db9ca6fba6d2ae61c48c5d6e165e1f"
+    },
+    "good": {
+      "width": 843,
+      "height": 900,
+      "utc": "2026-12-19T23:42:20.567343+00:00",
+      "sha256": "1ae6baf7f13b3190293be6faa7cf993580190318a27e1884a03142040eacf463",
+      "scroll_y": 0,
+      "geometry": "16db23a75ca2b7d5fc7ec6e92f55a99f74eb3c61177398ddef5284931506d3c3"
+    },
+    "bad": {
+      "width": 803,
+      "height": 900,
+      "utc": "2026-12-19T23:42:34.992989+00:00",
+      "sha256": "afbdcb5a0c6dd66b9d1e262563ac2a3fc19404173aa1d95dd3b388d21e068085",
+      "scroll_y": 0,
+      "geometry": "78cef47ed32487a9d8658d880dcf5803a9de698a395efebbdb541cab086aa3cc"
+    },
+    "good2": {
+      "width": 843,
+      "height": 900,
+      "utc": "2026-12-19T23:43:04.956556+00:00",
+      "sha256": "b8605bf49089ec92e59a0ca205585c0dd18298ef29e272ab917dce1383528db7",
+      "scroll_y": 0,
+      "geometry": "f9a0c1d9c3487c8dcd0acaa13a3602e43af82d841ea3d3a01279f6af7d7f4ece"
+    },
+    "bad2": {
+      "width": 803,
+      "height": 900,
+      "utc": "2026-12-19T23:42:50.078794+00:00",
+      "sha256": "fed9be6cdc6c909adf1def44567e8d91c0c090b5b93e1fa16eb20022be0b270a",
+      "scroll_y": 0,
+      "geometry": "657dd44ba689cddbcb2abd326c760d8835670b991ad482af7f545d52e4433cd1"
+    },
+    "ok_box": [
+      676,
+      360,
+      139,
+      26
+    ],
+    "good_box": [
+      676,
+      360,
+      139,
+      26
+    ],
+    "box": [
+      676,
+      360,
+      127,
+      26
+    ]
+  },
+  {
+    "id": "rg062",
+    "kind": "edge",
+    "url": "https://filarmonika.ru/events",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 914,
+      "height": 900,
+      "utc": "2026-12-19T23:42:03.804585+00:00",
+      "sha256": "11ecdbf97e94b540810c4cced3c07854a4def4feca92cb1692259f33a7f0db63",
+      "scroll_y": 0,
+      "geometry": "e3d07119f40a7812ea04e6486731e07ef8b134841c4251df4802bd46db575098"
+    },
+    "good": {
+      "width": 874,
+      "height": 900,
+      "utc": "2026-12-19T23:42:17.259216+00:00",
+      "sha256": "0c738e42485453cd9d801c4f699dfff9b3a00edc35e73899d4e109efab42f68c",
+      "scroll_y": 0,
+      "geometry": "581a5625f92c1fea719a8da0c702fc23fa69190bede2b8bce9d4cf3e46f9c9ba"
+    },
+    "bad": {
+      "width": 834,
+      "height": 900,
+      "utc": "2026-12-19T23:42:30.487300+00:00",
+      "sha256": "67e5c2fa6ab018a249125f0df5fcb8f81995d4449e3cfed7ff398880b60b94cb",
+      "scroll_y": 0,
+      "geometry": "c0f0a5ba6940a5140dbc34733ca62ab6102b1c198cf360f3548b4fbc0c014065"
+    },
+    "good2": {
+      "width": 874,
+      "height": 900,
+      "utc": "2026-12-19T23:42:56.911434+00:00",
+      "sha256": "59421f5f23670d6c73b1c21d62464ea3d0b5cad07df87b08c76db6834f594e00",
+      "scroll_y": 0,
+      "geometry": "74a058b197acda27481c6afb6e0f1a02cd0cd60f882121d23a80ffa3e9ada776"
+    },
+    "bad2": {
+      "width": 834,
+      "height": 900,
+      "utc": "2026-12-19T23:42:43.762000+00:00",
+      "sha256": "ad99e314654cd73451292f906b3715fcd073f751b9dd917c5b50f47fa474af58",
+      "scroll_y": 0,
+      "geometry": "d1a5903fa1c0b347381afad51ab36db6e78dbdf1815d29a862bc61c50a6582ab"
+    },
+    "ok_box": [
+      732,
+      323,
+      114,
+      18
+    ],
+    "good_box": [
+      732,
+      323,
+      114,
+      18
+    ],
+    "box": [
+      732,
+      323,
+      102,
+      18
+    ]
+  },
+  {
+    "id": "rg064",
+    "kind": "edge",
+    "url": "https://samara-school32.ru/finansovo-khozyajjstvennaya-deyatelnost/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 502,
+      "height": 900,
+      "utc": "2026-12-19T23:40:51.392786+00:00",
+      "sha256": "ea0ea6cb3d51222fe2513b258d03a465a5ef649b38e76dedcabcf04b18c457ea",
+      "scroll_y": 0,
+      "geometry": "5662152d8a2d6720d636a760e6f423787fded4d0948a01f136f5e9c8d6842b79"
+    },
+    "good": {
+      "width": 462,
+      "height": 900,
+      "utc": "2026-12-19T23:40:57.406961+00:00",
+      "sha256": "71a69941bce172ff86c2655ce27ea594c001ac21f110694d9b2f0314458155ae",
+      "scroll_y": 0,
+      "geometry": "94d57b262b7504e602c000c6723021c126847939c530ad984d7c3599433cde12"
+    },
+    "bad": {
+      "width": 422,
+      "height": 900,
+      "utc": "2026-12-19T23:41:03.673741+00:00",
+      "sha256": "a1d53338391ace5357e73fb8dda967b53bc3e818175fc98eb57ca0d63b0ef007",
+      "scroll_y": 0,
+      "geometry": "4c8f4f56993443c9794c32bc07f0c9b011f120c92f0b36dc247eed7d1de8b6a0"
+    },
+    "good2": {
+      "width": 462,
+      "height": 900,
+      "utc": "2026-12-19T23:41:16.764186+00:00",
+      "sha256": "71a69941bce172ff86c2655ce27ea594c001ac21f110694d9b2f0314458155ae",
+      "scroll_y": 0,
+      "geometry": "07814d7a70218c6fc061155acfb9f92fd917a5956cb5506320096f311a5008df"
+    },
+    "bad2": {
+      "width": 422,
+      "height": 900,
+      "utc": "2026-12-19T23:41:10.751697+00:00",
+      "sha256": "a1d53338391ace5357e73fb8dda967b53bc3e818175fc98eb57ca0d63b0ef007",
+      "scroll_y": 0,
+      "geometry": "5e1daf364a08e9bdb8350ca182082dbbd4ba92122519e580d9c1e95999703296"
+    },
+    "ok_box": [
+      337,
+      339,
+      112,
+      19
+    ],
+    "good_box": [
+      322,
+      381,
+      112,
+      19
+    ],
+    "box": [
+      322,
+      381,
+      100,
+      19
+    ]
+  },
+  {
+    "id": "rg076",
+    "kind": "edge",
+    "url": "https://tinchurinteatr.ru/ru/contacts/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 400,
+      "height": 900,
+      "utc": "2026-12-19T23:40:53.734286+00:00",
+      "sha256": "13be4451f6f88716db9565005d208e2def6cdc49a3f22094ae7c7cfc68939321",
+      "scroll_y": 930,
+      "geometry": "6322ca8468a1851f67640efef6cadab13ad7d69d81f2b585e8a4b397aa2f5a4f"
+    },
+    "good": {
+      "width": 360,
+      "height": 900,
+      "utc": "2026-12-19T23:40:59.132666+00:00",
+      "sha256": "55a3012bddc5bfd4f88e4011b443a2392b410a50a31456faf25a4c35b30fc6ea",
+      "scroll_y": 930,
+      "geometry": "8bd926f4c3899564ae3f33f4b595a9027a35e85fa1f5e3e96efd2cccc07ec9c9"
+    },
+    "bad": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:41:02.996881+00:00",
+      "sha256": "0604230b680bbccce6780d498b6b68f73f39e532714c41fd68a5ada7f9965bff",
+      "scroll_y": 930,
+      "geometry": "8e8f1f0eee9af37b2406cede8c4ae1166c55be2fe1cd85e57111a1208fbb238a"
+    },
+    "good2": {
+      "width": 360,
+      "height": 900,
+      "utc": "2026-12-19T23:41:10.717947+00:00",
+      "sha256": "0a79591f0e4938f18567368b7d14ad5c91b5520da8bd770e657a883e3d525d3a",
+      "scroll_y": 930,
+      "geometry": "d3a4b5b180deef928706018495af8d8fc532f398e0ee6df96a34a976fd277a1e"
+    },
+    "bad2": {
+      "width": 320,
+      "height": 900,
+      "utc": "2026-12-19T23:41:06.199973+00:00",
+      "sha256": "5527d52e53b09f9c6ce7f53c2cfd6e2db2f96cd71064a99aee1b37101dc7ea87",
+      "scroll_y": 930,
+      "geometry": "0c607ae90708d9ceaa0a0e6a70ce7323d0b4039c1ebe440fc583e9473a6680d8"
+    },
+    "ok_box": [
+      16,
+      493,
+      316,
+      18
+    ],
+    "good_box": [
+      16,
+      427,
+      316,
+      18
+    ],
+    "box": [
+      16,
+      427,
+      304,
+      18
+    ]
+  },
+  {
+    "id": "rg077",
+    "kind": "edge",
+    "url": "https://muzsoloncy.ru/requisites",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 632,
+      "height": 900,
+      "utc": "2026-12-19T23:43:12.569331+00:00",
+      "sha256": "493af336712e1e5abd22e65fc782fa519abc0b35606e0e736f8bc332a5fb2432",
+      "scroll_y": 0,
+      "geometry": "633f010de816c3dc4e5906d68978dbc5187b0891d20282d340790fc0aa8ef55f"
+    },
+    "good": {
+      "width": 592,
+      "height": 900,
+      "utc": "2026-12-19T23:43:28.759390+00:00",
+      "sha256": "49bda92e8b55fcaae2e27c9328c50d421fbcac4586615c78048b3b9a402236c1",
+      "scroll_y": 0,
+      "geometry": "01cf8e52bf1039cb449188bad895a5e8d5e42f434c05eced365641f7a902052a"
+    },
+    "bad": {
+      "width": 552,
+      "height": 900,
+      "utc": "2026-12-19T23:43:45.703013+00:00",
+      "sha256": "1de1999d5b107c130b84613b55a10984d95829224154494264af95d3a1aa64a1",
+      "scroll_y": 0,
+      "geometry": "e6b499df407096c5acb1b756a175a61856cc9c439e48dc45523369aaa9f6b904"
+    },
+    "good2": {
+      "width": 592,
+      "height": 900,
+      "utc": "2026-12-19T23:44:15.304470+00:00",
+      "sha256": "49bda92e8b55fcaae2e27c9328c50d421fbcac4586615c78048b3b9a402236c1",
+      "scroll_y": 0,
+      "geometry": "aab6079493bb35eb95320dc9c0322736924e3a466bbe0bc0e1b17fbef8982dd8"
+    },
+    "bad2": {
+      "width": 552,
+      "height": 900,
+      "utc": "2026-12-19T23:44:00.478903+00:00",
+      "sha256": "1de1999d5b107c130b84613b55a10984d95829224154494264af95d3a1aa64a1",
+      "scroll_y": 0,
+      "geometry": "48247faa82e38de5f5c4f12ca7af38607d2f8fd70fff8d6c37abb7d43cf4430c"
+    },
+    "ok_box": [
+      307,
+      195,
+      257,
+      14
+    ],
+    "good_box": [
+      307,
+      195,
+      257,
+      14
+    ],
+    "box": [
+      307,
+      195,
+      245,
+      14
+    ]
+  },
+  {
+    "id": "rg102",
+    "kind": "edge",
+    "url": "https://vuit.ru/about/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 992,
+      "height": 900,
+      "utc": "2026-12-19T23:41:12.928890+00:00",
+      "sha256": "0dc2407af19a4babc630cd63ee4d4db5ff5ecedf769d628efafb834bba768b1b",
+      "scroll_y": 0,
+      "geometry": "1d6fc09c02bf66acab05f3e87a627f02941c21fe31797522d3760c851d51b8b4"
+    },
+    "good": {
+      "width": 952,
+      "height": 900,
+      "utc": "2026-12-19T23:41:18.954702+00:00",
+      "sha256": "c341df9d86c334bcaa02eaa186a8c9a9c0c1cedc48d0fc316e587fddab4373e7",
+      "scroll_y": 0,
+      "geometry": "be9f452ca9150de70bdc1e7cacb08a0910b89ed662969c38245aec8b1e8f02ca"
+    },
+    "bad": {
+      "width": 912,
+      "height": 900,
+      "utc": "2026-12-19T23:41:23.253598+00:00",
+      "sha256": "7f17bcb2a797997671b6bd254d8a53b9fad38fee5bfc56316553c148aebc595c",
+      "scroll_y": 0,
+      "geometry": "851339f71b2ad560ff0972b12b892c74244a8c791ff42e7dd3770779409a7369"
+    },
+    "good2": {
+      "width": 952,
+      "height": 900,
+      "utc": "2026-12-19T23:41:32.557341+00:00",
+      "sha256": "c5ba4bee2f82c871f657329de3119c045d675d6a0911da4e0e65f96fa05b41ea",
+      "scroll_y": 0,
+      "geometry": "b966528c55d4ac8e0bcf745ec709840d577e776094354d6f1870731750a327c3"
+    },
+    "bad2": {
+      "width": 912,
+      "height": 900,
+      "utc": "2026-12-19T23:41:28.087999+00:00",
+      "sha256": "35a63b9ecd19a52bed20fdff2231bbe3cdf65cd522641aadd365a8259dae2b2a",
+      "scroll_y": 0,
+      "geometry": "a96913ddf57a745df348dbb760f9749bb667d29d8af2fef51b5f19a3a4524d4b"
+    },
+    "ok_box": [
+      731,
+      62,
+      199,
+      13
+    ],
+    "good_box": [
+      725,
+      62,
+      199,
+      13
+    ],
+    "box": [
+      725,
+      62,
+      187,
+      13
+    ]
+  },
+  {
+    "id": "rg103",
+    "kind": "edge",
+    "url": "https://distolymp2.spbu.ru/olymp/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 534,
+      "height": 900,
+      "utc": "2026-12-19T23:43:16.728792+00:00",
+      "sha256": "fbad582ac6c155454fd475b32e6ca28676a948254e24cf2a0e4103508c28a55a",
+      "scroll_y": 0,
+      "geometry": "6295f74992bd99d8ca04e074799d175351504f4f381f2d7d525caef08b5dfa5b"
+    },
+    "good": {
+      "width": 494,
+      "height": 900,
+      "utc": "2026-12-19T23:43:19.625813+00:00",
+      "sha256": "783af646529a3b80eef00bc0b0f2c72d70e1758ac5839fee026d90996daeaf36",
+      "scroll_y": 0,
+      "geometry": "285b556482016d931fb97592e004eff75823eeb67d2bbab69cf7fa077663df1e"
+    },
+    "bad": {
+      "width": 454,
+      "height": 900,
+      "utc": "2026-12-19T23:43:22.032403+00:00",
+      "sha256": "0d6951914e74a05828de8a7fe64a42dc4bd6ce04dc37b626835fc449476a8f00",
+      "scroll_y": 0,
+      "geometry": "fdebf1ef6c55cbc395d6929e4cd39f8e0accccc9e8018b9a6446ff6dd85bf18f"
+    },
+    "good2": {
+      "width": 494,
+      "height": 900,
+      "utc": "2026-12-19T23:43:27.690336+00:00",
+      "sha256": "783af646529a3b80eef00bc0b0f2c72d70e1758ac5839fee026d90996daeaf36",
+      "scroll_y": 0,
+      "geometry": "98966bd9f87ad8bb43405c469b4dd93b666b939b809d5e5d1506081062aca352"
+    },
+    "bad2": {
+      "width": 454,
+      "height": 900,
+      "utc": "2026-12-19T23:43:24.621981+00:00",
+      "sha256": "0d6951914e74a05828de8a7fe64a42dc4bd6ce04dc37b626835fc449476a8f00",
+      "scroll_y": 0,
+      "geometry": "17e188ea05ab97734859d9bce5b2969a1a14926bcd24a0c66a73d65daacdce8b"
+    },
+    "ok_box": [
+      227,
+      171,
+      239,
+      17
+    ],
+    "good_box": [
+      227,
+      179,
+      239,
+      17
+    ],
+    "box": [
+      227,
+      179,
+      227,
+      17
+    ]
+  },
+  {
+    "id": "rg131",
+    "kind": "edge",
+    "url": "https://aerovlad.ru/ru/services/18",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 621,
+      "height": 900,
+      "utc": "2026-12-19T23:41:36.176958+00:00",
+      "sha256": "52613083d42e8c7952b9af243c5c37f5013f2339062e269adb8a1b45bf6e4b2f",
+      "scroll_y": 0,
+      "geometry": "03e8bd65204e7e75c608f302e31a731e4bdbd0f1d4255b0a63bcdb2400bd4973"
+    },
+    "good": {
+      "width": 581,
+      "height": 900,
+      "utc": "2026-12-19T23:41:39.507214+00:00",
+      "sha256": "38366d20257436f3313db52589b7e9f2ad775e1ad8237080df6c1e53402d754f",
+      "scroll_y": 0,
+      "geometry": "7377a5bf5384b7b7d4b1b21929027e213dd83d644a93ad67b5e76612f3618325"
+    },
+    "bad": {
+      "width": 541,
+      "height": 900,
+      "utc": "2026-12-19T23:41:43.456132+00:00",
+      "sha256": "41f482ec165929815342a36527d2d14af96b66331fcfc21aaa7109731cfe37b6",
+      "scroll_y": 0,
+      "geometry": "0e6fa9c78c0fc6933ef3e00ff64b6b320b674df1958d34188543c842095af2b2"
+    },
+    "good2": {
+      "width": 581,
+      "height": 900,
+      "utc": "2026-12-19T23:41:49.583596+00:00",
+      "sha256": "38366d20257436f3313db52589b7e9f2ad775e1ad8237080df6c1e53402d754f",
+      "scroll_y": 0,
+      "geometry": "06fc10fe6858166f7d6e83ff69077a305568c82d3deff7eba6cd68c63d983e38"
+    },
+    "bad2": {
+      "width": 541,
+      "height": 900,
+      "utc": "2026-12-19T23:41:46.816778+00:00",
+      "sha256": "41f482ec165929815342a36527d2d14af96b66331fcfc21aaa7109731cfe37b6",
+      "scroll_y": 0,
+      "geometry": "bbf901bc7c8f2f90e6e5be390bf658221df2f60ca41ccd930dd4baad0346762b"
+    },
+    "ok_box": [
+      40,
+      196,
+      537,
+      24
+    ],
+    "good_box": [
+      40,
+      196,
+      537,
+      24
+    ],
+    "box": [
+      16,
+      196,
+      525,
+      24
+    ]
+  },
+  {
+    "id": "rg002",
+    "kind": "flow",
+    "url": "https://print-vrn.ru/vizitki",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:40:06.724433+00:00",
+      "sha256": "83e148aec0183c26ec22daf2520407646a49339c634f373ae4e6b68d56387b9f",
+      "scroll_y": 0,
+      "geometry": "2231006987b8fa610a7a716bfbb82f05a02b6dbf6497e69613cfd5451c4f85d0"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:40:10.122549+00:00",
+      "sha256": "cf491a82fca1d295549457cd0490e8fcc6736f01e1e8996c25f80fc190d38fdd",
+      "scroll_y": 0,
+      "geometry": "ec211c0d6294abd8b13d676b60098d9206fed1fe1bdebf4036320d681b25f4bc"
+    },
+    "ok_box": [
+      20,
+      20,
+      326,
+      19
+    ],
+    "good_box": [
+      20,
+      20,
+      251,
+      19
+    ],
+    "below": [
+      20,
+      40,
+      248,
+      19
+    ]
+  },
+  {
+    "id": "rg006",
+    "kind": "flow",
+    "url": "https://stankirussia.ru/catalog/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:40:07.210963+00:00",
+      "sha256": "6f92931c90d7398aa9601bdf4f4cb238d6c9592a8157b17751b990610abfe778",
+      "scroll_y": 0,
+      "geometry": "75ce7d961ffae2cd6404563cb66651b6d1a241ef7f274a8de7271d2a167a0ac9"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:40:11.865408+00:00",
+      "sha256": "7fa3fdd0c9ce025149e87ef6b2769cdbef446831ef4df4d04014db52dc02ee3c",
+      "scroll_y": 0,
+      "geometry": "c6436c84ca3b8ad5544e8dff20c129d956c4d2c9d8c9a6e80567ab74ec14cc75"
+    },
+    "ok_box": [
+      53,
+      242,
+      339,
+      27
+    ],
+    "good_box": [
+      133,
+      233,
+      89,
+      27
+    ],
+    "below": [
+      57,
+      262,
+      241,
+      27
+    ]
+  },
+  {
+    "id": "rg010",
+    "kind": "flow",
+    "url": "https://rekllama.ru/pechat-broshyur",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:40:19.685794+00:00",
+      "sha256": "e4d3f24d561899554fc806e285e2b08383c70fba66df18e551c1c0fa85485463",
+      "scroll_y": 0,
+      "geometry": "bc1c4d7b8fcc0bf06da49720ad79c562ae2ec78aa511258c7be0d62266770a47"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:40:24.175961+00:00",
+      "sha256": "2fe3c690946ea64ab13ee9461e0f8904fb561b75a6f567e511033a073f3bf1a6",
+      "scroll_y": 0,
+      "geometry": "ca20cf6fa88b593f409a518fe420940ced584e16e24865dd05c168a0a6adb475"
+    },
+    "ok_box": [
+      30,
+      764,
+      385,
+      18
+    ],
+    "good_box": [
+      30,
+      677,
+      295,
+      18
+    ],
+    "below": [
+      30,
+      703,
+      295,
+      18
+    ]
+  },
+  {
+    "id": "rg011",
+    "kind": "flow",
+    "url": "https://www.hms-livgidromash.ru/contacts/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:40:23.080978+00:00",
+      "sha256": "1bcd4a4d38b422e0154fa95319172ca3ef3ad0ad185147917a6046957721eb5a",
+      "scroll_y": 0,
+      "geometry": "e9d9a2e025d3720868cc832e05d3b276b222812cc2e7e47f943936be4222745d"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:40:27.284922+00:00",
+      "sha256": "733ba527e44e39d2cd365a989f6c2b8664452f88af6e18b991bb3ba7425eaf03",
+      "scroll_y": 0,
+      "geometry": "ffea8a1e0892298f35167e3b107a36e614ca8a50bc36923f356aed7deec637d5"
+    },
+    "ok_box": [
+      33,
+      831,
+      247,
+      16
+    ],
+    "good_box": [
+      32,
+      818,
+      146,
+      16
+    ],
+    "below": [
+      18,
+      831,
+      157,
+      16
+    ]
+  },
+  {
+    "id": "rg012",
+    "kind": "flow",
+    "url": "https://1dnasos.ru/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:40:25.189323+00:00",
+      "sha256": "358a86f562678f2652dcadadb41ca04dc3e7246077ecd0b7801a25c8f2a92757",
+      "scroll_y": 0,
+      "geometry": "bb0478ff03127f06e3a6d76ad1f9a6fbee7336c0d83fd9d5cd8a832efde19a05"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:40:29.171424+00:00",
+      "sha256": "3ffe8e99bde483680eaba46879b21ec87cc8961b7cffdc0d1ae2231716c5ab34",
+      "scroll_y": 0,
+      "geometry": "abd13da7f460a79784747962f823d7b781bfcc88eb4b69f5a5b25eadb25b8815"
+    },
+    "ok_box": [
+      226,
+      164,
+      129,
+      15
+    ],
+    "good_box": [
+      226,
+      154,
+      73,
+      15
+    ],
+    "below": [
+      80,
+      171,
+      149,
+      15
+    ]
+  },
+  {
+    "id": "rg019",
+    "kind": "flow",
+    "url": "https://metall.spb.ru/calc/ceny.php",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:40:31.768887+00:00",
+      "sha256": "eaab0a30a525ee9d4b81011de6038b2933ac8be7b1718eb1b28b15fcb1d911a7",
+      "scroll_y": 0,
+      "geometry": "b14b854b1ce9bfce862c003d04066b70ab999a0b5662f41feb0ab7e15640972c"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:40:33.576417+00:00",
+      "sha256": "dc543166e8904bf4825025b605b5f5093f37cf7c7f098e4770dfbde5e96b753a",
+      "scroll_y": 0,
+      "geometry": "5dd104a86960c0de50055b5cc838f23570cba0a15ae953251938e7eb42ad5a58"
+    },
+    "ok_box": [
+      16,
+      193,
+      337,
+      30
+    ],
+    "good_box": [
+      16,
+      193,
+      285,
+      30
+    ],
+    "below": [
+      16,
+      220,
+      299,
+      30
+    ]
+  },
+  {
+    "id": "rg020",
+    "kind": "flow",
+    "url": "https://freedom-vrn.ru/tariff",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:40:35.724722+00:00",
+      "sha256": "0d2456e691d6ad1928d883e0a968dcf9808799a2907824decd59c6846db5d2f5",
+      "scroll_y": 0,
+      "geometry": "a74408db1a28abcfac3e3b80ffee3cb5c0c169b60dc63363a69936aa986fcfc0"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:40:41.387309+00:00",
+      "sha256": "b678cecad64d29fce3f7fe6a21def112922f8f8bdbf791622775f1e428302c59",
+      "scroll_y": 0,
+      "geometry": "83564d50eb3532b379083a71b759f847a48c7e6f302b8de98e662ba519d8e1ed"
+    },
+    "ok_box": [
+      8,
+      481,
+      391,
+      18
+    ],
+    "good_box": [
+      8,
+      481,
+      314,
+      18
+    ],
+    "below": [
+      8,
+      503,
+      302,
+      18
+    ]
+  },
+  {
+    "id": "rg023",
+    "kind": "flow",
+    "url": "https://elcocomp.ru/phone-repair.html",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:40:36.704949+00:00",
+      "sha256": "5f77c93e6c61e380f8f1f17b1cb84c1c38d453c04928cbd4119637b96dd7078b",
+      "scroll_y": 0,
+      "geometry": "cf4b48785a569d1f9965e635e8946efe6965b40355d8866fd78aa442818055d3"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:40:40.240696+00:00",
+      "sha256": "91690c9ceab377543d7cef616642d846c7d46a044a5aef8873cebc21276751a3",
+      "scroll_y": 0,
+      "geometry": "1c77b4115077690b035427fd8c46acd00c7ef75884c7962aa978a44eacc0662f"
+    },
+    "ok_box": [
+      24,
+      201,
+      397,
+      23
+    ],
+    "good_box": [
+      24,
+      201,
+      229,
+      23
+    ],
+    "below": [
+      24,
+      233,
+      253,
+      23
+    ]
+  },
+  {
+    "id": "rg031",
+    "kind": "flow",
+    "url": "https://stilist.ru/omsk/salon/masterskaya-anny-cheredovoy",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:40:46.474383+00:00",
+      "sha256": "af4326548f75fdc771f74c85dd0d1ad6c15e22e68023642863ea8a2582b5b3e5",
+      "scroll_y": 0,
+      "geometry": "138bac06ae39f97608ce71765051750777f8a8a57aaddc24d9068edbe58714a7"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:40:50.203325+00:00",
+      "sha256": "b6ef92e780f03df3130038722e0a38b59a54f4593e7891e9443b87c3240706f5",
+      "scroll_y": 0,
+      "geometry": "76cb7e9768029cf74a7ec6f336b142e84f049287de922bfebec4ada1a89a6736"
+    },
+    "ok_box": [
+      158,
+      613,
+      195,
+      17
+    ],
+    "good_box": [
+      149,
+      607,
+      143,
+      17
+    ],
+    "below": [
+      149,
+      629,
+      47,
+      17
+    ]
+  },
+  {
+    "id": "rg032",
+    "kind": "flow",
+    "url": "https://stroisharing.ru/kazan/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:40:46.507518+00:00",
+      "sha256": "c5b60e3d515112d80392568d0ecc53b0334d821b3e6c5ce132dadaad4f9b6090",
+      "scroll_y": 0,
+      "geometry": "bd9efe82a3c51e2f61e9f035f477aeb2069047f4b8691dc66645ca8e8614d4d2"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:40:51.384929+00:00",
+      "sha256": "d25bc1b068c752ab57c6fc47e0ea377e42ec026faebd208b801126fca169e559",
+      "scroll_y": 0,
+      "geometry": "f3f38de1659145a7937d843c8abece12f60cb03848356d4d2ff64be253996f57"
+    },
+    "ok_box": [
+      20,
+      97,
+      387,
+      20
+    ],
+    "good_box": [
+      16,
+      97,
+      300,
+      20
+    ],
+    "below": [
+      16,
+      120,
+      83,
+      20
+    ]
+  },
+  {
+    "id": "rg036",
+    "kind": "flow",
+    "url": "https://podkablychnik.ru/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:40:55.104981+00:00",
+      "sha256": "bc6b5993450da66ef5691a948b4fd31ba7f1b2ae1ad9b45864a203a225da7b09",
+      "scroll_y": 0,
+      "geometry": "5dfc1734d432fc30bb77ea035ec998a735c59bc494e7c948dbe3a77d76d30791"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:40:59.354329+00:00",
+      "sha256": "262b276c11790276fc00a894ff8edf3c5e48a26272d3195870df5c2d39e0a651",
+      "scroll_y": 0,
+      "geometry": "c6c117b1b719fa8ec0500c45c56faa6ccc19ff4d1b888aca4b47eb2a3bb58cea"
+    },
+    "ok_box": [
+      22,
+      136,
+      316,
+      54
+    ],
+    "good_box": [
+      22,
+      136,
+      132,
+      54
+    ],
+    "below": [
+      22,
+      181,
+      298,
+      54
+    ]
+  },
+  {
+    "id": "rg038",
+    "kind": "flow",
+    "url": "https://bootslab.ru/remont-obuvi/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:40:56.337696+00:00",
+      "sha256": "9b08fdb985519bf2912a11619909e4ce0bb7ad9c6bb6cdd108dfa3c5befcb78c",
+      "scroll_y": 0,
+      "geometry": "98dfa1e90b081a816c72be0d2b593008d1736a9b7570dc29f449d1cc9f8c5434"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:41:00.011553+00:00",
+      "sha256": "6b61ca8c6cee47bcc72c81ece1b3ae765db971ed9bda22dcfc031add31341776",
+      "scroll_y": 0,
+      "geometry": "d0268cfea2eaa4f35333147c74d602802b953ba13c16247ca0f6dde6081f5db0"
+    },
+    "ok_box": [
+      35,
+      152,
+      375,
+      22
+    ],
+    "good_box": [
+      25,
+      152,
+      305,
+      22
+    ],
+    "below": [
+      145,
+      180,
+      65,
+      22
+    ]
+  },
+  {
+    "id": "rg040",
+    "kind": "flow",
+    "url": "https://rezmetallov.ru/tseny/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:41:04.869164+00:00",
+      "sha256": "84232d65054d675aa00305a51c558bf39138a59425318c487e61fc38c1670584",
+      "scroll_y": 0,
+      "geometry": "716140f7ffce693e767dfb9b58c7bd171a1bd0243abb66ab4773bef42ae16615"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:41:15.227294+00:00",
+      "sha256": "62b1b42b5320c67b3f3fc5de0b7f1d56ca656afebd8506c7bd008c1235dfda14",
+      "scroll_y": 0,
+      "geometry": "5231118b5fc219cfabd8c4de1d8bf24edfa4d256936095372c192a08ff1b128c"
+    },
+    "ok_box": [
+      76,
+      18,
+      158,
+      20
+    ],
+    "good_box": [
+      76,
+      12,
+      54,
+      17
+    ],
+    "below": [
+      76,
+      26,
+      81,
+      17
+    ]
+  },
+  {
+    "id": "rg041",
+    "kind": "flow",
+    "url": "https://metall-gu.ru/uslugi/rezka-metalla/lazernaya-rezka-metalla/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:41:06.083861+00:00",
+      "sha256": "1781c8fd166e960b414eef53f9e5575e5d741b2111f7849ab15a65e8b2a8d193",
+      "scroll_y": 0,
+      "geometry": "e3ef88c07c66cd6224a97cf05a93f96fe0c9df081bfc249a0a8904711b2bd009"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:41:15.756234+00:00",
+      "sha256": "3c5b5651d1a931478837f391b6c78cef6a85052d59a77cad7f2b541069ab38ac",
+      "scroll_y": 0,
+      "geometry": "cb634aae8e4396eb9bdc8e83a003a9b491fa6489852e16b8095dfbc95728d7c8"
+    },
+    "ok_box": [
+      60,
+      396,
+      315,
+      18
+    ],
+    "good_box": [
+      60,
+      378,
+      197,
+      18
+    ],
+    "below": [
+      60,
+      396,
+      113,
+      18
+    ]
+  },
+  {
+    "id": "rg043",
+    "kind": "flow",
+    "url": "https://tortik-nn.ru/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:41:05.389934+00:00",
+      "sha256": "c707fce9cd745451ba5af3c50743180ed24949e14783c63a1c9a754bde76fba4",
+      "scroll_y": 0,
+      "geometry": "98fa8fcd511ed733e5a14766e9e4871ecd6ab17f1915a755955908a16acc8b0e"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:41:13.001604+00:00",
+      "sha256": "47a8da7669eec47b5fa5642fce50b895809de24617ea72fbaf41cb62bc366f7f",
+      "scroll_y": 0,
+      "geometry": "334b970e6e9abe7a610a83274b2966e5159cf0a23d27ef85aa750453db168865"
+    },
+    "ok_box": [
+      16,
+      101,
+      346,
+      38
+    ],
+    "good_box": [
+      16,
+      101,
+      227,
+      38
+    ],
+    "below": [
+      16,
+      135,
+      271,
+      38
+    ]
+  },
+  {
+    "id": "rg054",
+    "kind": "flow",
+    "url": "https://e-mti.ru/about/struktura-i-organy-upravleniya-obrazovatelnoy-organizatsii/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:41:19.692152+00:00",
+      "sha256": "bf7856a527226e3f5378a94c0e1ae5e78b473db58f2ba5019d447507e9c4ca81",
+      "scroll_y": 0,
+      "geometry": "988c43f85e2cc7c5bfe15003a588806786e4140adf0bc44f61c6dd4c9cde1843"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:41:22.362635+00:00",
+      "sha256": "48df4dbfd4cb8b3b86ca10404249ec4d8078e963c4ceff8892783b6e87c336d3",
+      "scroll_y": 0,
+      "geometry": "2d76dba69b586ace5e90db519b4194b66df0277a693c88cddb44440a6d930619"
+    },
+    "ok_box": [
+      10,
+      122,
+      370,
+      17
+    ],
+    "good_box": [
+      10,
+      119,
+      287,
+      17
+    ],
+    "below": [
+      10,
+      136,
+      81,
+      17
+    ]
+  },
+  {
+    "id": "rg060",
+    "kind": "flow",
+    "url": "https://www.orendrama.ru/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:43:26.689998+00:00",
+      "sha256": "7109a514a076c7919e37239b3befb1e363f449254d8f82c874010910597f7cd5",
+      "scroll_y": 0,
+      "geometry": "724375347404d2b0bc576b0e0e830f734e8a9deb191aa27a6825696ab730ce28"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:43:44.076742+00:00",
+      "sha256": "43ded02a8a84904fb9194c8b9dc5627a83d505bbbe96190168f960da68c9ed44",
+      "scroll_y": 0,
+      "geometry": "58f5af16bd88422b9e4ddd98d897c4198d2d686d327c191ca537b2919b3538b0"
+    },
+    "ok_box": [
+      35,
+      705,
+      345,
+      19
+    ],
+    "good_box": [
+      51,
+      673,
+      223,
+      19
+    ],
+    "below": [
+      6,
+      689,
+      313,
+      19
+    ]
+  },
+  {
+    "id": "rg063",
+    "kind": "flow",
+    "url": "https://ds320.ru/finansovo-khozyajstvennaya-deyatelnost/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:43:26.240370+00:00",
+      "sha256": "c58407b404b7ad5b9347400740ad44ccc868752af371ecce1e320155d801b41a",
+      "scroll_y": 0,
+      "geometry": "8e2006fce0cbf82173d9ba4265f35a99ca0b7f551ea9b7c655e5d659395f1388"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:43:42.080372+00:00",
+      "sha256": "3798ab96de90d683030d8d2f57e0242c847695dc087bd42d071f9136f685df83",
+      "scroll_y": 0,
+      "geometry": "624982cb27cc012f9b54c6cf6e7aab680e43b895a06450aef4976a4653294291"
+    },
+    "ok_box": [
+      111,
+      351,
+      299,
+      17
+    ],
+    "good_box": [
+      103,
+      318,
+      175,
+      16
+    ],
+    "below": [
+      28,
+      339,
+      269,
+      16
+    ]
+  },
+  {
+    "id": "rg070",
+    "kind": "flow",
+    "url": "https://szu.ru/payment",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:43:37.261597+00:00",
+      "sha256": "5bd1ac694a50226a312c7c0f3ff75a638c2c01b8dbb014de6e53a1c11a865da7",
+      "scroll_y": 0,
+      "geometry": "6650337c32c2b98b5113b84f2de8142fbb4944d389c17f57d52502ca0904b611"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:43:50.605241+00:00",
+      "sha256": "7226f313bcbd12e4460761971d353ae1e507efe7723fc986a7e7b11cd1c859e1",
+      "scroll_y": 0,
+      "geometry": "7d64439b8a41da3287182aec979c7c91ebe2aa5455edeba978e5e5f973313f17"
+    },
+    "ok_box": [
+      16,
+      161,
+      393,
+      18
+    ],
+    "good_box": [
+      16,
+      161,
+      317,
+      18
+    ],
+    "below": [
+      16,
+      183,
+      172,
+      18
+    ]
+  },
+  {
+    "id": "rg071",
+    "kind": "flow",
+    "url": "https://ssau.ru/info/contacts",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:43:44.955668+00:00",
+      "sha256": "c62b3e40fe941a3148624cd455233e6b506d41dcca8bae66e82ba190f1b93375",
+      "scroll_y": 0,
+      "geometry": "b3f29dbf82fe35180d326709412acd4b3d089d5addf4d5910f8eda67b8f0100a"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:43:46.945646+00:00",
+      "sha256": "a9ef425353b807fc3534c33492f604e66339f75b44832b12ab1a772ecee1b702",
+      "scroll_y": 0,
+      "geometry": "ef64447262da5a20a6bc8d60b1394c3102592e4994a377cc3a63b18701fd81ab"
+    },
+    "ok_box": [
+      15,
+      297,
+      330,
+      19
+    ],
+    "good_box": [
+      15,
+      290,
+      235,
+      19
+    ],
+    "below": [
+      15,
+      314,
+      324,
+      19
+    ]
+  },
+  {
+    "id": "rg074",
+    "kind": "flow",
+    "url": "https://nlr.ru/nmo/directory/organization/9",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:43:58.107837+00:00",
+      "sha256": "c52e9a791a70b21388de0f26a13cad885a215e77d781f93a01a029950fd82778",
+      "scroll_y": 0,
+      "geometry": "ab843fb3b093fcd62de3bffb316e8d6b35a682c39109a4f4275a404c341888eb"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:44:12.177385+00:00",
+      "sha256": "eb3c2394aec76e2dbe7f9f40a8956d3ced45bed26fb19707d2d1dc120d80d194",
+      "scroll_y": 0,
+      "geometry": "63d178f47928798dddac074319e2dd83a70235458c69115596ba6d808568e3c3"
+    },
+    "ok_box": [
+      13,
+      102,
+      404,
+      22
+    ],
+    "good_box": [
+      13,
+      102,
+      298,
+      22
+    ],
+    "below": [
+      13,
+      118,
+      102,
+      22
+    ]
+  },
+  {
+    "id": "rg075",
+    "kind": "flow",
+    "url": "https://astraonb.ru/about/contact/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:44:00.746951+00:00",
+      "sha256": "23521a1ab3d5aebd5439d741292d4c34547bc1ecc77ee651689aba47d62aa988",
+      "scroll_y": 0,
+      "geometry": "fbc7ec8d037e20b09cfc899b0ec0ac6ceb1321f080798fd6da1ac4a8aa1c2001"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:44:14.418365+00:00",
+      "sha256": "9aa5e84c9b00a4c886beccba1d3ab122bc75feffeadba525ef75845e3c6fd8bc",
+      "scroll_y": 0,
+      "geometry": "fe675c4556a48b28d5586d16ec7cf9f5b5bfb591a08b445e32d8b80d57bb1c8d"
+    },
+    "ok_box": [
+      114,
+      31,
+      252,
+      19
+    ],
+    "good_box": [
+      114,
+      21,
+      187,
+      19
+    ],
+    "below": [
+      114,
+      41,
+      152,
+      19
+    ]
+  },
+  {
+    "id": "rg105",
+    "kind": "flow",
+    "url": "https://ikristall.ru/commerce/info/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:44:18.961819+00:00",
+      "sha256": "fc34764510feeb288cefed4de770475fa9025cc9ee763ef36e21bbe20a1d36f6",
+      "scroll_y": 0,
+      "geometry": "68f3e1d44aef90f0bb4b74412c0eafff36d6d8967bd240bbf0de13071702deed"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:44:28.049049+00:00",
+      "sha256": "fd9bd29a363b500d01c97ff7d1d3a971691c40e9406d6e5fb9d1611a91947f0c",
+      "scroll_y": 0,
+      "geometry": "543955c43a7642c347dd04b5235d955bddf2dcea26cf34da8eb12154981e274b"
+    },
+    "ok_box": [
+      54,
+      246,
+      337,
+      31
+    ],
+    "good_box": [
+      116,
+      246,
+      123,
+      31
+    ],
+    "below": [
+      18,
+      278,
+      319,
+      31
+    ]
+  },
+  {
+    "id": "rg106",
+    "kind": "flow",
+    "url": "https://vet-nora.ru/price/",
+    "browser": "Google Chrome 159.0.8154.108",
+    "ok": {
+      "width": 445,
+      "height": 900,
+      "utc": "2026-12-19T23:44:17.404123+00:00",
+      "sha256": "494c5de026efa8e541cc9a0c2efb9c18b34de029aa89c65d4b66db27939f83d3",
+      "scroll_y": 0,
+      "geometry": "9dc9e9f831d8702180ec2846335a8dedf1a881b34967084e48c597f594ed2fed"
+    },
+    "good": {
+      "width": 355,
+      "height": 900,
+      "utc": "2026-12-19T23:44:19.224720+00:00",
+      "sha256": "11e22c0c9e16e3fb1deff2c91b9623186970c74e0cd4af22acca4f499743e40c",
+      "scroll_y": 0,
+      "geometry": "6dfff19724195f351cd4ea36c003f5e0a8421e90bfdf09a11728316bf751696f"
+    },
+    "ok_box": [
+      18,
+      216,
+      393,
+      35
+    ],
+    "good_box": [
+      18,
+      216,
+      110,
+      35
+    ],
+    "below": [
+      18,
+      245,
+      276,
+      35
+    ]
+  }
+]

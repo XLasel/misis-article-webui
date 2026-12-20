@@ -1,0 +1,193 @@
+{
+  "started": "2026-12-19T14:51:15+00:00",
+  "code": {
+    "commit": "ef0709b2f71e70addc1ae3ee645a5a5f16fa0edc",
+    "dirty": false,
+    "branch": "exp/price-controls"
+  },
+  "environment": {
+    "python": "3.12.15",
+    "platform": "macOS-26.7.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "torch": "2.15.0",
+    "cuda_available": false,
+    "mps_available": true,
+    "ultralytics": "8.4.207",
+    "albumentations": null,
+    "numpy": "2.5.4",
+    "opencv": "5.0.0",
+    "torch_threads": 4,
+    "cpu": "Apple M5"
+  },
+  "settings": {
+    "epochs": 8,
+    "pages_per_step": 8,
+    "lr": 0.003,
+    "weight_decay": 0.01,
+    "optimizer": "AdamW",
+    "box": 7.5,
+    "cls": 0.5,
+    "dfl": 1.5,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "channels": 7,
+    "device": "cpu",
+    "precision": "float32",
+    "augment": false,
+    "threads": 4,
+    "val_alert_budget": 2
+  },
+  "stage": "test",
+  "manifest_sha256": "37e4b81e21dd896ee9cec80b298606c7d6ef5f139a5a81661d8e2d8f45940319",
+  "script_sha256": "6449e7a132ec751c05f3e4f79d3c2919cfbf999a4c633bbc74695988a21964b8",
+  "scorer_sha256": "c7177a1695a6ae0957665f8277dc82a3f19b37d25fab05f36372dfe303c83cca",
+  "protocol_sha256": "70203e0dcaafc4f2af92a7275ee7d293ba70d86e33b974f01362b756357cd7fb",
+  "models": {
+    "pair_s0": {
+      "seed": 0,
+      "pretrained_sha256": "58be1ba5c73f5014a99c8bd0faa78010b64ff17c50131de9a156c37c1cb2eb1e",
+      "ref_train_commit": "175c958ab4f88ec823127b10befa9c2049228bc7",
+      "A": {
+        "initial": "c277dd3c705198534b647194bbe06dfdee751f701f63f84116de12f42f9804b3",
+        "final": "586667594b426f027dab26612601ac9a6f5953419e4ff76eb81d4c2077a95161",
+        "loss": [
+          102.366005,
+          79.13507,
+          70.968062,
+          65.33599,
+          59.918393,
+          56.074099,
+          53.132148,
+          50.98409
+        ],
+        "parameters": 2391,
+        "steps": 96,
+        "checkpoint_sha256": "ccdcb9740f7a20d54b0dc2e608dac2fa2fdb1f7e6bdbc68900666cb52e635e9f"
+      },
+      "B": {
+        "initial": "c277dd3c705198534b647194bbe06dfdee751f701f63f84116de12f42f9804b3",
+        "final": "a5f8fbd223a2b50bbc54a6496a3d07013cbdc344b7e848314ba0e45f91772d22",
+        "loss": [
+          107.848005,
+          87.235313,
+          75.060836,
+          65.176328,
+          59.60962,
+          56.304736,
+          53.422005,
+          51.752344
+        ],
+        "parameters": 2391,
+        "steps": 96,
+        "checkpoint_sha256": "983e7f1201b570aedac2773146fb614a0f349dc60fadf42fab152d7672ce6129"
+      }
+    },
+    "pair_s1": {
+      "seed": 1,
+      "pretrained_sha256": "f051aa42c08f406f8c1234c2dd86b01b1e5c1f3211f08e6488f5092b379fe2da",
+      "ref_train_commit": "175c958ab4f88ec823127b10befa9c2049228bc7",
+      "A": {
+        "initial": "6fd3bf73c5943f27eb9989ad760457e563562fc1513c7e0c4e7727b84499f7d3",
+        "final": "24063a04e5a0798c35b30080ff4b4392fb6ddbf84fd26578988438f24a76153d",
+        "loss": [
+          113.314437,
+          82.910477,
+          73.571989,
+          66.841524,
+          62.532905,
+          59.726979,
+          58.226273,
+          56.074155
+        ],
+        "parameters": 2391,
+        "steps": 96,
+        "checkpoint_sha256": "fb9ee227e6adf6b92e4209b4c81a58e2377b7a3b63cd6e6b344a56b2b11d08fa"
+      },
+      "B": {
+        "initial": "6fd3bf73c5943f27eb9989ad760457e563562fc1513c7e0c4e7727b84499f7d3",
+        "final": "fa5e97acb9f8b827c00116dd693a3e1b3e5660bdf64120bcc35aa3145e11ab75",
+        "loss": [
+          115.850349,
+          96.078231,
+          84.979871,
+          74.148695,
+          67.525362,
+          62.783167,
+          60.568626,
+          58.013174
+        ],
+        "parameters": 2391,
+        "steps": 96,
+        "checkpoint_sha256": "a3a6e01683a6c0331f1656da7bc9449ca0b1d701f978d0f0d6fcf4ac50f56740"
+      }
+    },
+    "pair_s2": {
+      "seed": 2,
+      "pretrained_sha256": "f6075ed1dc7f4c7fa53cfb0674625d7a1b343e93ea4fd404144f3bf67415e78c",
+      "ref_train_commit": "175c958ab4f88ec823127b10befa9c2049228bc7",
+      "A": {
+        "initial": "8507b72421d04f6e7185784a0b90569f0579cfb40c650fa7d39b6b7b8df946e4",
+        "final": "d9d48fdc240a2121ec9a5fe9a9aaf632706e9ddb9e3160b1a49feb25969d062a",
+        "loss": [
+          93.019086,
+          66.626785,
+          62.805384,
+          58.478668,
+          56.509338,
+          55.152035,
+          53.810951,
+          52.858639
+        ],
+        "parameters": 2391,
+        "steps": 96,
+        "checkpoint_sha256": "a5234d10eb504cd6ef0d7c5d62674030532f7e4704a952315e33b3c2fbe76bdb"
+      },
+      "B": {
+        "initial": "8507b72421d04f6e7185784a0b90569f0579cfb40c650fa7d39b6b7b8df946e4",
+        "final": "7dacb11a63b8c5a344c3cbae1ef66f9463257337f9051a9e023f8f7548b4a1d7",
+        "loss": [
+          93.312609,
+          67.959485,
+          63.827584,
+          59.614112,
+          57.708194,
+          56.339938,
+          55.199948,
+          54.259344
+        ],
+        "parameters": 2391,
+        "steps": 96,
+        "checkpoint_sha256": "5b758b59b9d8729a2c85e96a1b68a5447795394c167650b3b3564bac61727089"
+      }
+    }
+  },
+  "dependencies": {
+    "run_reference.py": "868b3df9fdb763a9895098fda61a09b3e90b9bd07362a6a7a03145760b4880fb",
+    "reference_input.py": "336a2761ae5ed74c8b0e7b4d01f75644964344f95b4e3d96b38452bfe7e50efd",
+    "score_val_geometry.py": "5b226cbb59a4b873b555246d37c96ef31035674fa677cd0cc2e0863d07cba1ae",
+    "score_reference.py": "6b4c71ee513d9920e0410c2cd1b7cfc1ac97465b56b60b1d06ae96764b33072a",
+    "shift_baseline.py": "ea9fefc4d0bd042de9655f8b146620e5f7510590834ab5507f29c139767842eb"
+  },
+  "recovery_sha256": "8e7f76cb281480def33ac5f7bde70c30a0090892f265fc4284db322cfd29f7a2",
+  "freeze_sha256": "c4cd4455d343e13bb04b1593f87a19987e9f663da27ec778d80fb909057d00c8",
+  "thresholds": {
+    "F0": 0.3968818783760071,
+    "A0": 0.8708065152168274,
+    "B0": 0.22783689200878143,
+    "movement": 1.0,
+    "F1": 0.42856237292289734,
+    "A1": 1.0000000000000002,
+    "B1": 0.31675857305526733,
+    "F2": 0.21114739775657654,
+    "A2": 0.8295117020606995,
+    "B2": 0.5760517716407776
+  },
+  "test_sha256": "68f9578f81c5278a32b2bab8af7fcb4b0af87e902e2085ccb6d9c189f5fb5d70",
+  "raw_sha256": {
+    "pair_s0.json": "a0157132f3ba34451fc9c66fb5f29ffac759cc526f9d2881053869a1d11a31a2",
+    "pair_s1.json": "df9b601df5ecef5ff747d4d88102a8ae6a43844444032479dd89b43930a86762",
+    "pair_s2.json": "ff9d4112e3b67844506f58d63f080065091d208d9445261eaa9698437d2a4369"
+  },
+  "finished": "2026-12-19T14:52:34+00:00"
+}

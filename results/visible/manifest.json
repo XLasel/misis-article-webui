@@ -1,0 +1,1874 @@
+[
+  {
+    "url": "https://mathnet.ru",
+    "width": 377,
+    "step": 50,
+    "y": 96,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "67b89d19d8417fe372c606463dc4e865a95b0a27b53d2fccd9d46b7bf3067562",
+      "good": "5b538d6a39d01137643f3fc8a185b26441069c5adfc87c466303201b23e2c8d4",
+      "bad": "cdd8c3df4f49d73811ec1e3e08829c2101fd6cc4637497620dfe1906542cf240",
+      "near": "671026426d27f317f123af7f8d8692a2acf19f55771690bfd9dff7b684619613",
+      "far": "ffb83bcbf7191992eb55e5d6db6dcbc2d66892c36e23c67af1c0342dbe86a337",
+      "back": "cdd8c3df4f49d73811ec1e3e08829c2101fd6cc4637497620dfe1906542cf240",
+      "keys": "2d68f31e4bd56fd9ee90e2993c6034045e4fc876c72d3763d763e0876fb15b35",
+      "good2": "5b538d6a39d01137643f3fc8a185b26441069c5adfc87c466303201b23e2c8d4",
+      "bad2": "cdd8c3df4f49d73811ec1e3e08829c2101fd6cc4637497620dfe1906542cf240",
+      "near2": "671026426d27f317f123af7f8d8692a2acf19f55771690bfd9dff7b684619613",
+      "far2": "ffb83bcbf7191992eb55e5d6db6dcbc2d66892c36e23c67af1c0342dbe86a337",
+      "back2": "cdd8c3df4f49d73811ec1e3e08829c2101fd6cc4637497620dfe1906542cf240",
+      "keys2": "2d68f31e4bd56fd9ee90e2993c6034045e4fc876c72d3763d763e0876fb15b35"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:18:43.650178+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:18:54.529293+00:00",
+        "status": 200
+      }
+    ],
+    "id": "a2",
+    "text": "ПЕРСОНАЛИИ",
+    "note": "Справа пропадают последние буквы пункта меню. Первый сдвиг открывает их и начало следующего пункта.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      298,
+      88,
+      97,
+      15
+    ],
+    "good_box": [
+      298,
+      88,
+      97,
+      15
+    ],
+    "repeat_good": [
+      298,
+      88,
+      97,
+      15
+    ],
+    "box": [
+      298,
+      88,
+      79,
+      15
+    ],
+    "repeat_box": [
+      298,
+      88,
+      79,
+      15
+    ]
+  },
+  {
+    "url": "https://physbook.ru",
+    "width": 800,
+    "step": 89,
+    "y": 79,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "6a983a9ab6d5f1ee3ed96ce13b3f13510c79a16ba1d03aae66ba6c7a79db249a",
+      "good": "be67a8eb9fe24c09601e0cc86d45729d16d75300855ae9720b4ad2c3f51a1ba1",
+      "bad": "085c105f084ddfa60a10ca570f28b001fe2cfe645239686b475cb0f4174b8c6d",
+      "near": "86796dfef0b91977039f25c47b8228059bfa5e31fb4bf6333432c38f0010d64d",
+      "far": "8921a3667316329e2c6675f46319b1792b9db2276863ec1fe0dc02af3cdd9c2a",
+      "back": "3d04ff06d7e1e236cb9cc845012e3bab2c17d51b36f8ac4898a29d49f10a17a5",
+      "keys": "3d04ff06d7e1e236cb9cc845012e3bab2c17d51b36f8ac4898a29d49f10a17a5",
+      "good2": "be67a8eb9fe24c09601e0cc86d45729d16d75300855ae9720b4ad2c3f51a1ba1",
+      "bad2": "085c105f084ddfa60a10ca570f28b001fe2cfe645239686b475cb0f4174b8c6d",
+      "near2": "86796dfef0b91977039f25c47b8228059bfa5e31fb4bf6333432c38f0010d64d",
+      "far2": "8921a3667316329e2c6675f46319b1792b9db2276863ec1fe0dc02af3cdd9c2a",
+      "back2": "3d04ff06d7e1e236cb9cc845012e3bab2c17d51b36f8ac4898a29d49f10a17a5",
+      "keys2": "3d04ff06d7e1e236cb9cc845012e3bab2c17d51b36f8ac4898a29d49f10a17a5"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:19:54.258945+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:20:14.100372+00:00",
+        "status": 200
+      }
+    ],
+    "id": "b15",
+    "text": "PhysBook:Электронный учебник физики",
+    "note": "Заголовок обрывается внутри светлой области. После короткого сдвига всё ещё недостаёт последней буквы. Длинный сдвиг открывает её, а боковая колонка остаётся на месте.",
+    "access": "readable",
+    "proof": [
+      [
+        "far"
+      ],
+      [
+        "far"
+      ]
+    ],
+    "ok_box": [
+      172,
+      61,
+      685,
+      37
+    ],
+    "good_box": [
+      172,
+      61,
+      685,
+      37
+    ],
+    "repeat_good": [
+      172,
+      61,
+      685,
+      37
+    ],
+    "box": [
+      172,
+      61,
+      598,
+      37
+    ],
+    "repeat_box": [
+      172,
+      61,
+      598,
+      37
+    ]
+  },
+  {
+    "url": "https://hrono.ru",
+    "width": 522,
+    "step": 62,
+    "y": 711,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "ae6699f8de4a62730976f16a0892cda33ef0789f0ae5665dfa60e4330cc6e059",
+      "good": "b16927f4fc407c99dc2de665a500ae769b21084b666897e23b6a8da298896320",
+      "bad": "8c90cb9451e86c30b5d742c921c9a01cb29359156b4d6e9e77a420ad504ae407",
+      "near": "4a1daa9024509c95251be7b0236acf53554cde64e91274e3d8cfd9f08002308d",
+      "far": "6a02a96b5a52f9ee4ff58212d84baadc5248fbb16c847b0a899a8068325a1c7b",
+      "back": "8c90cb9451e86c30b5d742c921c9a01cb29359156b4d6e9e77a420ad504ae407",
+      "keys": "17e53a7ca5dad2c07dc00775fc1d94717646683b1a8dc1d1c253868785c477cf",
+      "good2": "1de3055c0c08983cf0f68a803fe849398a1a9d8eb5e5a616749f70b833de418d",
+      "bad2": "3f63c14f4e6e4f9c2f957411bfaa7f2c0f47b5bcd9f66e4e188098870f9a78ff",
+      "near2": "48c6ac2f4b756e4411c4eb80c41babf24d86777b845a03fcc2d4d352a4e5ee0c",
+      "far2": "c142da6be15b83460c47c7ed56fb6c5c49ad0ad624a8e015f4a268ceb88a0966",
+      "back2": "3f63c14f4e6e4f9c2f957411bfaa7f2c0f47b5bcd9f66e4e188098870f9a78ff",
+      "keys2": "f4165a6c06bd1804cf5c70a6b0615b7334219d342269e5c9d6ef02ecacf42a23"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:18:52.877897+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:19:12.964073+00:00",
+        "status": 200
+      }
+    ],
+    "id": "a28",
+    "text": "Популярные страницы этой недели:",
+    "note": "Появляется конец слова «недели» и двоеточие. При повторной загрузке строка сместилась вправо.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      287,
+      702,
+      266,
+      19
+    ],
+    "good_box": [
+      287,
+      702,
+      266,
+      19
+    ],
+    "repeat_good": [
+      294,
+      702,
+      266,
+      19
+    ],
+    "box": [
+      287,
+      702,
+      235,
+      19
+    ],
+    "repeat_box": [
+      294,
+      702,
+      228,
+      19
+    ]
+  },
+  {
+    "url": "https://klassika.ru",
+    "width": 354,
+    "step": 40,
+    "y": 257,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "fe0435f38027ab41f86bf2524ea2971bfcc85fcc0b36357fd37a9309430766e2",
+      "good": "21bb572d739f9eeef985a0cee8ab78ddf6a3867eaf846cf69efca897524f1fe7",
+      "bad": "a0bee84830d77fcccd1202f63ee5910dbd809ff1f73406d4a74d0a59081d57ec",
+      "near": "893b25f2e8bcab11b8fcfa7eca12ea81b3f9025267a7abbe328f17ca3ad8bc4c",
+      "far": "b88a4f2643b84db39e24c862ca32f0fceac5a58b25ee2cfcd54f3a3db1daf644",
+      "back": "a0bee84830d77fcccd1202f63ee5910dbd809ff1f73406d4a74d0a59081d57ec",
+      "keys": "b88a4f2643b84db39e24c862ca32f0fceac5a58b25ee2cfcd54f3a3db1daf644",
+      "good2": "4d5aa685feceb4da54bf5845107a4ff0fb33a99363220e4f96f4981a0bb3db7f",
+      "bad2": "a0bee84830d77fcccd1202f63ee5910dbd809ff1f73406d4a74d0a59081d57ec",
+      "near2": "893b25f2e8bcab11b8fcfa7eca12ea81b3f9025267a7abbe328f17ca3ad8bc4c",
+      "far2": "b88a4f2643b84db39e24c862ca32f0fceac5a58b25ee2cfcd54f3a3db1daf644",
+      "back2": "a0bee84830d77fcccd1202f63ee5910dbd809ff1f73406d4a74d0a59081d57ec",
+      "keys2": "b88a4f2643b84db39e24c862ca32f0fceac5a58b25ee2cfcd54f3a3db1daf644"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:21:13.900049+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:21:39.175136+00:00",
+        "status": 200
+      }
+    ],
+    "id": "c33",
+    "text": "Писатели:",
+    "note": "Заголовок правого столбца уходит ниже и теряет окончание. Обе прокрутки возвращают слово целиком.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      247,
+      227,
+      129,
+      25
+    ],
+    "good_box": [
+      247,
+      227,
+      129,
+      25
+    ],
+    "repeat_good": [
+      247,
+      227,
+      129,
+      25
+    ],
+    "box": [
+      247,
+      243,
+      107,
+      25
+    ],
+    "repeat_box": [
+      247,
+      243,
+      107,
+      25
+    ]
+  },
+  {
+    "url": "https://ras.ru",
+    "width": 368,
+    "step": 52,
+    "y": 249,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "d745e106873fc2f3ef11d3419faa4dcf5f67348dde12113db2a4e7ed0ce65374",
+      "good": "0433a7d78aa6d1190f32e0f7775d54b0aeeab8e93b71ec1510c37b571935273d",
+      "bad": "2e1a6a814f92b0557a4c2c2b040e0d490a41c6d6aa11890a38ccbed711e2908b",
+      "near": "5688e019b98a32ac38c7a3b1211a3cf54b07cbc421e9d8e9cbe47e93ee9796a7",
+      "far": "6d942500cfa5da6f67bac7458f20c6d2665b7e6d295663cbf8af05e749017a2a",
+      "back": "2e1a6a814f92b0557a4c2c2b040e0d490a41c6d6aa11890a38ccbed711e2908b",
+      "keys": "6d942500cfa5da6f67bac7458f20c6d2665b7e6d295663cbf8af05e749017a2a",
+      "good2": "91ddf658cde9338ed6852c8eb582c79f358596fdb0d325f17738eb0f9b437d92",
+      "bad2": "fce383eea3e9a34258551fe2108bb6ad4d5ea34fd9f914d99e4dfe478a1ac328",
+      "near2": "5688e019b98a32ac38c7a3b1211a3cf54b07cbc421e9d8e9cbe47e93ee9796a7",
+      "far2": "6d942500cfa5da6f67bac7458f20c6d2665b7e6d295663cbf8af05e749017a2a",
+      "back2": "2e1a6a814f92b0557a4c2c2b040e0d490a41c6d6aa11890a38ccbed711e2908b",
+      "keys2": "6d942500cfa5da6f67bac7458f20c6d2665b7e6d295663cbf8af05e749017a2a"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:19:21.408318+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:19:29.704924+00:00",
+        "status": 200
+      }
+    ],
+    "id": "a72",
+    "text": "Структура РАН",
+    "note": "Сдвиг открывает последнюю букву сокращения и часть следующего пункта меню.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      270,
+      242,
+      109,
+      17
+    ],
+    "good_box": [
+      270,
+      242,
+      109,
+      17
+    ],
+    "repeat_good": [
+      270,
+      242,
+      109,
+      17
+    ],
+    "box": [
+      270,
+      242,
+      98,
+      17
+    ],
+    "repeat_box": [
+      270,
+      242,
+      98,
+      17
+    ]
+  },
+  {
+    "url": "https://chemport.ru",
+    "width": 397,
+    "step": 54,
+    "y": 267,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "1e6457870f76a367a42be75d7da01cf141b988e8cb4d94e30834ea4901ed6c6e",
+      "good": "f900ffff60acc5b70472928e2c622e9e39fefdb45085748417d8b38da1e92e13",
+      "bad": "f3fb3c77547ea2e3a6f6b956af4c6ca6da988076e927e2e8cb3770cf6bdd5524",
+      "near": "ccbf225dacf37320312a6246a18d882ab6f3db2789b1c6dc785cafbeed2260bc",
+      "far": "239be3f168157107703c29a54462a74a28b74b6d3153ffa473f85d92597abff0",
+      "back": "f3fb3c77547ea2e3a6f6b956af4c6ca6da988076e927e2e8cb3770cf6bdd5524",
+      "keys": "c503e674a3770584fba25e19e17b8380b87c24a97dc0aea8140d836c448cb302",
+      "good2": "f900ffff60acc5b70472928e2c622e9e39fefdb45085748417d8b38da1e92e13",
+      "bad2": "f3fb3c77547ea2e3a6f6b956af4c6ca6da988076e927e2e8cb3770cf6bdd5524",
+      "near2": "ccbf225dacf37320312a6246a18d882ab6f3db2789b1c6dc785cafbeed2260bc",
+      "far2": "239be3f168157107703c29a54462a74a28b74b6d3153ffa473f85d92597abff0",
+      "back2": "f3fb3c77547ea2e3a6f6b956af4c6ca6da988076e927e2e8cb3770cf6bdd5524",
+      "keys2": "c503e674a3770584fba25e19e17b8380b87c24a97dc0aea8140d836c448cb302"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:19:54.204451+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:20:13.628621+00:00",
+        "status": 200
+      }
+    ],
+    "id": "b88",
+    "text": "ХИМИЯ: НОВОСТИ ФУНДАМЕНТАЛЬНОЙ И ПРИКЛАДНОЙ НАУКИ",
+    "note": "После прокрутки видны слово «НАУКИ» и значок RSS.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      38,
+      259,
+      394,
+      16
+    ],
+    "good_box": [
+      38,
+      259,
+      394,
+      16
+    ],
+    "repeat_good": [
+      38,
+      259,
+      394,
+      16
+    ],
+    "box": [
+      38,
+      259,
+      359,
+      16
+    ],
+    "repeat_box": [
+      38,
+      259,
+      359,
+      16
+    ]
+  },
+  {
+    "url": "https://ptu.ru",
+    "width": 438,
+    "step": 60,
+    "y": 519,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "3e666332ffeb7dc39a0da382fc03bfdab73a9e83014385d182b5c64040f12a8f",
+      "good": "426f7e9494ea4d7108a5d35533b0753abb03c1853b224e5b2b66150f42af30fc",
+      "bad": "b376c31d9803a30cac1504d998ff591f0a96080d59dc450eda54e8b82181d29b",
+      "near": "1a554d09c1f4748bb6e9f7d7291ad1a5a23cad5dfdcaefdc81c239cccb06e60a",
+      "far": "ddfdddadbf07430f17c54c479cae2c48aa82fdfcb423c139aa41ec4a99217a3e",
+      "back": "b544b22ee4fed04866d46c3a27c57aa3de8fa216d5139da417e0ce75dbe36f7f",
+      "keys": "8729e9e635a51c466161332479cbb2385d4f75cbd76b54b3469d415248d616fb",
+      "good2": "5b2d1b09d759e0a0b9adf426634fe8149dbc07ad657a9d755332bc77cae84a7d",
+      "bad2": "9eeee1f209ab8c230119c496443eb9b195a9195a1af30a31f612cf40ba8813e8",
+      "near2": "0b03ac222f728e518ad0a153bea79e68190d63cd51a6e19c487f954fb72e80ea",
+      "far2": "34afdec843462ed566c697d07f770fee6eeaf34e5245320a7a3a0707996bf679",
+      "back2": "e122b85e93c51aa0e93cdd09416859f3161c54ef119df97591b24e3bb9c81d6c",
+      "keys2": "5818d9b10594ec7c789feeecbf4a58a8d20e0c9ef72ecef9415a301b4e3dc4fd"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:19:46.534218+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:20:06.889773+00:00",
+        "status": 200
+      }
+    ],
+    "id": "a100",
+    "text": "РТИ, АСБЕСТ, ПАРОНИТ",
+    "note": "Короткий сдвиг возвращает конец слова «ПАРОНИТ».",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      204,
+      508,
+      272,
+      28
+    ],
+    "good_box": [
+      204,
+      508,
+      272,
+      28
+    ],
+    "repeat_good": [
+      204,
+      508,
+      272,
+      28
+    ],
+    "box": [
+      204,
+      508,
+      234,
+      28
+    ],
+    "repeat_box": [
+      204,
+      508,
+      234,
+      28
+    ]
+  },
+  {
+    "url": "https://ruchess.ru",
+    "width": 581,
+    "step": 63,
+    "y": 13,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "9caacc1fc00da3da17ba2292ce8f9ccf46f1453b00e0e544340832bfb2836368",
+      "good": "4714483b259ad7bb842fd7f0c527bbb315c6c420d9a70318e953ebe72f29b8b5",
+      "bad": "e6d9abcc6426918dd2db1af0c3519d2d0cb13ddbde3fb6bacb3b81fca87a92ef",
+      "near": "0953d1cc84eac5d2fb5506b3eb5449a46757e4530cc31693023c0044cb4718b4",
+      "far": "2ebbb448ca336f227313dd828489cd06bda54de670f349d29782bb0712ae32a7",
+      "back": "085097bba0483391f10c05f73d912b24a70084e6ce992ebb414c0c5e3175ac90",
+      "keys": "9f5dc47dd49f5982568bcfb5b6d9fbf1a2aad81f3dafd8399327d8bd55da5706",
+      "good2": "58e23ad7664798ff644584ea7461a7877a32e7759040dc75ae05051fd68650a8",
+      "bad2": "de1bdac57a63c18cbef97246a9aa324d7fca304b289425584989bc29b3396288",
+      "near2": "a7e0add9246af956833e0a5e7f7227c075b01450236300fdb6c22bffdcaa12fe",
+      "far2": "568dd7a60fefe2b1cbaefe646b302bba854248a06551d15680f925334f9e34b8",
+      "back2": "f574c40723ce087e7869bf198b8851d6fa221e22b06a94bc90ad8c1e24f368ee",
+      "keys2": "9f0fc53f5b27bea02e02666752f760ba80c4eb9e80e6ba08e38e433477b0679a"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:21:41.987222+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:21:50.674731+00:00",
+        "status": 200
+      }
+    ],
+    "id": "e120",
+    "text": "ШАХМАТНЫЙ ВСЕОБУЧ",
+    "note": "В верхней строке возвращается окончание «ВСЕОБУЧ». Значок в соседнем пункте меняется между загрузками.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      464,
+      5,
+      149,
+      16
+    ],
+    "good_box": [
+      464,
+      5,
+      149,
+      16
+    ],
+    "repeat_good": [
+      464,
+      5,
+      149,
+      16
+    ],
+    "box": [
+      464,
+      5,
+      117,
+      16
+    ],
+    "repeat_box": [
+      464,
+      5,
+      117,
+      16
+    ]
+  },
+  {
+    "url": "https://badminton.ru",
+    "width": 519,
+    "step": 64,
+    "y": 270,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "b2b4e9b94d7c8ca1c070a4bb3eb44a3b55fb14d7d78cb003e90a8ac6058bf051",
+      "good": "1913bfc4af7ec07d9855f54697d3b16c031144c46f18656033d577fded75c9cd",
+      "bad": "9368345b3f08e081c0a742b6e98d2fc21d8f2cc0dd922c9b47935af03e0a3ea8",
+      "near": "4711c95fc081fdd7b44dadb2ecc97fcf210a245d835bfbe61f267c364465ef03",
+      "far": "0d6f057d531cfec2ed9bd8599252b51030c4703c17b861dab954e3e9e20abc73",
+      "back": "9368345b3f08e081c0a742b6e98d2fc21d8f2cc0dd922c9b47935af03e0a3ea8",
+      "keys": "76f2eaeeb2a2dc857cb28ebe449f433fb7c5c3a8428f4406271c1b8cfca3a74e",
+      "good2": "eaabb43a9a48bba10a03fd9159aa32b0d710acc164fe7c3eb489cf261e8e30aa",
+      "bad2": "b33bb5e2f4242617f9e166999a41d3c9921ba39591cfa0111cbd7b7501435cd3",
+      "near2": "8449f6812d8b31e2f2c82e57b0909a70573d9878737e5d9c023dd708bcd76326",
+      "far2": "8137f67c5a4ad362acc65e40f7739cb892e75aa8090b446bd867ffed43c2a525",
+      "back2": "b33bb5e2f4242617f9e166999a41d3c9921ba39591cfa0111cbd7b7501435cd3",
+      "keys2": "d824e31952b3bd3fff2acc862d039aef63ecb76c1b8ea976e4c0e2a08bf97f2a"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:20:27.589252+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:20:47.438966+00:00",
+        "status": 200
+      }
+    ],
+    "id": "a135",
+    "text": "Чемпионат России среди ветеранов 2026",
+    "note": "Сдвиг открывает последние буквы слова «ветеранов» и год.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      241,
+      260,
+      333,
+      22
+    ],
+    "good_box": [
+      241,
+      260,
+      333,
+      22
+    ],
+    "repeat_good": [
+      241,
+      260,
+      333,
+      22
+    ],
+    "box": [
+      241,
+      260,
+      278,
+      22
+    ],
+    "repeat_box": [
+      241,
+      260,
+      278,
+      22
+    ]
+  },
+  {
+    "url": "https://atp-lesnoy.ru/prays-list-na-uslugi-po-remontu-avtomobiley",
+    "width": 527,
+    "step": 56,
+    "y": 263,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "d62a74da22557b028f3f4e022be33697a3ccac47d6281fcaa190c591a10ec55f",
+      "good": "18c95a36832bcd40d9e91eb3bd4e1b78085c6175caaf04ab8c297bd58f83f4c1",
+      "bad": "3ba949a0e4bdd5234c9fca9e974fa6ca5fd0b593e28ce0696432a4fdc9bda490",
+      "near": "fa05cdbfc733343dddf52b1f2cef235ddc95570324d9ef666937e852d16f1b75",
+      "far": "6629a694195cfcc64ad1f3f05a37d6b3fc5459bd697a7281015122cc4da8f99e",
+      "back": "3ba949a0e4bdd5234c9fca9e974fa6ca5fd0b593e28ce0696432a4fdc9bda490",
+      "keys": "b05eb60a853f89fc65235cf566178e6c7d2246eb22c65df890a86cdc3aecac18",
+      "good2": "18c95a36832bcd40d9e91eb3bd4e1b78085c6175caaf04ab8c297bd58f83f4c1",
+      "bad2": "3ba949a0e4bdd5234c9fca9e974fa6ca5fd0b593e28ce0696432a4fdc9bda490",
+      "near2": "fa05cdbfc733343dddf52b1f2cef235ddc95570324d9ef666937e852d16f1b75",
+      "far2": "6629a694195cfcc64ad1f3f05a37d6b3fc5459bd697a7281015122cc4da8f99e",
+      "back2": "3ba949a0e4bdd5234c9fca9e974fa6ca5fd0b593e28ce0696432a4fdc9bda490",
+      "keys2": "b05eb60a853f89fc65235cf566178e6c7d2246eb22c65df890a86cdc3aecac18"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:20:20.599807+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:20:28.298831+00:00",
+        "status": 200
+      }
+    ],
+    "id": "a151",
+    "text": "Прайс лист на услуги по ремонту автомобилей",
+    "note": "Восстанавливается конец слова «автомобилей».",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      28,
+      250,
+      531,
+      29
+    ],
+    "good_box": [
+      28,
+      250,
+      531,
+      29
+    ],
+    "repeat_good": [
+      28,
+      250,
+      531,
+      29
+    ],
+    "box": [
+      28,
+      250,
+      499,
+      29
+    ],
+    "repeat_box": [
+      28,
+      250,
+      499,
+      29
+    ]
+  },
+  {
+    "url": "https://www.shtspt.ru/student/rezhim-i-grafik-raboty/",
+    "width": 371,
+    "step": 52,
+    "y": 575,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "29d7479081a644546ff048cd0632c77ddf7e04abbfa059d1e50b486779e20fc8",
+      "good": "f2e20d3c80f937d1b51d65f46b8d0b1b403e0c0d9a45ff72d52774fb0968b04b",
+      "bad": "03e04df7b4b361b6997eb571699163350f911427666ce174823875bbb9fb70e9",
+      "near": "03e04df7b4b361b6997eb571699163350f911427666ce174823875bbb9fb70e9",
+      "far": "03e04df7b4b361b6997eb571699163350f911427666ce174823875bbb9fb70e9",
+      "back": "03e04df7b4b361b6997eb571699163350f911427666ce174823875bbb9fb70e9",
+      "keys": "03e04df7b4b361b6997eb571699163350f911427666ce174823875bbb9fb70e9",
+      "good2": "f2e20d3c80f937d1b51d65f46b8d0b1b403e0c0d9a45ff72d52774fb0968b04b",
+      "bad2": "03e04df7b4b361b6997eb571699163350f911427666ce174823875bbb9fb70e9",
+      "near2": "03e04df7b4b361b6997eb571699163350f911427666ce174823875bbb9fb70e9",
+      "far2": "03e04df7b4b361b6997eb571699163350f911427666ce174823875bbb9fb70e9",
+      "back2": "03e04df7b4b361b6997eb571699163350f911427666ce174823875bbb9fb70e9",
+      "keys2": "03e04df7b4b361b6997eb571699163350f911427666ce174823875bbb9fb70e9"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:20:21.012672+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:20:28.783555+00:00",
+        "status": 200
+      }
+    ],
+    "id": "b166",
+    "text": "понедельник - классный час",
+    "note": "В расписании после «классный» не видно «час». Оба направления колеса и клавиша оставляют строку в том же положении.",
+    "access": "hidden",
+    "proof": [
+      [],
+      []
+    ],
+    "ok_box": [
+      169,
+      562,
+      238,
+      24
+    ],
+    "good_box": [
+      167,
+      562,
+      238,
+      24
+    ],
+    "repeat_good": [
+      167,
+      562,
+      238,
+      24
+    ],
+    "box": [
+      167,
+      562,
+      204,
+      24
+    ],
+    "repeat_box": [
+      167,
+      562,
+      204,
+      24
+    ]
+  },
+  {
+    "url": "https://mrsu.ru/ru/university/library/resources/",
+    "width": 354,
+    "step": 54,
+    "y": 110,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "2ff987d2c6092df3039e2d7a4af78d5c748eddbfb6313b83339ab9866ba3cb69",
+      "good": "8004db172afcd7d67ba8b69b9835b3b26e3eac9c94c76697d2c8c83950419442",
+      "bad": "ff693c388a3a18e2c05562299cf5448d74729c075431b540db62e2936a12c1e9",
+      "near": "31f7b7253a991bd20889b6f55a7ffe681bb63cf72a13faa92a071d983a9a1621",
+      "far": "8f5f06a8e761be6f0384e7e8d8f1c38900ab4a0687bd57aa9ee3daacaa8f3ddb",
+      "back": "ff693c388a3a18e2c05562299cf5448d74729c075431b540db62e2936a12c1e9",
+      "keys": "ff693c388a3a18e2c05562299cf5448d74729c075431b540db62e2936a12c1e9",
+      "good2": "8004db172afcd7d67ba8b69b9835b3b26e3eac9c94c76697d2c8c83950419442",
+      "bad2": "ff693c388a3a18e2c05562299cf5448d74729c075431b540db62e2936a12c1e9",
+      "near2": "31f7b7253a991bd20889b6f55a7ffe681bb63cf72a13faa92a071d983a9a1621",
+      "far2": "8f5f06a8e761be6f0384e7e8d8f1c38900ab4a0687bd57aa9ee3daacaa8f3ddb",
+      "back2": "ff693c388a3a18e2c05562299cf5448d74729c075431b540db62e2936a12c1e9",
+      "keys2": "ff693c388a3a18e2c05562299cf5448d74729c075431b540db62e2936a12c1e9"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:21:25.792732+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:21:34.928096+00:00",
+        "status": 200
+      }
+    ],
+    "id": "d167",
+    "text": "Университет",
+    "note": "Короткий сдвиг меню открывает название полностью. Клавиша вправо не сдвигает меню.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far"
+      ],
+      [
+        "near",
+        "far"
+      ]
+    ],
+    "ok_box": [
+      270,
+      98,
+      116,
+      24
+    ],
+    "good_box": [
+      270,
+      98,
+      116,
+      24
+    ],
+    "repeat_good": [
+      270,
+      98,
+      116,
+      24
+    ],
+    "box": [
+      270,
+      98,
+      84,
+      24
+    ],
+    "repeat_box": [
+      270,
+      98,
+      84,
+      24
+    ]
+  },
+  {
+    "url": "https://www.microsin.ru/adminstuff/hardware/smd-marking.html",
+    "width": 436,
+    "step": 58,
+    "y": 127,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "385b3bd98c6d560a591d9859c9337ccddc2e6cc416bc1d0ad04365d88bfac0ab",
+      "good": "8c2164e4f1fece4742b4d1a7102ddb63c0e50f8386fbbc68c48c6ab6604d7b04",
+      "bad": "fe6978d3f7e79e7640f8629ddc4b9421d40f886259c03e02a849ed4378496fb4",
+      "near": "fe59e3aa47325924ad1f6afc3ce917fc4204849aa28e4d1cd7ec0b246e972a1a",
+      "far": "f3f9d3b5d7e48f885e541984850b902d8130ee1748264f581e8e6de4280a772f",
+      "back": "fe6978d3f7e79e7640f8629ddc4b9421d40f886259c03e02a849ed4378496fb4",
+      "keys": "e91afc144203508fa77c339154a4750bac8520100f17f6923265eb3d0de7c3b8",
+      "good2": "6cea3ee15dec8d2dab51d4194fb88310670364746a9f522a7bb7abd654fbe861",
+      "bad2": "166067beb5b27de8397b578b51c82c7fa447b51d13b1b5e3238c8e44311a7a3b",
+      "near2": "4871191c04b7fb19ef2b674c6845335872a682655a973569b44f94d25c8b59e7",
+      "far2": "f3f9d3b5d7e48f885e541984850b902d8130ee1748264f581e8e6de4280a772f",
+      "back2": "166067beb5b27de8397b578b51c82c7fa447b51d13b1b5e3238c8e44311a7a3b",
+      "keys2": "e91afc144203508fa77c339154a4750bac8520100f17f6923265eb3d0de7c3b8"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:20:46.726962+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:21:06.350221+00:00",
+        "status": 200
+      }
+    ],
+    "id": "a213",
+    "text": "АДМИНИСТРИРОВАНИЕ",
+    "note": "Последняя буква пункта меню видна после короткой прокрутки.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      288,
+      119,
+      157,
+      16
+    ],
+    "good_box": [
+      288,
+      119,
+      157,
+      16
+    ],
+    "repeat_good": [
+      288,
+      119,
+      157,
+      16
+    ],
+    "box": [
+      288,
+      119,
+      148,
+      16
+    ],
+    "repeat_box": [
+      288,
+      119,
+      148,
+      16
+    ]
+  },
+  {
+    "url": "https://www.pushkin.kubannet.ru/readers/uslugi/",
+    "width": 304,
+    "step": 44,
+    "y": 334,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "5abe4b0b538b7c363318d095f0297f90c1bae796c1a0d3179afb794ec3d4f3d5",
+      "good": "93b08d8106d308c8a70f809cfd76b7bfe77e6b88626759d17bf31bfdd2f8c44b",
+      "bad": "0d42b64da158ca07461248abb575f79af5a8330e3a4c95d6998dc1fb8440044c",
+      "near": "4ba01130dc384d233165f3f6c544e977f015df33b8c098c29e9a194160e0eff1",
+      "far": "dd0f1910207e980e84e3ef1c3a1c84f4747ba51f10dc0fa36a75cebfa35a198d",
+      "back": "0d42b64da158ca07461248abb575f79af5a8330e3a4c95d6998dc1fb8440044c",
+      "keys": "dd0f1910207e980e84e3ef1c3a1c84f4747ba51f10dc0fa36a75cebfa35a198d",
+      "good2": "2661bdb659101dd68ba9f54caad71eed634e4bb8fe9d590a2ac9e9f411a364a9",
+      "bad2": "5d7e04f20ef505572f7c53ada6715c5b3788937e9b00bcf8422159d131e03f12",
+      "near2": "6a27cf63c47f900ff7b4db4f9247a5282ae8271b13a78a7706ce361a080bbb38",
+      "far2": "8e6700694631ba7d3a95aef8d5e30484f75189ef9c6c93165dde5ae5e87518cc",
+      "back2": "5d7e04f20ef505572f7c53ada6715c5b3788937e9b00bcf8422159d131e03f12",
+      "keys2": "8e6700694631ba7d3a95aef8d5e30484f75189ef9c6c93165dde5ae5e87518cc"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:23:39.233386+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:24:07.914617+00:00",
+        "status": 200
+      }
+    ],
+    "id": "g291",
+    "text": "Библиотека оказывает платные услуги",
+    "note": "Справа в блоке возвращается окончание «услуги». Вторую строку в цель не включали.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      51,
+      324,
+      288,
+      19
+    ],
+    "good_box": [
+      51,
+      324,
+      288,
+      19
+    ],
+    "repeat_good": [
+      51,
+      324,
+      288,
+      19
+    ],
+    "box": [
+      51,
+      324,
+      253,
+      19
+    ],
+    "repeat_box": [
+      51,
+      324,
+      253,
+      19
+    ]
+  },
+  {
+    "url": "https://www.ulspu.ru/sveden/struct/",
+    "width": 272,
+    "step": 38,
+    "y": 409,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "98dce85745c8b8b173800ad3232a6ec12962d831d70dcd7a3a9a3c7cd5bcbf13",
+      "good": "467671d9544e8fdf7075617cc3eb29ae72d2a4d7b50c9aadd4d389b40076170d",
+      "bad": "9680a5fbf2de3657e4fbd7ff8ec9fe7bb5bff64559855c02f5c6121bd0ff86dc",
+      "near": "933acc1f32456590c6394a32ccba7b8c4c84e1489ae3274df7892731c368cd8d",
+      "far": "933acc1f32456590c6394a32ccba7b8c4c84e1489ae3274df7892731c368cd8d",
+      "back": "9680a5fbf2de3657e4fbd7ff8ec9fe7bb5bff64559855c02f5c6121bd0ff86dc",
+      "keys": "933acc1f32456590c6394a32ccba7b8c4c84e1489ae3274df7892731c368cd8d",
+      "good2": "467671d9544e8fdf7075617cc3eb29ae72d2a4d7b50c9aadd4d389b40076170d",
+      "bad2": "9680a5fbf2de3657e4fbd7ff8ec9fe7bb5bff64559855c02f5c6121bd0ff86dc",
+      "near2": "933acc1f32456590c6394a32ccba7b8c4c84e1489ae3274df7892731c368cd8d",
+      "far2": "933acc1f32456590c6394a32ccba7b8c4c84e1489ae3274df7892731c368cd8d",
+      "back2": "9680a5fbf2de3657e4fbd7ff8ec9fe7bb5bff64559855c02f5c6121bd0ff86dc",
+      "keys2": "933acc1f32456590c6394a32ccba7b8c4c84e1489ae3274df7892731c368cd8d"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:21:10.312906+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:21:17.954217+00:00",
+        "status": 200
+      }
+    ],
+    "id": "d356",
+    "text": "образовательной",
+    "note": "В заголовке об организации последняя буква появляется после первого сдвига.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      13,
+      351,
+      285,
+      36
+    ],
+    "good_box": [
+      13,
+      390,
+      285,
+      36
+    ],
+    "repeat_good": [
+      13,
+      390,
+      285,
+      36
+    ],
+    "box": [
+      13,
+      390,
+      259,
+      36
+    ],
+    "repeat_box": [
+      13,
+      390,
+      259,
+      36
+    ]
+  },
+  {
+    "url": "https://www.sbmpei.ru/sveden/struct",
+    "width": 381,
+    "step": 58,
+    "y": 202,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "d01f39f52f03bc2d0431e05f2eec78e65a0a2d63f4b67eda99b3dc9e5cea0594",
+      "good": "684743cd41a9af21fbefc6aaffdbf786fe4b0783501600a2a38ecba3865d0ead",
+      "bad": "db54e3c1f34abce227dd4d68d3f2f013006d0bf867589c523d89e46733a111cd",
+      "near": "a0933525038dff0c652e750e88546af9b5e70c8f991c54e5ee62af5fb34b82fc",
+      "far": "d8e78388f7ca4aac470d0bc2a36bddb4643254d1318887d07a5b6fbf6ea5d89d",
+      "back": "90e2fe9060c12079ef863ff438292cc462abe0c3c72fc0f4054ce63d1b6dcff8",
+      "keys": "55f0df7961f1b053b635b7273a1fd9f7f6782fd2c936427e5adb760f16457241",
+      "good2": "8c2cbdf65edebb04a468a6c41da4526e3eefa3f92ca0f280b088a48b67392e0b",
+      "bad2": "8545d7b273f58a302c5731e72ac4ddab6f5e4d01afc37156385146226a151897",
+      "near2": "33017f9069075103a20e882d39f338eac77c71dff42ee906d507c1d1d1b3cad3",
+      "far2": "56e9c90c9a7f49329ea0aaf040032af2acdc36bc5dd02afcb2cfbf6a890f9fa6",
+      "back2": "8545d7b273f58a302c5731e72ac4ddab6f5e4d01afc37156385146226a151897",
+      "keys2": "e71d41a8d01e1188ff3c6f2f2cf682a5cbcf70f5fbe2677168dde2dd1c30b8eb"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:24:11.005015+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:24:31.517679+00:00",
+        "status": 200
+      }
+    ],
+    "id": "h365",
+    "text": "Сведения об образовательной организации",
+    "note": "У выделенного пункта после сдвига видно окончание слова «организации».",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      84,
+      192,
+      336,
+      22
+    ],
+    "good_box": [
+      84,
+      192,
+      336,
+      22
+    ],
+    "repeat_good": [
+      84,
+      192,
+      336,
+      22
+    ],
+    "box": [
+      84,
+      192,
+      297,
+      22
+    ],
+    "repeat_box": [
+      84,
+      192,
+      297,
+      22
+    ]
+  },
+  {
+    "url": "https://1spbgmu.ru/universitet/svedenn/struct",
+    "width": 320,
+    "step": 48,
+    "y": 182,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "5c35b41f47914d89d5647e1eb625de420872cac956b1ec21cab0b84a6fb26d90",
+      "good": "08ceaf2298d27f5728684e87e896fab60fa9ade86e7bff92812f8c22fe5fb400",
+      "bad": "120e6552a30f5144c2e4b4e82f53e1bc3e90dff0fcf12d21d195975e4071e47e",
+      "near": "120e6552a30f5144c2e4b4e82f53e1bc3e90dff0fcf12d21d195975e4071e47e",
+      "far": "120e6552a30f5144c2e4b4e82f53e1bc3e90dff0fcf12d21d195975e4071e47e",
+      "back": "120e6552a30f5144c2e4b4e82f53e1bc3e90dff0fcf12d21d195975e4071e47e",
+      "keys": "120e6552a30f5144c2e4b4e82f53e1bc3e90dff0fcf12d21d195975e4071e47e",
+      "good2": "08ceaf2298d27f5728684e87e896fab60fa9ade86e7bff92812f8c22fe5fb400",
+      "bad2": "120e6552a30f5144c2e4b4e82f53e1bc3e90dff0fcf12d21d195975e4071e47e",
+      "near2": "120e6552a30f5144c2e4b4e82f53e1bc3e90dff0fcf12d21d195975e4071e47e",
+      "far2": "120e6552a30f5144c2e4b4e82f53e1bc3e90dff0fcf12d21d195975e4071e47e",
+      "back2": "120e6552a30f5144c2e4b4e82f53e1bc3e90dff0fcf12d21d195975e4071e47e",
+      "keys2": "120e6552a30f5144c2e4b4e82f53e1bc3e90dff0fcf12d21d195975e4071e47e"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:21:42.264789+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:21:50.650023+00:00",
+        "status": 200
+      }
+    ],
+    "id": "e376",
+    "text": "Образование",
+    "note": "Край отсекает «е» в ссылке основной навигации. Положение строки не меняется.",
+    "access": "hidden",
+    "proof": [
+      [],
+      []
+    ],
+    "ok_box": [
+      239,
+      172,
+      91,
+      20
+    ],
+    "good_box": [
+      239,
+      172,
+      91,
+      20
+    ],
+    "repeat_good": [
+      239,
+      172,
+      91,
+      20
+    ],
+    "box": [
+      239,
+      172,
+      81,
+      20
+    ],
+    "repeat_box": [
+      239,
+      172,
+      81,
+      20
+    ]
+  },
+  {
+    "url": "https://www.arcticsu.ru/sveden/struct/",
+    "width": 243,
+    "step": 53,
+    "y": 441,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "7ccf98db598c09485d2f95e6e2a8df93da2d152b127aaf35ced206895bf1b831",
+      "good": "dca1ba0dbae7c8cf05eff3cfe7878b8284c916936b33f298e118c2efc1695f68",
+      "bad": "1c828209a7dfeb9007b0d740dbb55bcef4ca14f0d0fba76ebbf855950fe9f4cc",
+      "near": "9531a2b8822b9d781c80631b83b04c9ca8dbcaa102803140c31c94ca0a60f36f",
+      "far": "e68528131a1025d57d13f3a9c6a35d5de24936d5cf96601e6510e4c313d21cca",
+      "back": "1c828209a7dfeb9007b0d740dbb55bcef4ca14f0d0fba76ebbf855950fe9f4cc",
+      "keys": "71eca869d998533ae0b70bdc5df129fbe9962994006840d94d0ddb4d6cebac10",
+      "good2": "ba547b91f8ce9d60444cd460f39376fd3ba0e389095ecebf6e295aa686644eba",
+      "bad2": "1c828209a7dfeb9007b0d740dbb55bcef4ca14f0d0fba76ebbf855950fe9f4cc",
+      "near2": "9531a2b8822b9d781c80631b83b04c9ca8dbcaa102803140c31c94ca0a60f36f",
+      "far2": "e68528131a1025d57d13f3a9c6a35d5de24936d5cf96601e6510e4c313d21cca",
+      "back2": "1c828209a7dfeb9007b0d740dbb55bcef4ca14f0d0fba76ebbf855950fe9f4cc",
+      "keys2": "71eca869d998533ae0b70bdc5df129fbe9962994006840d94d0ddb4d6cebac10"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:23:26.026152+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:23:36.018454+00:00",
+        "status": 200
+      }
+    ],
+    "id": "h401",
+    "text": "ОБРАЗОВАТЕЛЬНОЙ",
+    "note": "Строка заголовка смещается вниз. Короткий сдвиг открывает окончание, длинный уводит всю строку влево.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "keys"
+      ],
+      [
+        "near",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      44,
+      346,
+      260,
+      27
+    ],
+    "good_box": [
+      18,
+      385,
+      258,
+      27
+    ],
+    "repeat_good": [
+      18,
+      385,
+      258,
+      27
+    ],
+    "box": [
+      12,
+      428,
+      231,
+      27
+    ],
+    "repeat_box": [
+      12,
+      428,
+      231,
+      27
+    ]
+  },
+  {
+    "url": "https://www.nizhgma.ru/sveden/struct/",
+    "width": 235,
+    "step": 51,
+    "y": 407,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "d5c18ab1ccfabe2d170c4e2411e54aef244e99efd04a537ae5806d207973ce29",
+      "good": "cdfa1461875658932c8475acc300d23252318b4a3d4138715329fce5ecb3244d",
+      "bad": "3bd66ecf7e3bc51885a7f4ae4c03a388a080ed2d9816917631ba3e3ee06bcc88",
+      "near": "816d3519f6808685afb41d5d570abb2e9e3f5a024bda5c2f05fe7d60674cabd2",
+      "far": "0e5105631243f0f4ae1f99a971bc0181cbf8b290edbb89ffa6dad7e4df7d945f",
+      "back": "3bd66ecf7e3bc51885a7f4ae4c03a388a080ed2d9816917631ba3e3ee06bcc88",
+      "keys": "e56786f77e112b7c8a1ac856a22bce717a1196c0364f535347b68f0996745510",
+      "good2": "eb3d91e91beab9762d7d40499c859b0fb41eb3ff0e7f68e01ca005ce3cd66a80",
+      "bad2": "c6d865fafe39a7a924d671058953bdccea037d37ca49606deebc56c670457e6c",
+      "near2": "fe1cba34cd60266cd0fdfcca069b3ce1707986ba496cf67ee9f5732e201475bd",
+      "far2": "a5795fac259d4a18e55b8ee0b207bb49e8710b46a69205e5a5fdbefcb0b70954",
+      "back2": "c6d865fafe39a7a924d671058953bdccea037d37ca49606deebc56c670457e6c",
+      "keys2": "e6c66f1d4b2bcf4be920a2c53e175a318b5a28dcebe51d70b2134384fdc89db6"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:23:25.334363+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:23:33.603400+00:00",
+        "status": 200
+      }
+    ],
+    "id": "h417",
+    "text": "образовательной",
+    "note": "Сдвиг открывает последнюю букву в строке над словом «организацией».",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      11,
+      391,
+      245,
+      29
+    ],
+    "good_box": [
+      11,
+      391,
+      245,
+      29
+    ],
+    "repeat_good": [
+      11,
+      391,
+      245,
+      29
+    ],
+    "box": [
+      11,
+      391,
+      224,
+      29
+    ],
+    "repeat_box": [
+      11,
+      391,
+      224,
+      29
+    ]
+  },
+  {
+    "url": "https://mcpkm.ru/svedenija-ob-obrazovatelnoj-organizacii/struktura-i-organy-upravlenija-obrazovatelnoj-organizaciej/",
+    "width": 285,
+    "step": 49,
+    "y": 445,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "8db2e74b06cc69eb0e1904a6da5ae64fb32a717140ea88109b90e75026b57195",
+      "good": "5b16ac2224d48082e2b6bc63a55f4deb66b8d839f8251aeb57f9305e76bc1fa6",
+      "bad": "3a7a2748ea1a5a0452ce412180307b737c8acd65712993d58143b74870762fe2",
+      "near": "c84b65a509a46127490922aabc6f92d5d80442466ef11b319969043035b758b8",
+      "far": "e493926fc1fce437c8fffc78f9b608a514b48f4761fbbb852298f80d3b9ddf56",
+      "back": "5d2652968bfc0ad70801c4008031b0ce46c54fc6496409669fa95ae378610056",
+      "keys": "cb7a6935dc980b45a1a0978b313ec2a153b830abb024fba3b8394d77f43cdd56",
+      "good2": "ab070878f00e9f4231525e2dd08f14223027cab655539e1995d2e091a72da96f",
+      "bad2": "6f9f7552b661b0f214c8915ad090c0a55a84b35bc0f7a916cfffdc57e0ff6d7d",
+      "near2": "560cd61af92c2fd72cb889056550a4425fc0b109d573be38ff83292902a9ab3d",
+      "far2": "7f71ebd881231d5d5bbd6d572852b21e51782ad8f0a9f6b09ad10c952cc09b2f",
+      "back2": "08f84075d8b33ee69be4ec2d5baaec9957fb03d5e477d033e1f92233f966cd5d",
+      "keys2": "200d9b6e2c2c44cbcca8cd9e3112d24171a8185d9680f36b6fc76236427c3247"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:23:54.908048+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:24:14.857726+00:00",
+        "status": 200
+      }
+    ],
+    "id": "i418",
+    "text": "образовательной",
+    "note": "В правом поле появляется тёмная полоска, но последняя буква в строке заголовка остаётся за краем.",
+    "access": "hidden",
+    "proof": [
+      [],
+      []
+    ],
+    "ok_box": [
+      12,
+      390,
+      301,
+      35
+    ],
+    "good_box": [
+      12,
+      429,
+      301,
+      35
+    ],
+    "repeat_good": [
+      12,
+      429,
+      301,
+      35
+    ],
+    "box": [
+      12,
+      429,
+      273,
+      35
+    ],
+    "repeat_box": [
+      12,
+      429,
+      273,
+      35
+    ]
+  },
+  {
+    "url": "https://school73.minobr63.ru/sveden/budget/",
+    "width": 253,
+    "step": 55,
+    "y": 155,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "e07dbf60b798dc2957a2ba525cec155225b75afc66c8d3ad51c773ec2b2e9bd5",
+      "good": "7622d9099596400769e030808176b867209ec70f4ebeb1f7757a94b09a2e16b5",
+      "bad": "7039de8eaeb884605bb37694c176fe82136f861d3cdec996732fc5f1f571b88e",
+      "near": "7039de8eaeb884605bb37694c176fe82136f861d3cdec996732fc5f1f571b88e",
+      "far": "7039de8eaeb884605bb37694c176fe82136f861d3cdec996732fc5f1f571b88e",
+      "back": "7039de8eaeb884605bb37694c176fe82136f861d3cdec996732fc5f1f571b88e",
+      "keys": "7039de8eaeb884605bb37694c176fe82136f861d3cdec996732fc5f1f571b88e",
+      "good2": "7622d9099596400769e030808176b867209ec70f4ebeb1f7757a94b09a2e16b5",
+      "bad2": "75b367623cfb98b2b8a4478f5104568c7339ddc04c188ce3cc2f21848ba23563",
+      "near2": "75b367623cfb98b2b8a4478f5104568c7339ddc04c188ce3cc2f21848ba23563",
+      "far2": "75b367623cfb98b2b8a4478f5104568c7339ddc04c188ce3cc2f21848ba23563",
+      "back2": "75b367623cfb98b2b8a4478f5104568c7339ddc04c188ce3cc2f21848ba23563",
+      "keys2": "75b367623cfb98b2b8a4478f5104568c7339ddc04c188ce3cc2f21848ba23563"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:22:11.335090+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:22:20.019152+00:00",
+        "status": 200
+      }
+    ],
+    "id": "f553",
+    "text": "ФИНАНСОВО",
+    "note": "На строке перед «-ХОЗЯЙСТВЕ…» не видна последняя «О». Дефис на следующей строке не восстанавливает букву.",
+    "access": "hidden",
+    "proof": [
+      [],
+      []
+    ],
+    "ok_box": [
+      49,
+      135,
+      245,
+      37
+    ],
+    "good_box": [
+      36,
+      135,
+      246,
+      37
+    ],
+    "repeat_good": [
+      36,
+      135,
+      246,
+      37
+    ],
+    "box": [
+      36,
+      135,
+      217,
+      37
+    ],
+    "repeat_box": [
+      36,
+      135,
+      217,
+      37
+    ]
+  },
+  {
+    "url": "https://spbtk.ru/sveden/paid_edu/",
+    "width": 298,
+    "step": 50,
+    "y": 320,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "5959d7ff593c4aa8da15f390c98542ade3f30f1ebf2d8777f04ace91d065afb7",
+      "good": "8708d185ffeeed12389eef0529e97e10918676196b5ce41bf23b1993a315fd0a",
+      "bad": "ab1c5f229228ad08ea649e31bc19232d61b31db81891c75a99f562137f9b1ae7",
+      "near": "27803988c5e5cac474e84dbabefb0b27060af80316f748ca67ee0fa5b457b40e",
+      "far": "7692b6b858011bc1346ba7ddcc062025752cd038b88154c9e256c2ca8d6d8cb5",
+      "back": "ab1c5f229228ad08ea649e31bc19232d61b31db81891c75a99f562137f9b1ae7",
+      "keys": "794faefba2ae40164a589fdb20def63dbeb7e8c4307ffbfa68839cedde97d659",
+      "good2": "8708d185ffeeed12389eef0529e97e10918676196b5ce41bf23b1993a315fd0a",
+      "bad2": "ab1c5f229228ad08ea649e31bc19232d61b31db81891c75a99f562137f9b1ae7",
+      "near2": "27803988c5e5cac474e84dbabefb0b27060af80316f748ca67ee0fa5b457b40e",
+      "far2": "7692b6b858011bc1346ba7ddcc062025752cd038b88154c9e256c2ca8d6d8cb5",
+      "back2": "ab1c5f229228ad08ea649e31bc19232d61b31db81891c75a99f562137f9b1ae7",
+      "keys2": "794faefba2ae40164a589fdb20def63dbeb7e8c4307ffbfa68839cedde97d659"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:23:41.643152+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:23:50.203066+00:00",
+        "status": 200
+      }
+    ],
+    "id": "h831",
+    "text": "образовательные",
+    "note": "После первого сдвига видно окончание слова в заголовке о платных услугах.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      23,
+      306,
+      310,
+      37
+    ],
+    "good_box": [
+      23,
+      306,
+      310,
+      37
+    ],
+    "repeat_good": [
+      23,
+      306,
+      310,
+      37
+    ],
+    "box": [
+      23,
+      306,
+      275,
+      37
+    ],
+    "repeat_box": [
+      23,
+      306,
+      275,
+      37
+    ]
+  },
+  {
+    "url": "https://lessevermarket.ru/price",
+    "width": 273,
+    "step": 46,
+    "y": 656,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "5c3550f9d2ec13cab17703c02f28dac13e60013953b2902a1e3192705f1b98e4",
+      "good": "2882ccb27801eea0c11670d0e8dfd9af9338908c8626672748afb4950a204c3b",
+      "bad": "6d628722c4cd7fc1d8dd0d7b347c6007a4232f546a1f7f23782c112839120d0b",
+      "near": "f75050cc740f93567395d369b3e15129f92461bbeeeac8c24367d1d909d9aa3e",
+      "far": "082ebb6b44e8fd8f49fd8862c15eac82e02b59e8640ec7d1fd6a2f333e5790d9",
+      "back": "082ebb6b44e8fd8f49fd8862c15eac82e02b59e8640ec7d1fd6a2f333e5790d9",
+      "keys": "082ebb6b44e8fd8f49fd8862c15eac82e02b59e8640ec7d1fd6a2f333e5790d9",
+      "good2": "2882ccb27801eea0c11670d0e8dfd9af9338908c8626672748afb4950a204c3b",
+      "bad2": "9a571c272c341fe41e6c868622acd5567817330f55460c8256f1d2a91b02fe2b",
+      "near2": "9a571c272c341fe41e6c868622acd5567817330f55460c8256f1d2a91b02fe2b",
+      "far2": "9a571c272c341fe41e6c868622acd5567817330f55460c8256f1d2a91b02fe2b",
+      "back2": "eef7fbee6fbe25e4727a537aaf90706b2fccd61e7bf6da21eb8ae1a6027a7512",
+      "keys2": "082ebb6b44e8fd8f49fd8862c15eac82e02b59e8640ec7d1fd6a2f333e5790d9"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:23:56.213619+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:24:06.901567+00:00",
+        "status": 200
+      }
+    ],
+    "id": "j1148",
+    "text": "Полный прайс-лист в формате PDF",
+    "note": "В оранжевой кнопке видно только начало PDF. Две последние буквы не открылись.",
+    "access": "hidden",
+    "proof": [
+      [],
+      []
+    ],
+    "ok_box": [
+      45,
+      626,
+      276,
+      22
+    ],
+    "good_box": [
+      22,
+      645,
+      276,
+      22
+    ],
+    "repeat_good": [
+      22,
+      645,
+      276,
+      22
+    ],
+    "box": [
+      22,
+      645,
+      251,
+      22
+    ],
+    "repeat_box": [
+      22,
+      645,
+      251,
+      22
+    ]
+  },
+  {
+    "url": "https://pskov.fkssvai.ru/uslugi/tsenyi",
+    "width": 469,
+    "step": 74,
+    "y": 247,
+    "height": 910,
+    "browser": "159.0.8154.108",
+    "playwright": "1.65.3",
+    "frames": {
+      "ok": "64f61977a2dca26fe7552d006b665efe5cd2f17695dde6ebc3bd7f6bff271574",
+      "good": "de8c9c1bfceee624b39e1e6f1778c5c52c676619876912486bf710abf00466ef",
+      "bad": "49493140b2d458569cd81a443ef3b563296aa5c46105b5f4cd78c42446de0e2c",
+      "near": "5dd35724503d870706b578f53df0b40294d3cdf936517910d38784f2676256e6",
+      "far": "385561f104d72a9f5d95a6b36f4c0151072a599045c61065f14ac6d051782524",
+      "back": "49493140b2d458569cd81a443ef3b563296aa5c46105b5f4cd78c42446de0e2c",
+      "keys": "e929f77586fb3d421b7ce4d44f73be5de943907090174336dea406da24b5e2ea",
+      "good2": "c2859ce219850607a439d6509e3a25533d587d435e9973625830872c3c160e6a",
+      "bad2": "8ad8f0dbe132f6030b2f32459a31abee74e70ebfa71ab7e29e81466c9a1f84f1",
+      "near2": "9dcc2cd0ec2fc0f0ef093f7756a25186685b428b92d17c27e154671f27d6952d",
+      "far2": "4a214163157dc428b28be9ce9be2c2aa02cc46bb38146952825112034a889b9b",
+      "back2": "8ad8f0dbe132f6030b2f32459a31abee74e70ebfa71ab7e29e81466c9a1f84f1",
+      "keys2": "b20e8e9f6f2f3743ae5d1a0d0dca30a4cca9b45a5c23edb3724f405dd9a9ca10"
+    },
+    "loads": [
+      {
+        "utc": "2026-12-20T00:23:55.061691+00:00",
+        "status": 200
+      },
+      {
+        "utc": "2026-12-20T00:24:04.303046+00:00",
+        "status": 200
+      }
+    ],
+    "id": "j1151",
+    "text": "ОБОРУДОВАНИЕ",
+    "note": "Первый сдвиг открывает весь пункт меню.",
+    "access": "readable",
+    "proof": [
+      [
+        "near",
+        "far",
+        "keys"
+      ],
+      [
+        "near",
+        "far",
+        "keys"
+      ]
+    ],
+    "ok_box": [
+      385,
+      241,
+      112,
+      19
+    ],
+    "good_box": [
+      385,
+      241,
+      112,
+      19
+    ],
+    "repeat_good": [
+      385,
+      241,
+      112,
+      19
+    ],
+    "box": [
+      385,
+      241,
+      84,
+      19
+    ],
+    "repeat_box": [
+      385,
+      241,
+      84,
+      19
+    ]
+  }
+]

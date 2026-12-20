@@ -1,0 +1,38 @@
+{
+  "manifest_sha256": "165e4d6caa3297bc5ea359a3d49c52d503dd8c82065a7f0391dbd0e60504fa97",
+  "python": "3.12.15",
+  "platform": "macOS-26.7.1-arm64-arm-64bit",
+  "browser": "159.0.8154.108",
+  "channel": "chrome",
+  "dependencies": {
+    "playwright": "1.65.3",
+    "numpy": "2.5.4",
+    "pillow": "13.0.0"
+  },
+  "code": {
+    "render.py": "fa6bb928e504cd3025595f45dec98df358fc8bd60d0a1f311dceb003c53c6887",
+    "generate.py": "92d3081906064ec11741b535f53769ca57fd208f75f4f477aa6552a2649327bf"
+  },
+  "invisible_sha256": "2db16ffe1e0b86b08f90e7037c8509d5b6f533097930b03c4ac85fa6ef5f4392",
+  "fingerprints_sha256": {
+    "standard": "ebb58bab7f1462acdca17e31e634427111bb999100ffb03624428143f0dbb331",
+    "padded": "ebb58bab7f1462acdca17e31e634427111bb999100ffb03624428143f0dbb331",
+    "compact": "ebb58bab7f1462acdca17e31e634427111bb999100ffb03624428143f0dbb331"
+  },
+  "base_commit": "d44a44eabbee987a9e31978bb207cf8a84a340c4",
+  "dirty": false,
+  "hardware": "Apple M5",
+  "seed": null,
+  "model": null,
+  "checkpoint": null,
+  "settings": {
+    "viewport": [
+      1200,
+      840
+    ],
+    "dpr": 1,
+    "locale": "ru-RU",
+    "jpeg_quality": 94,
+    "offline": true
+  }
+}

@@ -1,0 +1,1884 @@
+{
+  "natural": [
+    {
+      "url": "https://mechka.ru/price",
+      "width": 522,
+      "step": 59,
+      "y": 333,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "ef727306780e7d05f4547141cf5ef85b2c473f5f73ba806081d223229342cad2",
+        "good": "3468bf99f635aec6ffe8025c90b03aeaea01126ce8dccfcfa8399d3ab83df36b",
+        "bad": "9260bef34d382e5bdcb56550a6eafb965b02201e9a0ea93248689feb7a7654a2",
+        "near": "c5f5735c619d94e629352e8c66afb26190340c6b6b2486a72c772984959b446a",
+        "far": "18b10cef681f0531f806aeadcf7480f76ae038f490b0faf9861561170b71bfc2",
+        "back": "9260bef34d382e5bdcb56550a6eafb965b02201e9a0ea93248689feb7a7654a2",
+        "keys": "b28c531a67b2c2d9f32b9149cbc80b23aa130530511d566e7ac1f4aac61d6c24",
+        "good2": "3468bf99f635aec6ffe8025c90b03aeaea01126ce8dccfcfa8399d3ab83df36b",
+        "bad2": "9260bef34d382e5bdcb56550a6eafb965b02201e9a0ea93248689feb7a7654a2",
+        "near2": "c5f5735c619d94e629352e8c66afb26190340c6b6b2486a72c772984959b446a",
+        "far2": "18b10cef681f0531f806aeadcf7480f76ae038f490b0faf9861561170b71bfc2",
+        "back2": "9260bef34d382e5bdcb56550a6eafb965b02201e9a0ea93248689feb7a7654a2",
+        "keys2": "b28c531a67b2c2d9f32b9149cbc80b23aa130530511d566e7ac1f4aac61d6c24"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:12:32.221308+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:12:39.668477+00:00",
+          "status": 200
+        }
+      ],
+      "id": "a45",
+      "unit": "letter",
+      "text": "Правила",
+      "lost": "а",
+      "good_box": [
+        467,
+        313,
+        66,
+        21
+      ],
+      "ok_box": [
+        467,
+        313,
+        66,
+        21
+      ],
+      "box": [
+        467,
+        313,
+        55,
+        21
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "near",
+          "far",
+          "keys"
+        ],
+        [
+          "near",
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        467,
+        313,
+        55,
+        21
+      ],
+      "repeat_good": [
+        467,
+        313,
+        66,
+        21
+      ],
+      "timeout": 16
+    },
+    {
+      "url": "https://pskov.ru/",
+      "width": 419,
+      "step": 61,
+      "y": 48,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "4afaa0486af8b368768ac94b981224e1140adad9e9359cc39dea4820d278b1c0",
+        "good": "3b72c75104ed0791f2833eda89caaf6d44edc1d48d0320f1506bc6bd83003b7c",
+        "bad": "00a5044ea9600ca7605520b64a4a4905dfe45df11fa1c572ce23760cf60c5f57",
+        "near": "bc7a7477eac84f57ecbc0eb963ab6c8638e2aff8ef0614c3a8109bb87d4489a1",
+        "far": "3aeec3b7f4f9231cc86a843ac0990b3d0b36ecddd97837f441e2cb1ced267674",
+        "back": "00a5044ea9600ca7605520b64a4a4905dfe45df11fa1c572ce23760cf60c5f57",
+        "keys": "16e05171260b18aa672c2d2762b2913a87cf60422ac65541482f0598819852b8",
+        "good2": "3b72c75104ed0791f2833eda89caaf6d44edc1d48d0320f1506bc6bd83003b7c",
+        "bad2": "00a5044ea9600ca7605520b64a4a4905dfe45df11fa1c572ce23760cf60c5f57",
+        "near2": "bc7a7477eac84f57ecbc0eb963ab6c8638e2aff8ef0614c3a8109bb87d4489a1",
+        "far2": "3aeec3b7f4f9231cc86a843ac0990b3d0b36ecddd97837f441e2cb1ced267674",
+        "back2": "00a5044ea9600ca7605520b64a4a4905dfe45df11fa1c572ce23760cf60c5f57",
+        "keys2": "16e05171260b18aa672c2d2762b2913a87cf60422ac65541482f0598819852b8"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:15:02.906539+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:15:19.803109+00:00",
+          "status": 200
+        }
+      ],
+      "id": "c372",
+      "unit": "letter",
+      "text": "Псковская область",
+      "lost": "ь",
+      "good_box": [
+        157,
+        29,
+        278,
+        29
+      ],
+      "ok_box": [
+        157,
+        29,
+        278,
+        29
+      ],
+      "box": [
+        157,
+        29,
+        262,
+        29
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "near",
+          "far",
+          "keys"
+        ],
+        [
+          "near",
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        157,
+        29,
+        262,
+        29
+      ],
+      "repeat_good": [
+        157,
+        29,
+        278,
+        29
+      ],
+      "timeout": 16,
+      "touch": {
+        "id": "c372",
+        "browser": "159.0.8154.108",
+        "frames": {
+          "initial": "97df2fa36addc7fbc78d58508095ca329f3b446432971d32b86c6e50620d02e5",
+          "drag88": "283517e58e547d353f7614ff8da75feb2bfd1b324063ce98e6783f588d87824c",
+          "drag144": "1dc00726fa44739541e2fa1a5d7de8dcb475bb84dca4c3d26e6c9b8bac31e8bb"
+        },
+        "utc": "2026-12-20T11:23:13.789322+00:00"
+      }
+    },
+    {
+      "url": "https://uralskazy.ru/ural/baza/raduga/",
+      "width": 671,
+      "step": 64,
+      "y": 240,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "929197e8b79aed4cfe9ac849c024c3e543e6e92796214a54632dd93f5479845b",
+        "good": "246ba6400eee73dcaedde6c3dafa29c6a87ca4ddfb19c6b090bceeb4b9d7fb1d",
+        "bad": "e2e578f444efe71cb4157c74decd84f79d6c34078c0dce18bb913b89c45f5135",
+        "near": "ddc507e167ef05a311f784e93472231186c3d885be973bdbd2eac82e1d907531",
+        "far": "3aded9745fe512fe86060934163e042825352a4ac1d3dfef940169ddab18a3f4",
+        "back": "e2e578f444efe71cb4157c74decd84f79d6c34078c0dce18bb913b89c45f5135",
+        "keys": "e87eb309a756c4ac991bb36ad3e2dba030f99778a954c117591318d6d3049df1",
+        "good2": "6be5f3cfe304918d30907b7d03792fa873e60b240eec89f3b8eca349d309bd54",
+        "bad2": "b71ee18e079c8f6abad03018b00a83c4150af87e626f56ec6edf25a19899eb98",
+        "near2": "9577762d9e68444db1d2220585620a9fc01bf92873d3bf618c09e28f22b4b00c",
+        "far2": "d452472bd087663b5fe4da161bb1944106b5843d8c1a3fd52c4399f4209fa67c",
+        "back2": "97ffe4ecdf9963432ef53eccc5de3c031b5ee7ee3515c5d38dbe4ddf7b0d4c32",
+        "keys2": "d20448ec5d263988556a9db7d3f4a541569c46ba9f9515e6079bbef41d6cfe52"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:15:40.717194+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:16:03.164976+00:00",
+          "status": 200
+        }
+      ],
+      "id": "c127",
+      "unit": "word",
+      "text": "НАШИ ТУРЫ",
+      "lost": "ТУРЫ",
+      "good_box": [
+        617,
+        231,
+        106,
+        18
+      ],
+      "ok_box": [
+        617,
+        231,
+        106,
+        18
+      ],
+      "box": [
+        617,
+        231,
+        54,
+        18
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "near",
+          "far",
+          "keys"
+        ],
+        [
+          "near",
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        617,
+        231,
+        54,
+        18
+      ],
+      "repeat_good": [
+        617,
+        231,
+        106,
+        18
+      ],
+      "timeout": 16
+    },
+    {
+      "url": "https://drive2.ru",
+      "width": 359,
+      "step": 54,
+      "y": 25,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "91284d7371b86c8df1eb42dcbd251f6eb218574fc53a543b8f77205cc305b087",
+        "good": "778dddd0e6a146d08fcfd34ad347f4b74244a1dbcec4e0ec8706026fcefb6092",
+        "bad": "90b37faa6bc70e4adecfbc5a3375e8d943e4506201cf28f057a26dfdbea19bb9",
+        "near": "ec9c11d069903ccc1590d89af01751499c26661fe9ac5dc385be45fc7a0b554c",
+        "far": "c7e66e4e9f17c20a8137fb685c0e541f423be53baf1b6793576af3b5086e32f1",
+        "back": "90b37faa6bc70e4adecfbc5a3375e8d943e4506201cf28f057a26dfdbea19bb9",
+        "keys": "7b7173f4138e38ac7dbfd2f3453c9526e1e4034916991ad707f427c0740077ea",
+        "good2": "85573b77ea618d162c4411ab2cf4713c9f1c235508b20d8cde1e954d4e5aae61",
+        "bad2": "54b947810c3f65d813184dc911ee614a4bf8979e95663e1beb6066688f28b733",
+        "near2": "d0d5c2ffd37d6715a280f51d2b0341057351f023603ce234e96836bd5644fded",
+        "far2": "15c2690640ebc4e2e3588bf727b59315a1c349a45095e03725dfcff19b4f68ad",
+        "back2": "54b947810c3f65d813184dc911ee614a4bf8979e95663e1beb6066688f28b733",
+        "keys2": "5ccd9ec85371114ad11d2ac12d1b1cc5455a69a0ad6ddabe6190eb204672b9f5"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:14:51.511594+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:15:00.291407+00:00",
+          "status": 200
+        }
+      ],
+      "id": "c882",
+      "unit": "word",
+      "text": "Автомобильная социальная сеть",
+      "lost": "сеть",
+      "good_box": [
+        158,
+        16,
+        237,
+        19
+      ],
+      "ok_box": [
+        158,
+        16,
+        237,
+        19
+      ],
+      "box": [
+        158,
+        16,
+        201,
+        19
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "near",
+          "far",
+          "keys"
+        ],
+        [
+          "near",
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        158,
+        16,
+        201,
+        19
+      ],
+      "repeat_good": [
+        158,
+        16,
+        237,
+        19
+      ],
+      "timeout": 16
+    },
+    {
+      "url": "https://bibika.ru",
+      "width": 448,
+      "step": 132,
+      "y": 163,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "aef24bd0209b8e27653d402edbccd8eb26bc158a4e8455063e1ad7c1a0308dfd",
+        "good": "53b60e0779a4a5d4cc050d40e9510089cf95ed9352c723a81d27bb3f167c262a",
+        "bad": "7eb02220a6f87fa9a2eae2985145c7a2e13c6f09a24b0367825eed391768ba7a",
+        "near": "332f110c80fd78e9d111c822cdffaaa9f44457b8b0b0fda45c826c86e1cade40",
+        "far": "133cc66a0c0b31c302b303b2cac49c372d2f4c78316e1e0c30b5e83a48f5b0e0",
+        "back": "7eb02220a6f87fa9a2eae2985145c7a2e13c6f09a24b0367825eed391768ba7a",
+        "keys": "03b2534910ce6b9e72dcced6ebc90b90fe10f9757ac2c66f1d5f534c24aaad68",
+        "good2": "53b60e0779a4a5d4cc050d40e9510089cf95ed9352c723a81d27bb3f167c262a",
+        "bad2": "7eb02220a6f87fa9a2eae2985145c7a2e13c6f09a24b0367825eed391768ba7a",
+        "near2": "332f110c80fd78e9d111c822cdffaaa9f44457b8b0b0fda45c826c86e1cade40",
+        "far2": "133cc66a0c0b31c302b303b2cac49c372d2f4c78316e1e0c30b5e83a48f5b0e0",
+        "back2": "7eb02220a6f87fa9a2eae2985145c7a2e13c6f09a24b0367825eed391768ba7a",
+        "keys2": "03b2534910ce6b9e72dcced6ebc90b90fe10f9757ac2c66f1d5f534c24aaad68"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:15:29.269059+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:15:52.033971+00:00",
+          "status": 200
+        }
+      ],
+      "id": "c885",
+      "unit": "word",
+      "text": "Продажа автомобилей. Автосалоны и частные объявления",
+      "lost": "объявления",
+      "good_box": [
+        8,
+        156,
+        557,
+        25
+      ],
+      "ok_box": [
+        8,
+        156,
+        557,
+        25
+      ],
+      "box": [
+        8,
+        156,
+        440,
+        25
+      ],
+      "access": "hidden",
+      "proof": [
+        [],
+        []
+      ],
+      "repeat_box": [
+        8,
+        156,
+        440,
+        25
+      ],
+      "repeat_good": [
+        8,
+        156,
+        557,
+        25
+      ],
+      "timeout": 16,
+      "touch": {
+        "id": "c885",
+        "browser": "159.0.8154.108",
+        "frames": {
+          "initial": "7eb02220a6f87fa9a2eae2985145c7a2e13c6f09a24b0367825eed391768ba7a",
+          "drag88": "d487bb7ba8487449b074806a60ff068de7bd7f13a8909a6f366cd8f810122b80",
+          "drag144": "3201dca166dd5b29f4af0aef3a71e35e78ea93d1a24d91fb8706e004d4e14753"
+        },
+        "utc": "2026-12-20T11:23:21.011425+00:00"
+      }
+    },
+    {
+      "url": "https://classicalmusic.ru",
+      "width": 330,
+      "step": 84,
+      "y": 292,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "e76dcf26896d261d98d345434fad8c4c4386466749acfae02d16f781d2e726e3",
+        "good": "3e1c8a640b5db8a9c0ff11dfe658812b5bb46de28ed7ac2370bc02c9197bb469",
+        "bad": "cf081bb7e0c623afdb9e007d2019407e7fde2171a611e13f4c1f23f372be3997",
+        "near": "6ff9a350a9bdf524b7e2ab42720b58a99cf99a5390b49c3bb36ce6e13f63bcf3",
+        "far": "2af1bf9d8a833507bf0dfa86941ba18e28c2a07d1167031d0c00aed226408ad1",
+        "back": "cf081bb7e0c623afdb9e007d2019407e7fde2171a611e13f4c1f23f372be3997",
+        "keys": "dd017db9c4ffe969f31c51bd07f20457b32b5086acafd6cab38f02a9d8d9c0f3",
+        "good2": "3e1c8a640b5db8a9c0ff11dfe658812b5bb46de28ed7ac2370bc02c9197bb469",
+        "bad2": "cf081bb7e0c623afdb9e007d2019407e7fde2171a611e13f4c1f23f372be3997",
+        "near2": "6ff9a350a9bdf524b7e2ab42720b58a99cf99a5390b49c3bb36ce6e13f63bcf3",
+        "far2": "2af1bf9d8a833507bf0dfa86941ba18e28c2a07d1167031d0c00aed226408ad1",
+        "back2": "cf081bb7e0c623afdb9e007d2019407e7fde2171a611e13f4c1f23f372be3997",
+        "keys2": "dd017db9c4ffe969f31c51bd07f20457b32b5086acafd6cab38f02a9d8d9c0f3"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:17:54.455319+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:18:02.212227+00:00",
+          "status": 200
+        }
+      ],
+      "id": "d919",
+      "unit": "word",
+      "text": "Концертный зал Чайковского",
+      "lost": "Чайковского",
+      "good_box": [
+        237,
+        283,
+        166,
+        17
+      ],
+      "ok_box": [
+        237,
+        283,
+        166,
+        17
+      ],
+      "box": [
+        237,
+        283,
+        93,
+        17
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "far",
+          "keys"
+        ],
+        [
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        237,
+        283,
+        93,
+        17
+      ],
+      "repeat_good": [
+        237,
+        283,
+        166,
+        17
+      ],
+      "timeout": 16
+    },
+    {
+      "url": "https://clsomsk.ru/node/144",
+      "width": 364,
+      "step": 60,
+      "y": 350,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "ae281fc2ee8272259155f743591b26d3e9ee7b6831b09c544b8cf122f9b27755",
+        "good": "3553c3dcfbaf1f76a98bdc4619419ccc35133fa5dc85e1a50e93106f7d0bcb07",
+        "bad": "8e5f0a09a18ad91e1ebfcba14b9c0b1b8dd6c747d9c9f37174fd774dfc6887e2",
+        "near": "90e8a3f8712e691300c02f91b887cc9ae90d1d84e38330a0563993fe8841b9f3",
+        "far": "7dd3dc704b7a61b454fef85b2728d2928c580b0b626912cb423a6eb9d139cd76",
+        "back": "8e5f0a09a18ad91e1ebfcba14b9c0b1b8dd6c747d9c9f37174fd774dfc6887e2",
+        "keys": "ad7446c4a11fedb34de7897a60f2c6bc4530baeb27029295d4b51fd75a09e1d4",
+        "good2": "3553c3dcfbaf1f76a98bdc4619419ccc35133fa5dc85e1a50e93106f7d0bcb07",
+        "bad2": "8e5f0a09a18ad91e1ebfcba14b9c0b1b8dd6c747d9c9f37174fd774dfc6887e2",
+        "near2": "90e8a3f8712e691300c02f91b887cc9ae90d1d84e38330a0563993fe8841b9f3",
+        "far2": "7dd3dc704b7a61b454fef85b2728d2928c580b0b626912cb423a6eb9d139cd76",
+        "back2": "8e5f0a09a18ad91e1ebfcba14b9c0b1b8dd6c747d9c9f37174fd774dfc6887e2",
+        "keys2": "ad7446c4a11fedb34de7897a60f2c6bc4530baeb27029295d4b51fd75a09e1d4"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:18:38.537220+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:18:48.381427+00:00",
+          "status": 200
+        }
+      ],
+      "id": "e141",
+      "unit": "word",
+      "text": "Спортивная работа",
+      "lost": "работа",
+      "good_box": [
+        275,
+        341,
+        139,
+        20
+      ],
+      "ok_box": [
+        275,
+        341,
+        139,
+        20
+      ],
+      "box": [
+        275,
+        341,
+        89,
+        20
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "near",
+          "far",
+          "keys"
+        ],
+        [
+          "near",
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        275,
+        341,
+        89,
+        20
+      ],
+      "repeat_good": [
+        275,
+        341,
+        139,
+        20
+      ],
+      "timeout": 16
+    },
+    {
+      "url": "https://www.nsglinka.ru/kontakty/",
+      "width": 379,
+      "step": 48,
+      "y": 194,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "282d26801510f73d7e59fb11a472cb8fdfe4d89680ef543228b400d770020973",
+        "good": "5c1bc7e1e6f3f07d56611c91985cd691d3dafecdd253f794fb10ef240f549eb9",
+        "bad": "d717ee525f02e1cc6243c145939c3dc9d1b44aaf699d3caae6df6198fb182e9d",
+        "near": "ce38aafbe3dafc6ff4be17847f001492a7242774ab82b12a4e30e3e92ae4734a",
+        "far": "033b2fbb002d7176bbf34b559751a3ff0fb24c0dab2724797d2c126c43621dc7",
+        "back": "d717ee525f02e1cc6243c145939c3dc9d1b44aaf699d3caae6df6198fb182e9d",
+        "keys": "e698b87297eeefb3c4392949c5f00ca4fb34e7120de36fe9f4bff1c39d71815e",
+        "good2": "58b6ea5f5fb39eed2e9c3e83237a87bd6be2ffd6276db8f12ae5556139c1defe",
+        "bad2": "e999df73f53a1556c1e8dc24941861dc1ab9f9674fe5960829728fea8658bc61",
+        "near2": "fa493cdca41101d2656d2bf0b9ad5fcc52b577fc098b511042952c183784dded",
+        "far2": "3d6afa5f62f4f1b95ec37c0e237d1762464650c9ece310352b397af8cd7bfd00",
+        "back2": "e999df73f53a1556c1e8dc24941861dc1ab9f9674fe5960829728fea8658bc61",
+        "keys2": "61b156a1705ac28cadce499232d94193e983612a94d3f70f12dd8faffc5db92c"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:18:35.390562+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:18:55.197318+00:00",
+          "status": 200
+        }
+      ],
+      "id": "e221",
+      "unit": "letter",
+      "text": "Образование",
+      "lost": "е",
+      "good_box": [
+        292,
+        186,
+        98,
+        20
+      ],
+      "ok_box": [
+        292,
+        186,
+        98,
+        20
+      ],
+      "box": [
+        292,
+        186,
+        87,
+        20
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "near",
+          "far",
+          "keys"
+        ],
+        [
+          "near",
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        292,
+        186,
+        87,
+        20
+      ],
+      "repeat_good": [
+        292,
+        186,
+        98,
+        20
+      ],
+      "timeout": 16,
+      "touch": {
+        "id": "e221",
+        "browser": "159.0.8154.108",
+        "frames": {
+          "initial": "e999df73f53a1556c1e8dc24941861dc1ab9f9674fe5960829728fea8658bc61",
+          "drag88": "96a377274bb322c5e12c6c2c621f3f2437cf53dc035e8c4775d8ff8defb85710",
+          "drag144": "b60c2dfe26232966162ad8cfc0be681d44b98651be73aff4b1b85bc8e3479103"
+        },
+        "utc": "2026-12-20T11:23:12.764782+00:00"
+      }
+    },
+    {
+      "url": "https://vestiorel.ru/",
+      "width": 564,
+      "step": 96,
+      "y": 228,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "3f7f5406ec19b659b6a656be5d71420bb95c2b821c5367639253a04f0eb5698e",
+        "good": "018a7af9c7833a5c6cb94e96fcd6b4ae7186423a08b99b20959659ac82f1e463",
+        "bad": "663516bf8afe92a0485f4542a551d1be54ee49181ed95aac47a944f28db27587",
+        "near": "4174094ce7a34f5ce290f490219e1c9e7763213fadb3cdf2f6c9bc2e35ed11a8",
+        "far": "e22388d039f5dcc2b88ab24c18035d2693ba4bf334afb8e6b61874f18a93fecc",
+        "back": "663516bf8afe92a0485f4542a551d1be54ee49181ed95aac47a944f28db27587",
+        "keys": "a833c170711050283edd7c843b5e0b08778fb1aeced1d36ad74e227e60b70457",
+        "good2": "6a8de241715d4bce8ae2e79bc4103abdfed11cdfde62a017c55549ebd7453b90",
+        "bad2": "43c3493171c4337be912256c47d71a09e07b98d710f81da0786cd5c42a3d7db2",
+        "near2": "d4ad3bac664263427f796b3f28472f7ada97756f9e765e1c1bdee28214c5da65",
+        "far2": "1359f1a1472211e1f6ec0e00a4586373e7b5ac0067142a0210b5619cf39626f8",
+        "back2": "0ad45ba315cd3f152ff6dd9293d92427264becc577faeae596563a43253c576a",
+        "keys2": "dcbf7889e3fbe3310b61a661029dc718a92c817f2fcafee12f78c9c6c90d161f"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:20:26.430939+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:20:49.008221+00:00",
+          "status": 200
+        }
+      ],
+      "id": "f293",
+      "unit": "word",
+      "text": "РАДИО РОССИИ",
+      "lost": "РОССИИ",
+      "good_box": [
+        503,
+        218,
+        134,
+        21
+      ],
+      "ok_box": [
+        503,
+        218,
+        134,
+        21
+      ],
+      "box": [
+        503,
+        218,
+        61,
+        21
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "far",
+          "keys"
+        ],
+        [
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        503,
+        218,
+        61,
+        21
+      ],
+      "repeat_good": [
+        503,
+        218,
+        134,
+        21
+      ],
+      "timeout": 16
+    },
+    {
+      "url": "https://permintur.ru/main/ru_zolotoe-koltso.shtml",
+      "width": 376,
+      "step": 108,
+      "y": 86,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "1e15417e29402d66e23629b309fcb87172cbe63d86788725fa3aee2b2dda24be",
+        "good": "0825dadd09fb1270f847164f8b28f1be78f0cfe995db69d23abef132f67f230b",
+        "bad": "b041c55bf5b19351ff79b2f6bd02270e47090a2a3f110323814fd362b4b8dd37",
+        "near": "4067a154633dada42ad096718d78c22da36d2e5b6a75a62dcb618c57cc515541",
+        "far": "65eb15ce6347f99d9d3af9e161c686dd333f0c30fe6e13f8799858d81e02ba12",
+        "back": "a3b12fb11607c02763e3d49d2a63eebbbd2f85f648e3ba00dbed2734dbed7df9",
+        "keys": "014f94af7935180fedb8f76c71e0d5084b298b970eb2937613a04e524739e1c5",
+        "good2": "0825dadd09fb1270f847164f8b28f1be78f0cfe995db69d23abef132f67f230b",
+        "bad2": "b041c55bf5b19351ff79b2f6bd02270e47090a2a3f110323814fd362b4b8dd37",
+        "near2": "4067a154633dada42ad096718d78c22da36d2e5b6a75a62dcb618c57cc515541",
+        "far2": "65eb15ce6347f99d9d3af9e161c686dd333f0c30fe6e13f8799858d81e02ba12",
+        "back2": "a3b12fb11607c02763e3d49d2a63eebbbd2f85f648e3ba00dbed2734dbed7df9",
+        "keys2": "014f94af7935180fedb8f76c71e0d5084b298b970eb2937613a04e524739e1c5"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:21:23.003668+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:21:30.793473+00:00",
+          "status": 200
+        }
+      ],
+      "id": "g547",
+      "unit": "word",
+      "text": "Переславль, Иваново",
+      "lost": "Иваново",
+      "good_box": [
+        258,
+        76,
+        202,
+        23
+      ],
+      "ok_box": [
+        258,
+        76,
+        202,
+        23
+      ],
+      "box": [
+        258,
+        76,
+        118,
+        23
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "far",
+          "keys"
+        ],
+        [
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        258,
+        76,
+        118,
+        23
+      ],
+      "repeat_good": [
+        258,
+        76,
+        202,
+        23
+      ],
+      "timeout": 55
+    },
+    {
+      "url": "https://smoldaily.ru/",
+      "width": 326,
+      "step": 42,
+      "y": 48,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "08e3ac1e942e6535895a92856460c67a428515895f314aed2624d46b9a263423",
+        "good": "442b25309dd0734a6be4883b17c5e9733e530cf16b950ece14ffe913bdac44c5",
+        "bad": "7621298e8d23c672116f66c973fb60f2bac9c650503b91bb1673e0edd884eaae",
+        "near": "20ec3a8925c127a8aee57e503e8e55d2b6f14aa191c50f9a22a50701258b0b52",
+        "far": "1acb1134325242ccc2e62d30702731a5e7a71dd17c6e79d377e6db0c547ff02c",
+        "back": "d2939d18fc3f81344d7d723a98e8b2b2397fd49556ca6492661e10075026fee8",
+        "keys": "ef8b8114b5883600ad07b8abb71d20603cace47fd1ca0cd288fbb48ca9dfa5ff",
+        "good2": "cdbcb87c45722e9bffe0f80e790627588b527101954d3e644fe79a2cd6890390",
+        "bad2": "e2aebb63f3983dae0c1270e907ffb7c7088871b9d474f70698d86b6db30be857",
+        "near2": "daf95d519c544c7636aeb8b5b07906c6dd3a53a8ecc4cee3926efc733297b150",
+        "far2": "b2e7c7f50993f3e47ed3e64a4b4f1208069c41cccd4edf425915162d354ce482",
+        "back2": "e2aebb63f3983dae0c1270e907ffb7c7088871b9d474f70698d86b6db30be857",
+        "keys2": "ceb88b880c9854f214f5c83191ec4d863ca82c1dac327eb88d86e259096eb1b2"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:21:34.788188+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:21:54.514112+00:00",
+          "status": 200
+        }
+      ],
+      "id": "g296",
+      "unit": "letter",
+      "text": "БЫСТРЫЕ НОВОСТИ",
+      "lost": "И",
+      "good_box": [
+        100,
+        35,
+        244,
+        23
+      ],
+      "ok_box": [
+        100,
+        35,
+        244,
+        23
+      ],
+      "box": [
+        100,
+        35,
+        226,
+        23
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "near",
+          "far",
+          "keys"
+        ],
+        [
+          "near",
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        100,
+        35,
+        226,
+        23
+      ],
+      "repeat_good": [
+        100,
+        35,
+        244,
+        23
+      ],
+      "timeout": 55
+    },
+    {
+      "url": "https://skisport.ru",
+      "width": 484,
+      "step": 87,
+      "y": 254,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "6147b439bedff0692592d3f424ac04e94361011d8a24cc616427d72a3a69bcc4",
+        "good": "af8fad84926c79ca7bd80ed14cae258addbce782a9e1568fd75c5f47dd0ae36c",
+        "bad": "9c2678863baf0d4665a139ad9dbe00ee3d011c48d5a6d5ff10b657a9abe48824",
+        "near": "2eb1a697fb6611164b9d381acfc97d5d926b7d44d208ac21ce91b95e0ef4f5a0",
+        "far": "b1109756fa1bce2f18d2951b73b84e25a3dcf19013eda87378cbd3788e7b8afa",
+        "back": "9c2678863baf0d4665a139ad9dbe00ee3d011c48d5a6d5ff10b657a9abe48824",
+        "keys": "23215106b34efd486e326840b358b6caca95a17911add013d660056b6f563305",
+        "good2": "b6be5aa11999843cbf591aa240a010f8ffd30b63c742b4c2f1d3bfab6118a2b2",
+        "bad2": "aef5918466ec7b13a904880333589a37befaba6b5fb0ced2047ab848cd037f8b",
+        "near2": "d120277f06d0f8c98e85a1c021a9f0797a422ffd52ca929578a690bb5462753a",
+        "far2": "d846b750c508bab3f318b533e2631cb9de11c740f60f5499d1eb9c9bf18a953c",
+        "back2": "aef5918466ec7b13a904880333589a37befaba6b5fb0ced2047ab848cd037f8b",
+        "keys2": "4ed3dea92697cbf4450607f859e85d6a2da35c843d533b26cbf5122d777c5276"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:22:01.185653+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:22:33.319452+00:00",
+          "status": 200
+        }
+      ],
+      "id": "g900",
+      "unit": "word",
+      "text": "Архив номеров",
+      "lost": "номеров",
+      "good_box": [
+        436,
+        246,
+        114,
+        20
+      ],
+      "ok_box": [
+        436,
+        246,
+        114,
+        20
+      ],
+      "box": [
+        436,
+        246,
+        48,
+        20
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "near",
+          "far",
+          "keys"
+        ],
+        [
+          "near",
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        436,
+        246,
+        48,
+        20
+      ],
+      "repeat_good": [
+        436,
+        246,
+        114,
+        20
+      ],
+      "timeout": 55
+    },
+    {
+      "url": "https://www.npso.ru",
+      "width": 320,
+      "step": 56,
+      "y": 247,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "d44fd9c4fb830595624a8dd3abf2c67aa738093c20024887c9da3801dad57a46",
+        "good": "e2c819c718c857015bd32719cfc2c13c5acf71f27c0953009b10726752c2791f",
+        "bad": "91b904a6fcccecc8fb4c40c06a03fdf6f1cda1e69e3df84bda1b7b87686fc4a4",
+        "near": "9afec087c866fba4b4211202f2cbcf80537496e51aa903a8106b09e3cbdf95e0",
+        "far": "529f5528f254975a0364a4a84c2a231827521a8023bf5c2af7432a81080bb86e",
+        "back": "8a38406bde68860c1186eb3bdd1b8b686bae1eb0976fb7a832e379768a7f6bfe",
+        "keys": "81b9b2e2ef7ea60e798ef9e0bdf960f2fbbc082bf489dd294c1c946b7e160faf",
+        "good2": "df9ecb130037df6afe92922f0770e4116e45f8776e3f7a3f9ffc7a512919f53c",
+        "bad2": "f19cc6fd493a254e19ee8af4ac569b126c20211a5bed4ae9644210fe90cd5ed8",
+        "near2": "895b252710508476fba76063e9921bcd53c013b04f1ab17c4ac59b2bf419a5a1",
+        "far2": "8137f4c130251a73312c84e20192cceea96101d120e277d048315595cec4d390",
+        "back2": "aeb6fde8cc7157b899f9af09786e53eaf98774f223e4be812bd7bf9a6086e5c0",
+        "keys2": "eed5fd26b4f776ec88b4de52cc9fe7e38d7451fc047ec330774ccb087c2f9c3c"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:25:05.341286+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:25:21.525470+00:00",
+          "status": 200
+        }
+      ],
+      "id": "h977",
+      "unit": "word",
+      "text": "Музей НПСо",
+      "lost": "НПСо",
+      "good_box": [
+        281,
+        238,
+        78,
+        18
+      ],
+      "ok_box": [
+        281,
+        238,
+        78,
+        18
+      ],
+      "box": [
+        281,
+        238,
+        39,
+        18
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "near",
+          "far",
+          "keys"
+        ],
+        [
+          "near",
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        281,
+        238,
+        39,
+        18
+      ],
+      "repeat_good": [
+        281,
+        238,
+        78,
+        18
+      ],
+      "timeout": 55
+    },
+    {
+      "url": "https://www.pointermedia.ru/beisb/fb.htm",
+      "width": 371,
+      "step": 55,
+      "y": 126,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "8ea35fc1321843d74a0670f0175f928fc73c9697b5868ea136660d479a2f484f",
+        "good": "b976219ea87a4e404ddd45b8944b0bfc3a567a226e829a0d7978fd5796946165",
+        "bad": "764842d4211d6b6dec83c0dcb4d14e072505589f91ea87a5f507a93cb2c340ee",
+        "near": "9acdae33c430bb6fa7799a3d949676c5eb3d6a0c7ccfff1e61bd7525c35d52cf",
+        "far": "53771c6ee15929181e8504415eb1309cffdd5eced959ed10502aa4161e8ac686",
+        "back": "764842d4211d6b6dec83c0dcb4d14e072505589f91ea87a5f507a93cb2c340ee",
+        "keys": "02a535c9f95da1a878cc1b38ed07f6129f60b2a091e24849b47c2edaa4103c75",
+        "good2": "f724d45607db12be6b9c26425651b48afb39425e20ac27c0bd3b65f38c489495",
+        "bad2": "5b22ee09f11bfc878185b72a5d15eaaeb796fd6b53dc1ea20cf2cb2c9bdf6308",
+        "near2": "da9753b16865c85eb88b74b0dca56fa71d41ec59f858219875ed62052dfb5efa",
+        "far2": "ec1d6b881c61c38b0c0e5050802a763292a51a6c94d965ad83c541cf9c599750",
+        "back2": "5b22ee09f11bfc878185b72a5d15eaaeb796fd6b53dc1ea20cf2cb2c9bdf6308",
+        "keys2": "b1b163e8cf1126c71e93e540cb0bea0969fbe0afca5200bbe1b0460bb2937878"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:25:02.264937+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:25:13.458347+00:00",
+          "status": 200
+        }
+      ],
+      "id": "h648",
+      "unit": "letter",
+      "text": "КОМПАНИЯ",
+      "lost": "Я",
+      "good_box": [
+        202,
+        113,
+        194,
+        25
+      ],
+      "ok_box": [
+        202,
+        113,
+        194,
+        25
+      ],
+      "box": [
+        202,
+        113,
+        169,
+        25
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "near",
+          "far",
+          "keys"
+        ],
+        [
+          "near",
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        202,
+        113,
+        169,
+        25
+      ],
+      "repeat_good": [
+        202,
+        113,
+        194,
+        25
+      ],
+      "timeout": 55
+    },
+    {
+      "url": "https://extrememana.ru/index.php/component/content/article/12",
+      "width": 737,
+      "step": 192,
+      "y": 178,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "3af424d09dfe267c461bb22385c59698237665e408c385f257f1514d548ec7da",
+        "good": "3c88bc465e4c0e015e9ead974cf8c91b02e613ec08bd56176098692f1f1d3387",
+        "bad": "42fcd0ecb36b528e4d83bf6dd663b62cda4bc41a5719dc68275f0a102b0f486d",
+        "near": "97cbc7f2c14b81100832f3926ef241aff9c5b6082bdff6b6f921fca1d9f872f3",
+        "far": "c424c6c38cb60efd7bd4c7cfb138a2a76a370050734fc23160b23e045c78e222",
+        "back": "42fcd0ecb36b528e4d83bf6dd663b62cda4bc41a5719dc68275f0a102b0f486d",
+        "keys": "3a1959dfa357243e058c1f2abfb2d3d9edd9ea76daf47cd9734e30c7c2614e75",
+        "good2": "3c88bc465e4c0e015e9ead974cf8c91b02e613ec08bd56176098692f1f1d3387",
+        "bad2": "283303d8b51f8800b6c805ef533ed9d53593c6d0a6c373c0dffc0a8eee6e78ab",
+        "near2": "8ee3e6d71a1f037eeea6bcb0891c425c620e095645b0ec67680515483a8a79f9",
+        "far2": "41d11bf08d577158955666288dd71f13640676f7bb425aad6200953147397c59",
+        "back2": "283303d8b51f8800b6c805ef533ed9d53593c6d0a6c373c0dffc0a8eee6e78ab",
+        "keys2": "bbee7bd9cef2d138af1ae5fe58707a2f0ae2462014f163215512c85bc595cd5f"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:25:14.601083+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:25:36.176240+00:00",
+          "status": 200
+        }
+      ],
+      "id": "h637",
+      "unit": "word",
+      "text": "Экстремальный отдых на манском плёсе",
+      "lost": "плёсе",
+      "good_box": [
+        331,
+        165,
+        479,
+        23
+      ],
+      "ok_box": [
+        346,
+        165,
+        479,
+        23
+      ],
+      "box": [
+        331,
+        165,
+        406,
+        23
+      ],
+      "access": "readable",
+      "proof": [
+        [
+          "far",
+          "keys"
+        ],
+        [
+          "far",
+          "keys"
+        ]
+      ],
+      "repeat_box": [
+        331,
+        165,
+        406,
+        23
+      ],
+      "repeat_good": [
+        331,
+        165,
+        479,
+        23
+      ],
+      "timeout": 55
+    },
+    {
+      "url": "https://admomsk.ru/web/guest/new-kiosk/1365",
+      "width": 341,
+      "step": 48,
+      "y": 56,
+      "height": 910,
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "frames": {
+        "ok": "6a5436bf8b713a685f533bd2fc68981078e079842c63eaeec2399e10ef86c8b7",
+        "good": "c2f3f8c96510d7f3db3f27394f3e53381af157fcae0eb3e75147f49a87735e49",
+        "bad": "e7578e0e9bc5f5079cd1f1b295930b65c0c34e795935eb6b2145cfe43d8a69fc",
+        "near": "e7578e0e9bc5f5079cd1f1b295930b65c0c34e795935eb6b2145cfe43d8a69fc",
+        "far": "e7578e0e9bc5f5079cd1f1b295930b65c0c34e795935eb6b2145cfe43d8a69fc",
+        "back": "e7578e0e9bc5f5079cd1f1b295930b65c0c34e795935eb6b2145cfe43d8a69fc",
+        "keys": "e7578e0e9bc5f5079cd1f1b295930b65c0c34e795935eb6b2145cfe43d8a69fc",
+        "good2": "c2f3f8c96510d7f3db3f27394f3e53381af157fcae0eb3e75147f49a87735e49",
+        "bad2": "e7578e0e9bc5f5079cd1f1b295930b65c0c34e795935eb6b2145cfe43d8a69fc",
+        "near2": "e7578e0e9bc5f5079cd1f1b295930b65c0c34e795935eb6b2145cfe43d8a69fc",
+        "far2": "e7578e0e9bc5f5079cd1f1b295930b65c0c34e795935eb6b2145cfe43d8a69fc",
+        "back2": "e7578e0e9bc5f5079cd1f1b295930b65c0c34e795935eb6b2145cfe43d8a69fc",
+        "keys2": "e7578e0e9bc5f5079cd1f1b295930b65c0c34e795935eb6b2145cfe43d8a69fc"
+      },
+      "loads": [
+        {
+          "utc": "2026-12-20T11:29:00.982792+00:00",
+          "status": 200
+        },
+        {
+          "utc": "2026-12-20T11:29:20.881824+00:00",
+          "status": 200
+        }
+      ],
+      "id": "m209",
+      "unit": "letter",
+      "text": "Администрация",
+      "lost": "я",
+      "good_box": [
+        157,
+        42,
+        200,
+        29
+      ],
+      "ok_box": [
+        157,
+        42,
+        200,
+        29
+      ],
+      "box": [
+        157,
+        42,
+        184,
+        29
+      ],
+      "access": "hidden",
+      "proof": [
+        [],
+        []
+      ],
+      "repeat_box": [
+        157,
+        42,
+        184,
+        29
+      ],
+      "repeat_good": [
+        157,
+        42,
+        200,
+        29
+      ],
+      "timeout": 55
+    }
+  ],
+  "crops": [
+    {
+      "id": "s7",
+      "text": "Ответы на самые популярные вопросы",
+      "lost": "вопросы",
+      "good_box": [
+        43,
+        159,
+        714,
+        34
+      ],
+      "url": "https://ckit72.ru/questions",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:10:04.522636+00:00",
+      "height": 910,
+      "source": "fac660de6e8121cbe6ebb4fd2a2902dafdd8a2d7b30e5efe7238bc79a3648d8c",
+      "widths": {
+        "ok": 800,
+        "good": 784,
+        "word": 600,
+        "letter": 730
+      },
+      "word_box": [
+        43,
+        159,
+        557,
+        34
+      ],
+      "letter_box": [
+        43,
+        159,
+        687,
+        34
+      ]
+    },
+    {
+      "id": "s12",
+      "text": "КОНЦЕРТЫ, ЦИРК, ТЕАТРАЛЬНЫЕ СПЕКТАКЛИ",
+      "lost": "СПЕКТАКЛИ",
+      "good_box": [
+        53,
+        283,
+        677,
+        30
+      ],
+      "url": "https://kurskkoncert.ru/sobytija/",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:10:09.234847+00:00",
+      "height": 910,
+      "source": "49e54532c9fd0fe8b96e53983ef1058ea301a7e02963345edfddc9db46cdb537",
+      "widths": {
+        "ok": 800,
+        "good": 775,
+        "word": 550,
+        "letter": 707
+      },
+      "word_box": [
+        53,
+        283,
+        497,
+        30
+      ],
+      "letter_box": [
+        53,
+        283,
+        654,
+        30
+      ]
+    },
+    {
+      "id": "s32",
+      "text": "Запросы на копирование документов",
+      "lost": "документов",
+      "good_box": [
+        37,
+        304,
+        610,
+        33
+      ],
+      "url": "https://archive-vologda.ru/requests/copying",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:10:53.185387+00:00",
+      "height": 910,
+      "source": "2a5d11280adadf595df94240e7b82035c256635ce7f7d9249c31c3aa184531e1",
+      "widths": {
+        "ok": 800,
+        "good": 692,
+        "word": 451,
+        "letter": 626
+      },
+      "word_box": [
+        37,
+        304,
+        414,
+        33
+      ],
+      "letter_box": [
+        37,
+        304,
+        589,
+        33
+      ]
+    },
+    {
+      "id": "s47",
+      "text": "Перечень услуг с 25 Декабря по 11 Января",
+      "lost": "Января",
+      "good_box": [
+        0,
+        477,
+        497,
+        28
+      ],
+      "url": "https://turbaza86.ru/price",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:11:22.959507+00:00",
+      "height": 910,
+      "source": "844779f057874e36608151914ba6604bab56b4f5d70792638472d94c3b9eacc7",
+      "widths": {
+        "ok": 800,
+        "good": 542,
+        "word": 403,
+        "letter": 479
+      },
+      "word_box": [
+        0,
+        477,
+        403,
+        28
+      ],
+      "letter_box": [
+        0,
+        477,
+        479,
+        28
+      ]
+    },
+    {
+      "id": "s51",
+      "text": "СТОИМОСТЬ И ПОРЯДОК ОПЛАТЫ ОБУЧЕНИЯ",
+      "lost": "ОБУЧЕНИЯ",
+      "good_box": [
+        128,
+        385,
+        544,
+        31
+      ],
+      "url": "https://mgeu-nn.ru/stoimost-i-poryadok-oplaty-obucheniy/",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:11:23.008675+00:00",
+      "height": 910,
+      "source": "da0c4c10c292660bff9515d6d904dff2e6f54ca3defb1cd29b2e8f435f26e5d5",
+      "widths": {
+        "ok": 800,
+        "good": 717,
+        "word": 537,
+        "letter": 654
+      },
+      "word_box": [
+        128,
+        385,
+        409,
+        31
+      ],
+      "letter_box": [
+        128,
+        385,
+        526,
+        31
+      ]
+    },
+    {
+      "id": "s83",
+      "text": "Правила возврата билетов",
+      "lost": "билетов",
+      "good_box": [
+        564,
+        240,
+        203,
+        17
+      ],
+      "url": "https://kuzbasskray.ru/posetitelyam/stoimost-biletov.php",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:12:38.464967+00:00",
+      "height": 910,
+      "source": "0a552a1aaea031a59b3f6cb49ab6d311ce3f62c8b24c7d5394da8e0770f2b22f",
+      "widths": {
+        "ok": 800,
+        "good": 784,
+        "word": 702,
+        "letter": 755
+      },
+      "word_box": [
+        564,
+        240,
+        138,
+        17
+      ],
+      "letter_box": [
+        564,
+        240,
+        191,
+        17
+      ]
+    },
+    {
+      "id": "s85",
+      "text": "обслуживание в 2026 году",
+      "lost": "году",
+      "good_box": [
+        68,
+        216,
+        502,
+        41
+      ],
+      "url": "https://www.muzey43.ru/forvisitors/vxodnaya-plata-i-ekskursionnoe-obsluzhivanie",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:12:35.976869+00:00",
+      "height": 910,
+      "source": "fae269d1517ef96166fdfc0e41e669ff0be2e7da9a9c74daa58e024b8c9f088c",
+      "widths": {
+        "ok": 800,
+        "good": 615,
+        "word": 482,
+        "letter": 547
+      },
+      "word_box": [
+        68,
+        216,
+        414,
+        41
+      ],
+      "letter_box": [
+        68,
+        216,
+        479,
+        41
+      ]
+    },
+    {
+      "id": "s95",
+      "text": "Афиша ближайших мероприятий",
+      "lost": "мероприятий",
+      "good_box": [
+        129,
+        450,
+        541,
+        39
+      ],
+      "url": "https://udmfil.ru/",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:13:05.405762+00:00",
+      "height": 910,
+      "source": "1eca0000f2cf748ad330deb4007159983c0437bff566be1f028d691235a21f14",
+      "widths": {
+        "ok": 800,
+        "good": 715,
+        "word": 453,
+        "letter": 648
+      },
+      "word_box": [
+        129,
+        450,
+        324,
+        39
+      ],
+      "letter_box": [
+        129,
+        450,
+        519,
+        39
+      ]
+    },
+    {
+      "id": "s99",
+      "text": "Стоимость проезда в поездах пригородного сообщения",
+      "lost": "сообщения",
+      "good_box": [
+        8,
+        202,
+        672,
+        28
+      ],
+      "url": "https://pk-sakhalin.ru/tarify",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:12:56.975801+00:00",
+      "height": 910,
+      "source": "c42fd61f8d3c0eddafae0505314be156650d5d1a227c65db5e683dc9a8f64773",
+      "widths": {
+        "ok": 800,
+        "good": 725,
+        "word": 540,
+        "letter": 664
+      },
+      "word_box": [
+        8,
+        202,
+        532,
+        28
+      ],
+      "letter_box": [
+        8,
+        202,
+        656,
+        28
+      ]
+    },
+    {
+      "id": "s118",
+      "text": "База отдыха Лебяжье Татарстан",
+      "lost": "Татарстан",
+      "good_box": [
+        119,
+        756,
+        584,
+        38
+      ],
+      "url": "https://tatkazan.ru/baza-otdyiha-lebyazhe-tatarstan/",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:13:39.706952+00:00",
+      "height": 910,
+      "source": "153f1f778646c78fc7ab46dacae474e5b3bd05a3b187fc4133035427828f0da2",
+      "widths": {
+        "ok": 800,
+        "good": 748,
+        "word": 516,
+        "letter": 681
+      },
+      "word_box": [
+        119,
+        756,
+        397,
+        38
+      ],
+      "letter_box": [
+        119,
+        756,
+        562,
+        38
+      ]
+    },
+    {
+      "id": "s133",
+      "text": "Прокат лодок и катамаранов",
+      "lost": "катамаранов",
+      "good_box": [
+        142,
+        674,
+        518,
+        39
+      ],
+      "url": "https://www.cheremushki-str.ru/entertainment/boats/",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:14:11.818910+00:00",
+      "height": 910,
+      "source": "e2c98a517fbbb68465e1b1821b426227a2aad1953b101abc7606685304e88474",
+      "widths": {
+        "ok": 800,
+        "good": 705,
+        "word": 416,
+        "letter": 639
+      },
+      "word_box": [
+        142,
+        674,
+        274,
+        39
+      ],
+      "letter_box": [
+        142,
+        674,
+        497,
+        39
+      ]
+    },
+    {
+      "id": "s148",
+      "text": "Массовые катания",
+      "lost": "катания",
+      "good_box": [
+        183,
+        412,
+        244,
+        26
+      ],
+      "url": "https://led.odin-sport.ru/katok/",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:22:17.492940+00:00",
+      "height": 910,
+      "source": "e675f4011ecc851425a55d679447fe1ce3ea8d4a8f35115d4aa106a45b861b3f",
+      "widths": {
+        "ok": 610,
+        "good": 472,
+        "word": 320,
+        "letter": 410
+      },
+      "word_box": [
+        183,
+        412,
+        137,
+        26
+      ],
+      "letter_box": [
+        183,
+        412,
+        227,
+        26
+      ]
+    },
+    {
+      "id": "s151",
+      "text": "Режим работы катка",
+      "lost": "катка",
+      "good_box": [
+        296,
+        692,
+        208,
+        27
+      ],
+      "url": "https://tula.ls-rental.ru/",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:14:50.941248+00:00",
+      "height": 910,
+      "source": "70a75de84ac9af7c23249a3de005ec7e5045a1195674e5bac1887d699b3fed5f",
+      "widths": {
+        "ok": 800,
+        "good": 549,
+        "word": 445,
+        "letter": 491
+      },
+      "word_box": [
+        296,
+        692,
+        149,
+        27
+      ],
+      "letter_box": [
+        296,
+        692,
+        195,
+        27
+      ]
+    },
+    {
+      "id": "s446",
+      "text": "ПРОГУЛКА ПО ДЕРЕВНЕ",
+      "lost": "ДЕРЕВНЕ",
+      "good_box": [
+        237,
+        75,
+        162,
+        20
+      ],
+      "url": "https://wildsecretlife.ru/",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:15:37.322009+00:00",
+      "height": 910,
+      "source": "adc3356de8caa5d95c064b8748e2ab7186f72c9a087760cc69ef6945a6bef530",
+      "widths": {
+        "ok": 800,
+        "good": 444,
+        "word": 334,
+        "letter": 388
+      },
+      "word_box": [
+        237,
+        75,
+        97,
+        20
+      ],
+      "letter_box": [
+        237,
+        75,
+        151,
+        20
+      ]
+    },
+    {
+      "id": "s510",
+      "text": "Версия для слабовидящих",
+      "lost": "слабовидящих",
+      "good_box": [
+        544,
+        68,
+        169,
+        18
+      ],
+      "url": "https://kgsxa.ru/uslugi/veterinarnaya-klinika",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:19:19.260063+00:00",
+      "height": 910,
+      "source": "067c1f3b27dd49c2c6e5cfa971ec9ab0bc593fcb5f858d8a041e3179e6683e68",
+      "widths": {
+        "ok": 800,
+        "good": 758,
+        "word": 618,
+        "letter": 703
+      },
+      "word_box": [
+        544,
+        68,
+        74,
+        18
+      ],
+      "letter_box": [
+        544,
+        68,
+        159,
+        18
+      ]
+    },
+    {
+      "id": "s868",
+      "text": "Преимущества работы с нами",
+      "lost": "нами",
+      "good_box": [
+        240,
+        692,
+        321,
+        27
+      ],
+      "url": "https://platan.ru",
+      "browser": "159.0.8154.108",
+      "playwright": "1.65.3",
+      "utc": "2026-12-20T11:13:53.995080+00:00",
+      "height": 910,
+      "source": "94dbce553187c703dd817d98bedb2e69e2e6fc43ce839ca1da3fa9817f163cb2",
+      "widths": {
+        "ok": 800,
+        "good": 606,
+        "word": 502,
+        "letter": 546
+      },
+      "word_box": [
+        240,
+        692,
+        262,
+        27
+      ],
+      "letter_box": [
+        240,
+        692,
+        306,
+        27
+      ]
+    }
+  ]
+}

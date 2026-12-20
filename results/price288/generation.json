@@ -1,0 +1,36 @@
+{
+  "code": {
+    "commit": "d44a44eabbee987a9e31978bb207cf8a84a340c4",
+    "dirty": false
+  },
+  "script_sha256": "5cfd81f22fb2c5f0e46279cea7e20c23a120c711ef8af96b18c941370b0e7160",
+  "manifest_sha256": "37e4b81e21dd896ee9cec80b298606c7d6ef5f139a5a81661d8e2d8f45940319",
+  "seed": 19122026,
+  "viewport": [
+    960,
+    640
+  ],
+  "locale": "ru-RU",
+  "dpr": 1,
+  "offline": true,
+  "format": "PNG",
+  "family_count": 12,
+  "pages": 288,
+  "frames": 1152,
+  "previous_matching_size": {
+    "webui_v21": 0,
+    "webui_v22": 0,
+    "shift120": 0,
+    "price12": 0
+  },
+  "browser": "159.0.8154.108",
+  "channel": "chrome",
+  "dependencies": {
+    "playwright": "1.65.3",
+    "numpy": "2.5.4",
+    "pillow": "13.0.0"
+  },
+  "hardware": "Apple M5",
+  "platform": "macOS-26.7.1-arm64-arm-64bit",
+  "python": "3.12.15"
+}

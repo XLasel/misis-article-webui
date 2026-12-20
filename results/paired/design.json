@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "s001",
+    "axis": "x",
+    "px": 16,
+    "cue": "high",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s002",
+    "axis": "x",
+    "px": 30,
+    "cue": "low",
+    "role": "label",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s003",
+    "axis": "y",
+    "px": 16,
+    "cue": "low",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s004",
+    "axis": "y",
+    "px": 36,
+    "cue": "low",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s005",
+    "axis": "y",
+    "px": 16,
+    "cue": "low",
+    "role": "input",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s006",
+    "axis": "x",
+    "px": 36,
+    "cue": "low",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s007",
+    "axis": "x",
+    "px": 36,
+    "cue": "high",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s008",
+    "axis": "x",
+    "px": 36,
+    "cue": "low",
+    "role": "input",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s009",
+    "axis": "x",
+    "px": 30,
+    "cue": "low",
+    "role": "img",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s010",
+    "axis": "x",
+    "px": 30,
+    "cue": "low",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s011",
+    "axis": "y",
+    "px": 36,
+    "cue": "low",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s012",
+    "axis": "y",
+    "px": 36,
+    "cue": "low",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s013",
+    "axis": "y",
+    "px": 16,
+    "cue": "low",
+    "role": "label",
+    "sign": 1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s014",
+    "axis": "y",
+    "px": 36,
+    "cue": "low",
+    "role": "label",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s015",
+    "axis": "y",
+    "px": 30,
+    "cue": "low",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s016",
+    "axis": "y",
+    "px": 16,
+    "cue": "low",
+    "role": "img",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s017",
+    "axis": "y",
+    "px": 16,
+    "cue": "high",
+    "role": "img",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s018",
+    "axis": "x",
+    "px": 16,
+    "cue": "high",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s019",
+    "axis": "x",
+    "px": 16,
+    "cue": "high",
+    "role": "label",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s020",
+    "axis": "y",
+    "px": 30,
+    "cue": "high",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s021",
+    "axis": "y",
+    "px": 16,
+    "cue": "high",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s022",
+    "axis": "y",
+    "px": 30,
+    "cue": "low",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s023",
+    "axis": "x",
+    "px": 36,
+    "cue": "high",
+    "role": "img",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s024",
+    "axis": "x",
+    "px": 30,
+    "cue": "high",
+    "role": "btn",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s025",
+    "axis": "y",
+    "px": 30,
+    "cue": "low",
+    "role": "label",
+    "sign": -1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s026",
+    "axis": "y",
+    "px": 16,
+    "cue": "high",
+    "role": "input",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s027",
+    "axis": "y",
+    "px": 16,
+    "cue": "low",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s028",
+    "axis": "y",
+    "px": 30,
+    "cue": "high",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s029",
+    "axis": "x",
+    "px": 16,
+    "cue": "low",
+    "role": "input",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s030",
+    "axis": "y",
+    "px": 36,
+    "cue": "high",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s031",
+    "axis": "y",
+    "px": 36,
+    "cue": "high",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s032",
+    "axis": "x",
+    "px": 16,
+    "cue": "low",
+    "role": "btn",
+    "sign": -1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s033",
+    "axis": "x",
+    "px": 16,
+    "cue": "low",
+    "role": "label",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s034",
+    "axis": "y",
+    "px": 30,
+    "cue": "high",
+    "role": "label",
+    "sign": 1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s035",
+    "axis": "x",
+    "px": 30,
+    "cue": "low",
+    "role": "label",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s036",
+    "axis": "x",
+    "px": 36,
+    "cue": "high",
+    "role": "label",
+    "sign": 1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s037",
+    "axis": "y",
+    "px": 16,
+    "cue": "low",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s038",
+    "axis": "y",
+    "px": 30,
+    "cue": "low",
+    "role": "label",
+    "sign": 1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s039",
+    "axis": "x",
+    "px": 30,
+    "cue": "low",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s040",
+    "axis": "x",
+    "px": 30,
+    "cue": "high",
+    "role": "label",
+    "sign": 1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s041",
+    "axis": "y",
+    "px": 36,
+    "cue": "low",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s042",
+    "axis": "x",
+    "px": 30,
+    "cue": "high",
+    "role": "img",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s043",
+    "axis": "x",
+    "px": 30,
+    "cue": "high",
+    "role": "input",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s044",
+    "axis": "y",
+    "px": 16,
+    "cue": "high",
+    "role": "input",
+    "sign": 1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s045",
+    "axis": "y",
+    "px": 16,
+    "cue": "high",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s046",
+    "axis": "x",
+    "px": 36,
+    "cue": "low",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s047",
+    "axis": "y",
+    "px": 36,
+    "cue": "low",
+    "role": "img",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s048",
+    "axis": "x",
+    "px": 30,
+    "cue": "low",
+    "role": "input",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s049",
+    "axis": "x",
+    "px": 36,
+    "cue": "high",
+    "role": "input",
+    "sign": -1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s050",
+    "axis": "y",
+    "px": 16,
+    "cue": "high",
+    "role": "label",
+    "sign": -1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s051",
+    "axis": "x",
+    "px": 36,
+    "cue": "low",
+    "role": "btn",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s052",
+    "axis": "x",
+    "px": 16,
+    "cue": "high",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s053",
+    "axis": "x",
+    "px": 36,
+    "cue": "high",
+    "role": "label",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s054",
+    "axis": "y",
+    "px": 16,
+    "cue": "high",
+    "role": "label",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s055",
+    "axis": "y",
+    "px": 30,
+    "cue": "high",
+    "role": "label",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s056",
+    "axis": "x",
+    "px": 16,
+    "cue": "low",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s057",
+    "axis": "y",
+    "px": 16,
+    "cue": "low",
+    "role": "btn",
+    "sign": -1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s058",
+    "axis": "y",
+    "px": 36,
+    "cue": "low",
+    "role": "input",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s059",
+    "axis": "x",
+    "px": 16,
+    "cue": "low",
+    "role": "label",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s060",
+    "axis": "x",
+    "px": 36,
+    "cue": "low",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s061",
+    "axis": "x",
+    "px": 16,
+    "cue": "low",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s062",
+    "axis": "x",
+    "px": 16,
+    "cue": "low",
+    "role": "img",
+    "sign": -1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s063",
+    "axis": "x",
+    "px": 36,
+    "cue": "low",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s064",
+    "axis": "y",
+    "px": 36,
+    "cue": "low",
+    "role": "label",
+    "sign": 1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s065",
+    "axis": "x",
+    "px": 30,
+    "cue": "high",
+    "role": "label",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s066",
+    "axis": "x",
+    "px": 16,
+    "cue": "high",
+    "role": "btn",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s067",
+    "axis": "y",
+    "px": 36,
+    "cue": "high",
+    "role": "label",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s068",
+    "axis": "x",
+    "px": 36,
+    "cue": "high",
+    "role": "input",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s069",
+    "axis": "x",
+    "px": 30,
+    "cue": "high",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s070",
+    "axis": "x",
+    "px": 36,
+    "cue": "low",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s071",
+    "axis": "x",
+    "px": 30,
+    "cue": "low",
+    "role": "btn",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s072",
+    "axis": "x",
+    "px": 16,
+    "cue": "high",
+    "role": "label",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s073",
+    "axis": "y",
+    "px": 30,
+    "cue": "low",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s074",
+    "axis": "y",
+    "px": 16,
+    "cue": "high",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s075",
+    "axis": "x",
+    "px": 30,
+    "cue": "high",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s076",
+    "axis": "y",
+    "px": 30,
+    "cue": "high",
+    "role": "btn",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s077",
+    "axis": "y",
+    "px": 16,
+    "cue": "high",
+    "role": "btn",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s078",
+    "axis": "x",
+    "px": 30,
+    "cue": "high",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s079",
+    "axis": "y",
+    "px": 16,
+    "cue": "low",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s080",
+    "axis": "y",
+    "px": 30,
+    "cue": "low",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s081",
+    "axis": "y",
+    "px": 30,
+    "cue": "low",
+    "role": "btn",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s082",
+    "axis": "y",
+    "px": 30,
+    "cue": "high",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s083",
+    "axis": "x",
+    "px": 30,
+    "cue": "high",
+    "role": "input",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s084",
+    "axis": "x",
+    "px": 16,
+    "cue": "low",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s085",
+    "axis": "y",
+    "px": 36,
+    "cue": "high",
+    "role": "input",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s086",
+    "axis": "y",
+    "px": 36,
+    "cue": "high",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s087",
+    "axis": "y",
+    "px": 36,
+    "cue": "high",
+    "role": "input",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s088",
+    "axis": "y",
+    "px": 16,
+    "cue": "low",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s089",
+    "axis": "y",
+    "px": 36,
+    "cue": "low",
+    "role": "btn",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s090",
+    "axis": "y",
+    "px": 16,
+    "cue": "high",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s091",
+    "axis": "x",
+    "px": 30,
+    "cue": "high",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s092",
+    "axis": "x",
+    "px": 36,
+    "cue": "high",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s093",
+    "axis": "x",
+    "px": 30,
+    "cue": "low",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s094",
+    "axis": "y",
+    "px": 30,
+    "cue": "low",
+    "role": "img",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s095",
+    "axis": "x",
+    "px": 36,
+    "cue": "high",
+    "role": "btn",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s096",
+    "axis": "x",
+    "px": 36,
+    "cue": "high",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s097",
+    "axis": "x",
+    "px": 16,
+    "cue": "high",
+    "role": "input",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s098",
+    "axis": "y",
+    "px": 30,
+    "cue": "high",
+    "role": "img",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s099",
+    "axis": "x",
+    "px": 30,
+    "cue": "low",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "text"
+    }
+  },
+  {
+    "id": "s100",
+    "axis": "y",
+    "px": 30,
+    "cue": "high",
+    "role": "input",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s101",
+    "axis": "x",
+    "px": 16,
+    "cue": "low",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s102",
+    "axis": "y",
+    "px": 16,
+    "cue": "low",
+    "role": "label",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s103",
+    "axis": "x",
+    "px": 16,
+    "cue": "high",
+    "role": "img",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s104",
+    "axis": "y",
+    "px": 36,
+    "cue": "high",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s105",
+    "axis": "y",
+    "px": 30,
+    "cue": "low",
+    "role": "input",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s106",
+    "axis": "x",
+    "px": 36,
+    "cue": "high",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s107",
+    "axis": "y",
+    "px": 36,
+    "cue": "low",
+    "role": "btn",
+    "sign": 1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s108",
+    "axis": "x",
+    "px": 30,
+    "cue": "low",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s109",
+    "axis": "y",
+    "px": 36,
+    "cue": "high",
+    "role": "img",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s110",
+    "axis": "x",
+    "px": 16,
+    "cue": "high",
+    "role": "input",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s111",
+    "axis": "x",
+    "px": 16,
+    "cue": "low",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s112",
+    "axis": "y",
+    "px": 36,
+    "cue": "high",
+    "role": "label",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s113",
+    "axis": "x",
+    "px": 16,
+    "cue": "high",
+    "role": "card",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s114",
+    "axis": "y",
+    "px": 30,
+    "cue": "high",
+    "role": "input",
+    "sign": 1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s115",
+    "axis": "y",
+    "px": 30,
+    "cue": "low",
+    "role": "img",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s116",
+    "axis": "y",
+    "px": 30,
+    "cue": "high",
+    "role": "card",
+    "sign": 1,
+    "benign": {
+      "role": "label"
+    }
+  },
+  {
+    "id": "s117",
+    "axis": "x",
+    "px": 36,
+    "cue": "low",
+    "role": "img",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s118",
+    "axis": "x",
+    "px": 36,
+    "cue": "low",
+    "role": "label",
+    "sign": 1,
+    "benign": {
+      "role": "title"
+    }
+  },
+  {
+    "id": "s119",
+    "axis": "y",
+    "px": 36,
+    "cue": "high",
+    "role": "btn",
+    "sign": -1,
+    "benign": {
+      "role": "nav"
+    }
+  },
+  {
+    "id": "s120",
+    "axis": "x",
+    "px": 36,
+    "cue": "low",
+    "role": "label",
+    "sign": -1,
+    "benign": {
+      "role": "title"
+    }
+  }
+]

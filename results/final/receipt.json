@@ -1,0 +1,9 @@
+{
+  "selection_commit": "e99d27a5221da8e08e4c4eb2fd5a489e9c55b887",
+  "name": "yolo26s_v2.2_960_s0",
+  "checkpoint_sha256": "3c404bd3c747cf460e7e1e090b7baa00326c19bc617a4785dd54777007c09832",
+  "validation_sha256": "cd5956005ef119445d88e422beb6e156bb2e38befb4c7dd1686e8fe07d18c3b5",
+  "training_run_sha256": "ba69d171bf05a3489ddc887911f1c8f53a8b5c09d872649d90bb372ef816c678",
+  "selected_conf": 0.03,
+  "test_sha256": "d3abac5b70ad3ac3f98d2e8a2b5033fb2a4ee8e722c50d56b15febe326833166"
+}

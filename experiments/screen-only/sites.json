@@ -1,0 +1,137 @@
+{
+  "shoes": [
+    "https://prestige-master.su/price",
+    "td.catalog-value",
+    "Самара, ателье «Престиж Мастер»"
+  ],
+  "timber": [
+    "https://dub-panel.ru/price/",
+    "td",
+    "Москва, пиломатериалы «Дуб-Панель»"
+  ],
+  "print": [
+    "https://foto2all.ru/uslugi/fotopechat.html",
+    "td.num",
+    "Санкт-Петербург, фотопечать Foto2All"
+  ],
+  "lab": [
+    "https://photo.v1.spb.ru/pechat-fotografij/",
+    "td",
+    "Санкт-Петербург, фотопечать V1"
+  ],
+  "swim": [
+    "https://ufa-bassein.ru/price/",
+    "td",
+    "Уфа, бассейн «Юность»"
+  ],
+  "cards": [
+    "https://dpl-print.ru/produktsiya/vizitki/",
+    "td",
+    "Москва, визитки Digital Print Lab"
+  ],
+  "repair": [
+    "https://autozion.ru/uslugi/",
+    "td",
+    "Рязань, техцентр Autozion"
+  ],
+  "pool": [
+    "https://spartak-sib.ru/preyskurant/",
+    "td strong",
+    "Новосибирск, бассейн «Спартак»"
+  ],
+  "gift": [
+    "https://vagonchikspb.ru/catalog/tovary_dlya_prazdnika2020/novyy_god/",
+    "span.price_value",
+    "Санкт-Петербург, магазин «Вагончик»"
+  ],
+  "garden": [
+    "https://www.green-dvorik.ru/catalog/seedlings/sazhency-yabloni/",
+    "span.category-body__table-price",
+    "Московский регион, питомник Green Dvorik"
+  ],
+  "clean": [
+    "https://lfrance.ru/dry_cleaning",
+    "a strong",
+    "Новосибирск, химчистка Le Lus De La France"
+  ],
+  "hall": [
+    "https://almaz-club.ru/arenda-sportivnogo-zala/",
+    "p strong",
+    "Санкт-Петербург, аренда зала «Алмаз»"
+  ],
+  "wheel": [
+    "https://r15shinomontazh.ru/prices/",
+    "td div.jet-table__cell-text",
+    "Шиномонтаж R15"
+  ],
+  "dental": [
+    "https://sgagarina.ru/uslugi-i-tseny/",
+    "div.menu-price-price.price",
+    "Вологда, стоматология «Содружество»"
+  ],
+  "tennis": [
+    "https://mygame33.ru/price/",
+    "td.has-text-align-center",
+    "Клуб настольного тенниса «Моя игра»"
+  ],
+  "cats": [
+    "https://zoohotelspb.ru/tseny",
+    "td.tbletd22",
+    "Санкт-Петербург, зооотель «Милый Друг»"
+  ],
+  "yoga": [
+    "https://yoga-nsk.ru/price/",
+    "td",
+    "Новосибирск, йога-центр «Намасте»"
+  ],
+  "sewing": [
+    "https://www.zolotanitka.ru/node/579",
+    "td",
+    "Ателье «Золотая Ниточка»"
+  ],
+  "tailor": [
+    "https://spiretti.com/",
+    "td.htCenter",
+    "Ателье по ремонту одежды «Палаццо»"
+  ],
+  "shirt": [
+    "https://www.kazan.modern-it.ru/pechat",
+    "td",
+    "Казань, печать на футболках"
+  ],
+  "paddle": [
+    "https://prokat-sapov.ru/",
+    "span.elementor-price-list-price",
+    "Красноярск, прокат сапов"
+  ],
+  "arena": [
+    "https://adrenalin-sar.orgs.biz/",
+    "div.product-price",
+    "Саратов, футбольный центр Adrenalin"
+  ],
+  "dance": [
+    "https://d-motion.ru/",
+    "span.price__actual",
+    "Школа танцев и воздушной акробатики"
+  ],
+  "fitness": [
+    "https://i-talya2010.ru/tseny",
+    "span,b",
+    "Фитнес-клуб «И-Талия»"
+  ],
+  "crane": [
+    "https://stroyavtopark.ru/kirov/ceny",
+    "td b",
+    "Киров, аренда спецтехники «СтройАвтоПарк»"
+  ],
+  "appliance": [
+    "https://remteh71.ru/",
+    "#prices div.price",
+    "Тула, РБТ, ремонт бытовой техники"
+  ],
+  "sofa": [
+    "https://chistula-nsk.ru/price",
+    "span",
+    "Новосибирск, клининг «Чистюля»"
+  ]
+}
