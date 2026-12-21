@@ -81,8 +81,8 @@ def triptych():
         label(74, y, "Эталон"),
         f'<path d="M165 {y-6}h52" stroke="{ACCENT}" stroke-width="4.5" stroke-dasharray="8 14"/>',
         label(227, y, "Прогноз"),
-        label(504, y, f"Попадание, IoU = {overlap:.3f}".replace(".", ","), 21, "middle"),
-        label(844, y, "Ложная тревога", 21, "middle"),
+        label(504, y, f"Перекрытие {overlap:.3f}".replace(".", ","), 21, "middle"),
+        label(844, y, "Ложное срабатывание", 21, "middle"),
     ])
     return svg(1008, round(y + 9), parts)
 

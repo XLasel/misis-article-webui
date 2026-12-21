@@ -25,7 +25,7 @@
 <path d="M391.7020464767447 179H283.23640956811016" stroke="#5e5a56" stroke-width="2"/>
 <circle cx="391.7020464767447" cy="179" r="7" stroke="#242321" stroke-width="3" fill="#ffffff"/>
 <rect x="275.23640956811016" y="171" width="16" height="16" fill="#792f3d"/>
-<text x="795" y="27" text-anchor="middle" font-family="Times New Roman" font-size="23" font-weight="bold" fill="#242321">Весь элемент</text>
+<text x="795" y="27" text-anchor="middle" font-family="Times New Roman" font-size="23" font-weight="bold" fill="#242321">Расширенная рамка</text>
 <path d="M620 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
 <text x="620" y="224" text-anchor="middle" font-family="Times New Roman" font-size="20" font-weight="normal" fill="#5e5a56">0,38</text>
 <path d="M690 47v151" stroke="#d2cfcb" stroke-width="1.5"/>
@@ -50,7 +50,7 @@
 <path d="M732.7359896011892 179H922.9742416753743" stroke="#5e5a56" stroke-width="2"/>
 <circle cx="732.7359896011892" cy="179" r="7" stroke="#242321" stroke-width="3" fill="#ffffff"/>
 <rect x="914.9742416753743" y="171" width="16" height="16" fill="#792f3d"/>
-<text x="14" y="270" text-anchor="start" font-family="Times New Roman" font-size="21" font-weight="normal" fill="#242321">mAP50–95</text>
+<text x="14" y="270" text-anchor="start" font-family="Times New Roman" font-size="21" font-weight="normal" fill="#242321">Средняя точность</text>
 <circle cx="253" cy="263" r="7" stroke="#242321" stroke-width="3" fill="#ffffff"/>
 <text x="275" y="270" text-anchor="start" font-family="Times New Roman" font-size="21" font-weight="normal" fill="#242321">Обучение на версии 2.1</text>
 <rect x="566" y="255" width="16" height="16" fill="#792f3d"/>

@@ -86,7 +86,13 @@ def _item(key: str, fields: dict[str, str]) -> str:
         return r"\bibitem{" + key + "} " + entry
     body = f"{f['title']} / {authors}"
     venue = f.get("journal") or f.get("booktitle")
-    if venue:
+    if f.get("site"):
+        body = f["title"]
+        if f.get("archiveprefix"):
+            family, given = fields["author"].split(" and ")[0].split(",", 1)
+            body = f"{_text(family)},~{given.strip()[0]}. {body} / {authors}"
+        body += f" // {f['site']} : [сайт]"
+    elif venue:
         body += f" // {venue}"
     parts = [body, f["year"]]
     if f.get("volume"):
@@ -99,7 +105,7 @@ def _item(key: str, fields: dict[str, str]) -> str:
         parts.append("Art.~" + f["articleno"])
     if f.get("numpages"):
         parts.append(f["numpages"] + "~p")
-    if f.get("eprint") and f.get("archiveprefix"):
+    if f.get("eprint") and f.get("archiveprefix") and not f.get("site"):
         parts.append(f["archiveprefix"] + ":" + f["eprint"])
     for name, prefix in (("doi", r"10\.\d+/"), ("url", r"https?://")):
         if name in fields:

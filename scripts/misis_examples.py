@@ -126,7 +126,7 @@ def ranking():
         return f'<rect x="{x-8}" y="{y-8}" width="16" height="16" fill="{ACCENT}"/>'
 
     parts = []
-    for k, (ref, title) in enumerate((("remainder", "Видимая часть элемента"), ("whole", "Весь элемент"))):
+    for k, (ref, title) in enumerate((("remainder", "Видимая часть элемента"), ("whole", "Расширенная рамка"))):
         a = 125 + 495*k
         parts.append(label(a+175, 27, title, 23, "middle", True))
         for tick in range(38, 49, 2):
@@ -139,7 +139,7 @@ def ranking():
             u, v = [a+(values[f"v2.{version}_s{seed}"][ref]["map50_95"] - .38)*3500 for version in [1, 2]]
             parts.extend([f'<path d="M{u} {y}H{v}" stroke="{MUTED}" stroke-width="2"/>',
                           circle(u, y), square(v, y)])
-    parts.extend([label(14, 270, "mAP50–95", 21),
+    parts.extend([label(14, 270, "Средняя точность", 21),
                   circle(253, 263), label(275, 270, "Обучение на версии 2.1"),
                   square(574, 263), label(596, 270, "Обучение на версии 2.2")])
     return svg(1008, 284, parts)

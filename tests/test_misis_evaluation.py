@@ -101,9 +101,10 @@ class SharedEvaluationTables(unittest.TestCase):
                 self.assertEqual(data["manifest_sha256"], sha(manifest))
                 self.assertEqual(data["snapshot_sha256"], sha(snapshot))
 
-    def assert_table(self, rows):
-        expected = Counter(tuple(map(str, row)) for row in rows)
+    def assert_table(self, rows, study_labels=None):
         for path, actual in self.drafts.items():
+            labels = study_labels if study_labels and path == "paper/draft_ru.md" else {}
+            expected = Counter((labels.get(row[0], str(row[0])), *map(str, row[1:])) for row in rows)
             with self.subTest(path=path, first=rows[0][0]):
                 matches = actual.count(expected)
                 if matches == 0:
@@ -237,4 +238,8 @@ class SharedEvaluationTables(unittest.TestCase):
         self.assertEqual(kinds, {"clip": 32, "overlap": 16})
         series.append(("Всего", len(hosts), totals["signal"], totals["hit"], totals["top3"]))
         self.assert_table(series)
-        self.assert_table(list(controls.values()))
+        self.assert_table(list(controls.values()), study_labels={
+            "YOLO26s, один кадр": "Детектор YOLO26s, один кадр",
+            "Гибрид без YOLO26s, два кадра": "Гибрид без детектора YOLO26s, два кадра",
+            "Гибрид с YOLO26s, два кадра": "Гибрид с детектором YOLO26s, два кадра",
+        })
