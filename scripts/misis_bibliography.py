@@ -156,6 +156,8 @@ def markdown_references(markdown: str, bib_text: str) -> str:
             else:
                 title = f"[{title}]({url})"
             title += _access_date(fields)
+        if fields.get("edn"):
+            title += f". — EDN {fields['edn']}"
         author = fields["author"].split(" and ")[0].partition(",")[0]
         if " and " in fields["author"]:
             author += " и др."

@@ -236,8 +236,8 @@
 3. <a id="ref-tanno2020rebdiff"></a>Tanno и др. (2020). [Region-based Detection of Essential Differences in Image-based Visual Regression Testing](https://doi.org/10.2197/ipsjjip.28.268).
 4. <a id="ref-liu2023nighthawk"></a>Liu и др. (2023). [Nighthawk: Fully Automated Localizing UI Display Issues via Visual Understanding](https://doi.org/10.1109/TSE.2022.3150876).
 5. <a id="ref-sun2026screenproof"></a>Sun и др. (2026). [ScreenProof: Where Is This Screen Wrong? Finding UI Faults Without a Reference](https://arxiv.org/abs/2611.10234) (дата обращения: 12.12.2026).
-6. <a id="ref-ismailova2026ui"></a>Исмаилова (2026). Детекция элементов пользовательского интерфейса на скриншотах веб приложений для автоматизированного контроля изменений.
-7. <a id="ref-chetvertkov2026ui"></a>Четвертков (2026). Нейросетевые методы для детектирования элементов пользовательского интерфейса.
+6. <a id="ref-ismailova2026ui"></a>Исмаилова (2026). Детекция элементов пользовательского интерфейса на скриншотах веб приложений для автоматизированного контроля изменений. — EDN ABIJVE.
+7. <a id="ref-chetvertkov2026ui"></a>Четвертков (2026). Нейросетевые методы для детектирования элементов пользовательского интерфейса. — EDN QSRHDG.
 8. <a id="ref-zhang2021screen"></a>Zhang и др. (2021). [Screen Recognition: Creating Accessibility Metadata for Mobile Applications from Pixels](https://doi.org/10.1145/3411764.3445186). [Электронный ресурс](https://www.ldegreef.com/pdfs/ScreenRecognition_Supplementary_Material.pdf) (дата обращения: 19.12.2026).
 9. <a id="ref-liao2024mismatch"></a>Liao и др. (2024). [Transferring Labels to Solve Annotation Mismatches Across Object Detection Datasets](https://proceedings.iclr.cc/paper_files/paper/2024/hash/5d56e69c317429945785ede86c00b44e-Abstract-Conference.html) (дата обращения: 19.12.2026).
 10. <a id="ref-singh2025cocorem"></a>Singh и др. (2025). [Benchmarking Object Detectors with COCO: A New Path Forward](https://doi.org/10.1007/978-3-031-72784-9_16). [Электронный ресурс](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06053.pdf) (дата обращения: 19.12.2026).

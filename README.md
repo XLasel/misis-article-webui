@@ -1,8 +1,8 @@
 # Визуальные дефекты веб-интерфейсов
 
-**Екатерина Алексеевна Булгакова, Ксения Павловна Карпова** · НИТУ «МИСИС», МПИ-26-1-2
+**Е. А. Булгакова, К. П. Карпова** · НИТУ «МИСИС», МПИ-26-1-2
 
-**[Статья для МИСИС · PDF](https://github.com/XLasel/misis-article-webui/releases/download/v1.2/article.pdf)**　·　**[Журнальная рукопись · PDF](https://github.com/XLasel/misis-article-webui/releases/download/v1.1/journal.pdf)**　·　**[История исследования](docs/RESEARCH_HISTORY.md)**
+**[Статья для МИСИС · PDF](https://github.com/XLasel/misis-article-webui/releases/download/v1.3/article.pdf)**　·　**[Журнальная рукопись · PDF](https://github.com/XLasel/misis-article-webui/releases/download/v1.1/journal.pdf)**　·　**[История исследования](docs/RESEARCH_HISTORY.md)**
 
 Как по снимкам экрана обнаружить визуальный дефект, указать его место и отличить его от допустимого изменения страницы? Обе редакции опираются на одни и те же эксперименты.
 
