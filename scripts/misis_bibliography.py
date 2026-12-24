@@ -174,7 +174,8 @@ def render_bibliography(bib_text: str, keys: list[str]) -> str:
         raise ValueError(f"Unknown citation keys: {', '.join(missing)}")
     if not cited:
         raise ValueError("No citations in the manuscript")
-    lines = [r"\begin{thebibliography}{" + str(len(cited)) + "}", r"\urlstyle{same}"]
+    lines = [r"\begin{thebibliography}{" + str(len(cited)) + "}", r"\urlstyle{same}",
+             r"\setlength{\itemsep}{1pt plus 0.5pt minus 1pt}"]
     lines.extend(_item(key, records[key]) for key in cited)
     lines.append(r"\end{thebibliography}")
     return "\n".join(lines)
