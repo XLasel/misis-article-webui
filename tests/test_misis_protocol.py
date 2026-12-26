@@ -56,6 +56,28 @@ class TestEvaluationProtocol(unittest.TestCase):
                     cells.append(" / ".join(counts))
             self.assertIn("| " + " | ".join([title, *cells]) + " |", self.paper)
 
+    def test_phase_table_and_comparisons(self):
+        data = read("shift-phase/summary.json")["all"]
+        labels = {
+            "phase": "Фазовая корреляция",
+            "phase_disambiguate": "Фазовая корреляция с уточнением",
+            "contours": "Корреляция контуров",
+            "contours_no_thresholds": "Контуры без проверки пика",
+            "phase_disambiguate_verified": "Фазовая корреляция с уточнением и проверкой по контурам",
+        }
+        section, = [s for s in self.paper.split("\n\n") if s.startswith("| Оценка сдвига |")]
+        expected = []
+        for method, name in labels.items():
+            row = [name, *(str(data[method][key]) for key in ("H", "C", "J"))]
+            expected.append("| " + " | ".join(row) + " |")
+            self.assertIn(" & ".join(row), self.tex)
+        self.assertEqual(section.splitlines()[2:], expected)
+        baseline, contours = data["phase_disambiguate"], data["contours"]
+        loss = 100 * (baseline["H"] - contours["H"]) / baseline["H"]
+        gain = 100 * (contours["J"] - baseline["J"]) / data["n"]
+        self.assertIn(f"{loss:.1f} % меньше".replace(".", ","), self.paper)
+        self.assertIn(f"{gain:.2f} процентного пункта".replace(".", ","), self.paper)
+
     def test_secondary_threshold(self):
         totals = Counter()
         for row in self.rows:

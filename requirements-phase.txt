@@ -1,0 +1,11 @@
+# CPU replay on Python 3.12. No packages are needed for score_phase.py.
+numpy==2.5.4
+scipy==1.18.1
+scikit-image==0.26.0
+opencv-python==5.0.0.93
+imageio==2.38.2
+lazy-loader==0.6
+networkx==3.7
+packaging==26.4
+pillow==13.0.0
+tifffile==2026.11.26

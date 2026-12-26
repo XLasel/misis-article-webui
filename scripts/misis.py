@@ -33,6 +33,8 @@ TABLES = {
         ("Отбор моделей на графическом процессоре T4. Средняя точность по девяти классам на общей валидационной выборке", (35, 17, 17, 21)),
     ("Вход или метод", "Запуск", "Попадания", "Ложные срабатывания", "Успехи"):
         ("Сравнение методов в 120 сценариях Shift120", (32, 12, 16, 23, 12)),
+    ("Оценка сдвига", "H", "C", "J"):
+        ("Поиск сдвига на Shift120. Число попаданий (H), сигналов на контроле (C) и попаданий без сигнала на контроле (J)", (60, 10, 10, 10)),
     ("Метод", "H по элементу", "H по тексту", "J по элементу", "J по тексту"):
         ("Попадания (H) и попадания без сигнала на контроле (J) на 24 подписях Shift120. В каждой тройке даны результаты запусков 0, 1 и 2", (25, 17, 16, 18, 17)),
     ("Серия", "Сайтов", "Сигнал", "Первая", "Среди трёх"):
@@ -211,7 +213,7 @@ def render(markdown: str, bib: str, meta: dict, *, check: bool) -> str:
     markdown = re.sub(r"(?m)^## [IVX]+\. ", "## ", markdown)
     markdown = re.sub(r"(?m)^### [A-Z]\. ", "### ", markdown)
     captions = re.findall(r"(?m)^\*\*Таблица ([IVX]+)\. (.+)\*\*$", markdown)
-    numbers = "I II III IV V VI VII".split()
+    numbers = "I II III IV V VI VII VIII".split()
     if [n for n, _ in captions] != numbers or re.findall(r"В таблице ([IVX]+) ", markdown) != numbers:
         raise ValueError("Check Roman table numbering and references in draft_ru.md")
     markdown = re.sub(r"(?m)^\*\*Таблица [IVX]+\. .+\*\*\n\n", "", markdown)
@@ -265,9 +267,6 @@ def render(markdown: str, bib: str, meta: dict, *, check: bool) -> str:
     if entries:
         lines.append(notes)
         refs = refs.replace(r"\end{thebibliography}", entries + "\n" + r"\end{thebibliography}")
-    # Balance the last two columns at a reference boundary in the print edition.
-    split = r"\bibitem{singh2025cocorem}"
-    refs = refs.replace(split, r"\newpage" + "\n" + split)
     lines.extend([r"\renewcommand{\refname}{ЛИТЕРАТУРА}", refs, r"\end{document}"])
     return "\n\n".join(lines) + "\n"
 

@@ -101,3 +101,8 @@ results/paired/training/** -text
 results/final/*.json -text
 results/val-ranked/eval_ranked.json -text
 docs/history.csv text eol=lf
+
+# Preserve the Shift120 phase comparison on Windows.
+results/shift-phase/*.json -text
+scripts/*_phase.py text eol=lf
+requirements-phase.txt text eol=lf

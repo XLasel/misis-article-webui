@@ -1,0 +1,60 @@
+{
+  "experiment": "Shift120 vector estimation and abstention, exploratory replay",
+  "recorded_utc": "2026-12-26T09:32:38+00:00",
+  "baseline_commit": "a0697f02139418e11fb7b097d38d3b684817d4b0",
+  "input_sha256": {
+    "shift120-v1.zip": "b1842d50549b3cd3dbc0ff27ea041ac0b711dd7d0ca74c9d5eaa4cbea0c70c00",
+    "manifest.json": "ebfc811935f92842b5791b1bfd191b8490f3c4b88788bd6e69830f312203c0d1",
+    "generation.json": "53dcf1e0dca99b5fad8f77033665ce5c5aeb70cdbf56bed3019b7fafd2d8ece2"
+  },
+  "environment": {
+    "python": "3.12.15",
+    "platform": "macOS-26.7.1-arm64-arm-64bit",
+    "hardware": "arm64",
+    "device": "CPU",
+    "packages": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "scikit-image": "0.26.0",
+      "opencv-python": "5.0.0.93",
+      "imageio": "2.38.2",
+      "lazy-loader": "0.6",
+      "networkx": "3.7",
+      "packaging": "26.4",
+      "pillow": "13.0.0",
+      "tifffile": "2026.11.26"
+    }
+  },
+  "checkpoint": null,
+  "random_seed": null,
+  "iou": 0.5,
+  "delta": 24,
+  "min_support": 16,
+  "min_correlation": 0.7071067811865476,
+  "min_margin": 0.05,
+  "phase": {
+    "upsample_factor": 1,
+    "normalization": "phase",
+    "grayscale": "skimage.color.rgb2gray"
+  },
+  "initial": [
+    "contours",
+    "phase",
+    "phase_disambiguate"
+  ],
+  "follow_up": [
+    "contours_no_thresholds",
+    "phase_disambiguate_verified"
+  ],
+  "source_sha256_lf": {
+    "scripts/shift_baseline.py": "ea9fefc4d0bd042de9655f8b146620e5f7510590834ab5507f29c139767842eb",
+    "scripts/score_val_geometry.py": "5b226cbb59a4b873b555246d37c96ef31035674fa677cd0cc2e0863d07cba1ae",
+    "scripts/score_phase.py": "a3a30cab89ab435efdee9b60eee94a948d1a6baa20f6b4f06000920f195d9610",
+    "scripts/run_phase.py": "8fae2f60757b5f8a35fab9d8f996d7f552fb6768ae1779c6dfe3b9807c390671",
+    "requirements-phase.txt": "8f45161195fff4dc92abcc030562b3559421f86c36f89a367f76a3db4745bf30"
+  },
+  "output_sha256_lf": {
+    "cases.json": "4f16a0796823ebffcec7c9f28a96bc1379ecfc55882c95a9feae569c504d52c8",
+    "summary.json": "7dee36ce6e5e83efe00248e69f3d7cb523916c3d08fa059b8bc698ddbe79b6cc"
+  }
+}

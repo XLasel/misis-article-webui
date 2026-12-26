@@ -7,7 +7,7 @@ from statistics import mean
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/XLasel/misis-article-webui"
-REVISION = "60a6bbdb8f6a3137736c8b62bda29644303ee8fd"
+REVISION = "main"
 
 
 def read_data(root):
@@ -48,10 +48,13 @@ def read_data(root):
 
     with (root / "results/paired/challenge.csv").open(newline="", encoding="utf-8") as file:
         rows = [r for r in csv.DictReader(file) if r["model"] == "movement"]
-    assert len({r["id"] for r in rows}) == len(rows) == 120
-    assert sum(float(r["target"]) >= .03 for r in rows) == 88
-    assert sum(float(r["benign"]) >= .03 for r in rows) == 0
-    return dict(metrics=metrics, groups=groups)
+    shift = load("shift-phase/summary.json")["all"]
+    assert len({r["id"] for r in rows}) == len(rows) == shift["n"]
+    assert sum(float(r["target"]) >= .03 for r in rows) == shift["contours"]["H"]
+    assert sum(float(r["benign"]) >= .03 for r in rows) == shift["contours"]["C"]
+    assert shift["phase_disambiguate"]["H"] > shift["contours"]["H"]
+    assert shift["phase_disambiguate"]["J"] < shift["contours"]["J"]
+    return dict(metrics=metrics, groups=groups, shift=shift)
 
 
 PAGE = r"""<!doctype html>
@@ -110,6 +113,17 @@ footer{padding:12px 0;gap:12px 24px;border-top:1px solid var(--line)}
 .metric{margin:14px 0;justify-content:space-around}
 .metric b{font-size:19px}
 figure{margin:18px 0 0}
+#shift h2{font:normal clamp(24px,3vw,32px)/1.13 Georgia,serif;margin:24px 0 0}
+.arm{display:grid;grid-template-columns:37% 1fr 54px 84px;gap:12px;align-items:center;padding:8px 0;font-size:16px}
+.arm b{text-align:right}
+.arm .strip{display:flex;overflow:hidden;height:14px;background:#eef1ef;border-radius:2px}
+.arm.best{color:var(--green);font-weight:700}
+.divider{margin-top:5px;border-top:1px solid var(--line);padding-top:9px}
+@media(max-width:700px){
+ .arm{grid-template-columns:1fr 36px 64px;gap:5px;font-size:14px}
+ .arm .strip{grid-column:1/-1;grid-row:2}
+ .arm .scale{display:none}
+}
 img{display:block;width:100%;height:auto;margin:0 auto 8px}
 [hidden]{display:none!important}
 @media(max-width:700px){
@@ -172,7 +186,7 @@ img{display:block;width:100%;height:auto;margin:0 auto 8px}
 </div>
 <div id="finding" class="summary" aria-live="polite"></div>
 <p class="small">Гибрид без YOLO26s сопоставляет строки на двух снимках и использует нашу свёрточную сеть. Простое правило выбирает верхнюю строку у правого края на одном снимке. Сигнал в любом месте контрольного кадра исключает попадание из J. Он мог указывать на другой дефект. Эту пару методов выбрали после получения результатов.</p>
-<footer><span>Таблица VII</span><a href="@@SRC@@results/box-rank/summary.json">Обрывы</a><a href="@@SRC@@results/text-overlap/summary.json">Наложения</a><a href="@@SRC@@scripts/line_net.py#L25-L32">Свёрточная сеть</a><a href="@@SRC@@scripts/local_order.py#L9-L30">Отбор рамок</a></footer>
+<footer><span>Таблица VIII</span><a href="@@SRC@@results/box-rank/summary.json">Обрывы</a><a href="@@SRC@@results/text-overlap/summary.json">Наложения</a><a href="@@SRC@@scripts/line_net.py#L25-L32">Свёрточная сеть</a><a href="@@SRC@@scripts/local_order.py#L9-L30">Отбор рамок</a></footer>
 </section>
 <section id="shift" hidden>
 <h1>Почему одного попадания мало?</h1>
@@ -182,9 +196,22 @@ img{display:block;width:100%;height:auto;margin:0 auto 8px}
 <figcaption>Рис. 2 из статьи. Сплошная рамка — эталон, пунктирная — прогноз по двум снимкам. Перекрытие рамок кнопки равно 0,939. Запуск 2, порог уверенности 0,03.</figcaption>
 </figure>
 <div class="metric"><b>Попадание H = 1</b><b>Сигнал на контроле C = 1</b><b>J = H × (1 − C) = 0</b></div>
-<div class="summary"><b>Корреляция контуров</b> локализовала 88 из 120 сдвигов. На 120 допустимых заменах текста алгоритм не выдал ни одного сигнала.</div>
-<p class="small">Это результат на синтетических сценариях Shift120. В каждом примере менялось что-то одно — положение элемента или текст.</p>
-<footer><span>Таблица IV</span><a href="@@SRC@@results/paired/challenge.csv">Все сценарии</a><a href="@@SRC@@scripts/shift_baseline.py#L29-L83">Реализация алгоритма</a><a href="@@SRC@@paper/figures/webui-shift.png">Рисунок крупно</a></footer>
+<h2>Как меняется лидер на Shift120?</h2>
+<p class="lead">Сравним пять способов найти сдвиг на всём наборе Shift120. Засчитываем рамку, которая перекрывает новое положение всего элемента с IoU ≥ 0,50. В режиме J снимаем попадание, если при допустимой замене текста на той же странице появилась любая рамка.</p>
+<div class="controls">
+<div class="choice" role="group" aria-label="Критерий для сдвигов">
+<button data-shift="H" aria-pressed="true" aria-controls="shift-bars">Попадание H</button>
+<button data-shift="J" aria-pressed="false" aria-controls="shift-bars">Без сигнала на контроле J</button>
+</div>
+<div class="legend"><span><i class="ok"></i>Зачтено</span><span id="shift-cut" hidden><i class="cut"></i>Исключено из-за сигнала</span></div>
+</div>
+<div class="box">
+<div id="shift-bars"></div>
+<p class="small">C — число сценариев с сигналом на контроле, включая случаи, когда сдвиг пропущен. Жирным выделен лучший результат, в том числе при равенстве.</p>
+</div>
+<div class="summary" id="shift-verdict" aria-live="polite"></div>
+<p class="small">Разведочный опыт на синтетических страницах. Первые три варианта сравнили на уже знакомых сценариях. Ещё два добавили после просмотра результатов. Область изменений и рамку строили одинаково. Различались оценка сдвига и правила отказа от сигнала. Фазовая корреляция из scikit-image оценивает сдвиг, а проверку дефекта выполняет весь алгоритм.</p>
+<footer><span>Таблицы IV и V</span><a href="@@SRC@@results/paired/challenge.csv">Детекторы</a><a href="@@SRC@@results/shift-phase/README.md">Пять вариантов</a><a href="@@SRC@@results/shift-phase/cases.json">Рамки</a><a href="@@SRC@@scripts/run_phase.py">Расчёт</a><a href="@@SRC@@paper/figures/webui-shift.png">Рисунок крупно</a></footer>
 </section>
 </main>
 <script>
@@ -226,6 +253,36 @@ function renderSites() {
     "У гибрида 7 из 11 попаданий сопровождаются сигналом на контроле. У простого правила таких случаев 2 из 8.":
     "Все шесть попаданий гибрида сохраняются при учёте контроля. Оба сигнала на контроле пришлись на другие сайты.");
 }
+function renderShift(key) {
+  const d = data.shift, joint = key==="J";
+  const methods = [
+    ["phase","Фазовая корреляция"],
+    ["phase_disambiguate","Фазовая корреляция с уточнением"],
+    ["contours","Корреляция контуров"],
+    ["contours_no_thresholds","Контуры без проверки пика"],
+    ["phase_disambiguate_verified","Фазовая корреляция с уточнением и проверкой по контурам"]
+  ];
+  const best = Math.max(...methods.map(([id])=>d[id][key]));
+  const width = value => (100*value/d.n)+"%";
+  get("shift-cut").hidden=!joint;
+  get("shift-bars").innerHTML =
+    '<div class="arm small"><span>Метод · '+d.n+' сценариев</span><span class="scale">От 0 до '+d.n+'</span><b>'+key+'</b><b title="Сигналы на контроле">C</b></div>'+
+    methods.map(([id,title],i)=>{
+      const row=d[id], value=row[key];
+      return (i===3?'<div class="divider small">Дополнительная проверка</div>':'')+
+        '<div class="arm'+(value===best?' best':'')+'"><span>'+title+'</span>'+
+        '<div class="strip" aria-hidden="true"><i class="a" style="width:'+width(value)+'"></i>'+
+        '<i class="cut" style="width:'+width(row.H-value)+'"></i></div>'+
+        '<b>'+value+'</b><b>'+row.C+'</b></div>';
+    }).join("");
+  const p=d.phase_disambiguate, c=d.contours;
+  get("shift-verdict").innerHTML=joint?
+    '<b>При учёте контроля порядок меняется.</b> У корреляции контуров остаётся '+c.J+
+    ' попаданий, у фазовой с уточнением — '+p.J+'. Среди '+p.H+' попаданий фазовой корреляции с уточнением '+
+    (p.H-p.J)+' сопровождались сигналом на контроле.':
+    '<b>По попаданиям фазовая корреляция с уточнением опережает корреляцию контуров.</b> '+
+    p.H+' против '+c.H+'. Без проверки пика у корреляции контуров тоже '+d.contours_no_thresholds.H+' из '+d.n+'.';
+}
 function bind(key, handler) {
   const buttons = document.querySelectorAll("[data-"+key+"]");
   buttons.forEach(button => button.addEventListener("click",()=>{
@@ -237,6 +294,8 @@ bind("panel",id=>["bounds","sites","shift"].forEach(name=>get(name).hidden=name!
 bind("bounds",renderBounds);
 bind("group",v=>{group=v;renderSites()});
 bind("mode",v=>{mode=v;renderSites()});
+bind("shift",renderShift);
+renderShift("H");
 renderBounds("remainder");
 renderSites();
 </script>

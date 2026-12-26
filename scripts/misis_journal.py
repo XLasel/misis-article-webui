@@ -16,6 +16,7 @@ from scripts.misis import PAPER, ROOT
 INPUT = PAPER / "journal/draft_ru.md"
 OUTPUT = ROOT / "build/journal/article.docx"
 COLUMNS = {"Класс": (9, 3.5, 4.5), "Метод": (7, 3, 4, 3),
+           "Вариант": (8.5, 2.6, 3.6, 2.3),
            "Серия": (5, 2.4, 2.5, 3.5, 3.6), "Метод-7": (6.8,) + (1.7,) * 6}
 
 
@@ -97,9 +98,22 @@ def equation(source, size):
     return math
 
 
+def hyperlink(p, label, target, size):
+    link = element("hyperlink")
+    link.set(qn("r:id"), p.part.relate_to(target, RT.HYPERLINK, is_external=True))
+    run = p.add_run(label)
+    run.font.size = Pt(size)
+    run.font.color.rgb = RGBColor.from_string("224B60")
+    run.underline = True
+    link.append(run._r)
+    p._p.append(link)
+
+
 def inline(p, text, *, size=12, bold=False):
-    for part in re.split(r"(\$[^$]+\$|\*\*[^*]+\*\*)", text):
-        if part.startswith("$") and part.endswith("$") and len(part) > 2:
+    for part in re.split(r"(\$[^$]+\$|\*\*[^*]+\*\*|\[[^\]]+\]\(https://[^)]+\))", text):
+        if match := re.fullmatch(r"\[([^\]]+)\]\((https://[^)]+)\)", part):
+            hyperlink(p, *match.groups(), size)
+        elif part.startswith("$") and part.endswith("$") and len(part) > 2:
             p._p.append(equation(part[1:-1], size))
         elif "$" in part:
             raise ValueError(f"Unmatched formula delimiter: {part}")
@@ -181,11 +195,7 @@ def reference(doc, line):
     p.paragraph_format.left_indent = Cm(.76)
     p.paragraph_format.keep_together = True
     p.runs[0].text = re.sub(r"^(\d+\.) ", r"\1\t", prefix)
-    link = element("hyperlink")
-    link.set(qn("r:id"), p.part.relate_to(target, RT.HYPERLINK, is_external=True))
-    run = p.add_run(doi)
-    link.append(run._r)
-    p._p.append(link)
+    hyperlink(p, doi, target, 12)
     p.add_run(".")
 
 
@@ -222,11 +232,11 @@ def build(path: Path = OUTPUT):
     doc.core_properties.author = names.strip("*").replace("¹", "")
     doc.core_properties.subject = "Русская редакция для обсуждения"
     length = sum(len(n.text or "") for n in doc._element.xpath(".//w:t | .//m:t"))
-    if not 10000 <= length <= 20000 or len(doc.tables) != 4 or len(doc.inline_shapes) != 1:
+    if not 10000 <= length <= 20000 or len(doc.tables) != 5 or len(doc.inline_shapes) != 3:
         raise ValueError(f"Unexpected manuscript size or layout: {length} characters")
     path.parent.mkdir(parents=True, exist_ok=True)
     doc.save(path)
-    print(f"{path.name}: {length} characters, {len(doc.tables)} tables, {len(doc.inline_shapes)} figure")
+    print(f"{path.name}: {length} characters, {len(doc.tables)} tables, {len(doc.inline_shapes)} figures")
 
 
 if __name__ == "__main__":

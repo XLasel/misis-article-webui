@@ -19,6 +19,7 @@ class DeliveryTests(unittest.TestCase):
     def test_local_references(self):
         docs = [ROOT / 'README.md', ROOT / 'results/README.md', ROOT / 'data/README.md',
                 ROOT / 'docs/RESEARCH_HISTORY.md', ROOT / 'paper/draft_ru.md',
+                ROOT / 'results/shift-phase/README.md',
                 ROOT / 'paper/journal/draft_ru.md', *ROOT.glob('experiments/*/*.md')]
         for source in docs:
             for link in re.findall(r'\]\(([^)\s]+)\)', source.read_text(encoding='utf-8')):
@@ -53,3 +54,6 @@ class DeliveryTests(unittest.TestCase):
             for section in ('bounds', 'sites', 'shift'):
                 self.assertIn(f'id="{section}"', html)
                 self.assertIn(f'data-panel="{section}"', html)
+            for metric in ('H', 'J'):
+                self.assertIn(f'data-shift="{metric}"', html)
+            self.assertIn('phase_disambiguate_verified', html)

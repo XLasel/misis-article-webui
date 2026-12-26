@@ -1,0 +1,284 @@
+{
+  "all": {
+    "n": 120,
+    "contours": {
+      "H": 88,
+      "C": 0,
+      "J": 88,
+      "V": 100,
+      "VJ": 100
+    },
+    "phase": {
+      "H": 86,
+      "C": 99,
+      "J": 14,
+      "V": 94,
+      "VJ": 15
+    },
+    "phase_disambiguate": {
+      "H": 92,
+      "C": 99,
+      "J": 15,
+      "V": 104,
+      "VJ": 21
+    },
+    "contours_no_thresholds": {
+      "H": 92,
+      "C": 107,
+      "J": 8,
+      "V": 104,
+      "VJ": 12
+    },
+    "phase_disambiguate_verified": {
+      "H": 88,
+      "C": 0,
+      "J": 88,
+      "V": 100,
+      "VJ": 100
+    }
+  },
+  "label": {
+    "n": 24,
+    "contours": {
+      "H": 8,
+      "C": 0,
+      "J": 8,
+      "V": 20,
+      "VJ": 20
+    },
+    "phase": {
+      "H": 4,
+      "C": 18,
+      "J": 0,
+      "V": 12,
+      "VJ": 1
+    },
+    "phase_disambiguate": {
+      "H": 8,
+      "C": 18,
+      "J": 0,
+      "V": 20,
+      "VJ": 6
+    },
+    "contours_no_thresholds": {
+      "H": 8,
+      "C": 19,
+      "J": 1,
+      "V": 20,
+      "VJ": 5
+    },
+    "phase_disambiguate_verified": {
+      "H": 8,
+      "C": 0,
+      "J": 8,
+      "V": 20,
+      "VJ": 20
+    }
+  },
+  "input": {
+    "n": 18,
+    "contours": {
+      "H": 17,
+      "C": 0,
+      "J": 17,
+      "V": 17,
+      "VJ": 17
+    },
+    "phase": {
+      "H": 17,
+      "C": 15,
+      "J": 2,
+      "V": 17,
+      "VJ": 2
+    },
+    "phase_disambiguate": {
+      "H": 18,
+      "C": 15,
+      "J": 3,
+      "V": 18,
+      "VJ": 3
+    },
+    "contours_no_thresholds": {
+      "H": 18,
+      "C": 18,
+      "J": 0,
+      "V": 18,
+      "VJ": 0
+    },
+    "phase_disambiguate_verified": {
+      "H": 17,
+      "C": 0,
+      "J": 17,
+      "V": 17,
+      "VJ": 17
+    }
+  },
+  "card": {
+    "n": 26,
+    "contours": {
+      "H": 26,
+      "C": 0,
+      "J": 26,
+      "V": 26,
+      "VJ": 26
+    },
+    "phase": {
+      "H": 26,
+      "C": 21,
+      "J": 5,
+      "V": 26,
+      "VJ": 5
+    },
+    "phase_disambiguate": {
+      "H": 26,
+      "C": 21,
+      "J": 5,
+      "V": 26,
+      "VJ": 5
+    },
+    "contours_no_thresholds": {
+      "H": 26,
+      "C": 22,
+      "J": 4,
+      "V": 26,
+      "VJ": 4
+    },
+    "phase_disambiguate_verified": {
+      "H": 26,
+      "C": 0,
+      "J": 26,
+      "V": 26,
+      "VJ": 26
+    }
+  },
+  "btn": {
+    "n": 27,
+    "contours": {
+      "H": 15,
+      "C": 0,
+      "J": 15,
+      "V": 15,
+      "VJ": 15
+    },
+    "phase": {
+      "H": 15,
+      "C": 23,
+      "J": 4,
+      "V": 15,
+      "VJ": 4
+    },
+    "phase_disambiguate": {
+      "H": 15,
+      "C": 23,
+      "J": 4,
+      "V": 15,
+      "VJ": 4
+    },
+    "contours_no_thresholds": {
+      "H": 15,
+      "C": 24,
+      "J": 2,
+      "V": 15,
+      "VJ": 2
+    },
+    "phase_disambiguate_verified": {
+      "H": 15,
+      "C": 0,
+      "J": 15,
+      "V": 15,
+      "VJ": 15
+    }
+  },
+  "img": {
+    "n": 25,
+    "contours": {
+      "H": 22,
+      "C": 0,
+      "J": 22,
+      "V": 22,
+      "VJ": 22
+    },
+    "phase": {
+      "H": 24,
+      "C": 22,
+      "J": 3,
+      "V": 24,
+      "VJ": 3
+    },
+    "phase_disambiguate": {
+      "H": 25,
+      "C": 22,
+      "J": 3,
+      "V": 25,
+      "VJ": 3
+    },
+    "contours_no_thresholds": {
+      "H": 25,
+      "C": 24,
+      "J": 1,
+      "V": 25,
+      "VJ": 1
+    },
+    "phase_disambiguate_verified": {
+      "H": 22,
+      "C": 0,
+      "J": 22,
+      "V": 22,
+      "VJ": 22
+    }
+  },
+  "phase_H": {
+    "11": 82,
+    "00": 28,
+    "01": 4,
+    "10": 6
+  },
+  "phase_C": {
+    "01": 99,
+    "00": 21
+  },
+  "phase_J": {
+    "10": 74,
+    "00": 32,
+    "11": 14
+  },
+  "phase_disambiguate_H": {
+    "11": 88,
+    "00": 28,
+    "01": 4
+  },
+  "phase_disambiguate_C": {
+    "01": 99,
+    "00": 21
+  },
+  "phase_disambiguate_J": {
+    "10": 73,
+    "00": 32,
+    "11": 15
+  },
+  "contours_no_thresholds_H": {
+    "11": 88,
+    "00": 28,
+    "01": 4
+  },
+  "contours_no_thresholds_C": {
+    "01": 107,
+    "00": 13
+  },
+  "contours_no_thresholds_J": {
+    "10": 80,
+    "00": 32,
+    "11": 8
+  },
+  "phase_disambiguate_verified_H": {
+    "11": 88,
+    "00": 32
+  },
+  "phase_disambiguate_verified_C": {
+    "00": 120
+  },
+  "phase_disambiguate_verified_J": {
+    "11": 88,
+    "00": 32
+  }
+}
