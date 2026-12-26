@@ -14,6 +14,7 @@ _ENTRY = re.compile(r"@(article|inproceedings|misc)\s*\{\s*([\w.:-]+)\s*,\s*", r
 _FIELD = re.compile(r"(\w+)\s*=\s*\{((?:[^{}]|\{[^{}]*\})*)\}\s*(?:,\s*|(?=\}))")
 _ESCAPES = str.maketrans({
     **{c: "\\" + c for c in "#$%&_"},
+    '"': r"\textquotedbl{}",
     "\\": r"\textbackslash{}", "^": r"\textasciicircum{}", "~": r"\textasciitilde{}",
 })
 
@@ -86,7 +87,10 @@ def _item(key: str, fields: dict[str, str]) -> str:
         return r"\bibitem{" + key + "} " + entry
     body = f"{f['title']} / {authors}"
     venue = f.get("journal") or f.get("booktitle")
-    if f.get("site"):
+    if venue and f.get("site"):
+        # Retain authors and venue for papers cited via an online proceedings site.
+        body += f" // {venue}. {f['site']} : [сайт]"
+    elif f.get("site"):
         body = f["title"]
         if f.get("archiveprefix"):
             family, given = fields["author"].split(" and ")[0].split(",", 1)

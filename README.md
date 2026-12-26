@@ -64,7 +64,7 @@ python scripts/build_demo.py
 
 ## Связанные материалы
 
-[Выпуск v1.4](https://github.com/XLasel/misis-article-webui/releases/tag/v1.4) · [Набор данных и разметка, ZIP](https://github.com/XLasel/misis-article-webui/releases/download/v1.0/WebUI-data.zip) · [История с октября 2026 года](docs/RESEARCH_HISTORY.md) · [Исходник TeX](article.tex) · [Сборка и проверки](https://github.com/XLasel/misis-article-webui/actions/workflows/build.yml)
+[Выпуск v1.5](https://github.com/XLasel/misis-article-webui/releases/tag/v1.5) · [Набор данных и разметка, ZIP](https://github.com/XLasel/misis-article-webui/releases/download/v1.0/WebUI-data.zip) · [История с октября 2026 года](docs/RESEARCH_HISTORY.md) · [Исходник TeX](article.tex) · [Сборка и проверки](https://github.com/XLasel/misis-article-webui/actions/workflows/build.yml)
 
 20 декабря для сдачи работы открыт отдельный репозиторий. [Хронология](docs/RESEARCH_HISTORY.md) связывает этапы исследования с коммитами рабочего проекта и контрольными суммами файлов.
 
@@ -76,7 +76,7 @@ python scripts/build_demo.py
 
 Выполните `make article` из корня репозитория. Результат появится в `build/article.pdf`. Без Make выполните `tectonic article.tex`, тогда файл `article.pdf` появится в корне. Нужны Tectonic, Times New Roman и Courier New. При первом запуске Tectonic скачивает пакеты TeX. Готовый TeX содержит библиографию, а все иллюстрации уже подготовлены.
 
-Класс [misisarticle v1.1](https://github.com/sadekovlar/misis-article-latex/tree/7b16e2c99fc8e0eab64be02f10d2077c956dc6f) сохранён без изменений. На класс распространяется [LPPL](paper/LICENSE.misisarticle). Сценарий сборки адаптирован из этого же шаблона.
+Класс [misisarticle v1.1](https://github.com/sadekovlar/misis-article-latex/tree/7b16e2c99fc8e0eab64be02f10fd2077c956dc6f) сохранён без изменений. На класс распространяется [LPPL](paper/LICENSE.misisarticle). Сценарий сборки адаптирован из этого же шаблона.
 
 Для проверки соответствия TeX рукописи установите зависимости командой `python -m pip install -r requirements-paper.txt` и выполните `python -m scripts.misis --check`. После редактирования рукописи обновите TeX командой `python -m scripts.misis`.
 

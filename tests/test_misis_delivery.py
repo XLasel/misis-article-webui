@@ -27,6 +27,28 @@ class DeliveryTests(unittest.TestCase):
                 self.assertLess(body.index(r'\ref{' + label + '}'),
                                 body.index(r'\label{' + label + '}'))
 
+    def test_printed_references(self):
+        tex = (ROOT / 'article.tex').read_text(encoding='utf-8')
+        body, bibliography = tex.split(r'\begin{thebibliography}')
+        self.assertNotRegex(body, r'https?://')
+        records = dict(re.findall(r'\\bibitem\{([^}]+)\} (.+)', bibliography))
+        for key, entry in records.items():
+            if 'URL:' in entry:
+                with self.subTest(key=key):
+                    self.assertRegex(entry, r'URL: \\url\{https://[^}]+\} \(дата обращения: \d\d\.\d\d\.\d{4}\)')
+                    if 'DOI:' not in entry:
+                        self.assertIn(' : [сайт]', entry)
+        iclr = records['liao2024mismatch']
+        self.assertIn('Liao,', iclr)
+        self.assertIn('International Conference on Learning Representations', iclr)
+        self.assertIn('ICLR Proceedings : [сайт]', iclr)
+        for key in ('ismailova2026ui', 'chetvertkov2026ui'):
+            with self.subTest(key=key):
+                entry = records[key].replace(r'\textquotedbl{}', '"')
+                self.assertIn('кафедры "Инженерной кибернетики"', entry)
+                self.assertIn('университет "МИСИС"', entry)
+                self.assertRegex(entry, r'EDN~[A-Z]{6}\.$')
+
     def test_local_references(self):
         docs = [ROOT / 'README.md', ROOT / 'results/README.md', ROOT / 'data/README.md',
                 ROOT / 'docs/RESEARCH_HISTORY.md', ROOT / 'paper/draft_ru.md',

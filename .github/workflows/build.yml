@@ -105,3 +105,35 @@ jobs:
           path: build/article.pdf
           if-no-files-found: error
           archive: false
+
+  publish-v1-5:
+    needs: latex
+    if: >-
+      github.repository == 'XLasel/misis-article-webui' &&
+      github.event_name == 'push' && github.ref == 'refs/heads/main' &&
+      github.event.before == '02dfedb0a2332b8b73439de1622f20eaf78bf48d' &&
+      github.event.head_commit.message == 'paper: finalize the revised MISIS article for v1.5'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Publish the two reviewed PDFs from this revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cp paper/WebUI-MISIS.pdf article.pdf
+          cp paper/journal/WebUI-journal.pdf journal.pdf
+          sha256sum article.pdf journal.pdf > SHA256SUMS
+          tags="$(git ls-remote --tags origin refs/tags/v1.5)"
+          if [ -n "$tags" ]; then
+            echo "Tag v1.5 already exists. Leaving it unchanged."
+            exit 1
+          fi
+          gh release create v1.5 article.pdf journal.pdf SHA256SUMS \
+            --target "$GITHUB_SHA" --latest --notes-file docs/releases/v1.5.md \
+            --title "$(head -n 1 README.md | sed 's/^# //')"
