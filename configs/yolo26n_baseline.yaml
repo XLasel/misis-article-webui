@@ -1,0 +1,29 @@
+# Matched to the v2.2 small baseline, with the COCO-pretrained nano model.
+run_name: yolo26n_v2.2_960_s0
+model: yolo26n.pt            # COCO-pretrained checkpoint from Ultralytics
+data: data/processed/webui-v2.2
+seed: 0
+train:
+  imgsz: 960                 # 25 low_contrast boxes are < 8 px at 640
+  epochs: 100
+  patience: 30               # early stopping on val fitness
+  batch: 8                   # batch used in the recorded T4 runs
+  optimizer: auto
+  deterministic: true
+  amp: true
+  # Colour changes, rotations, flips and mosaic are disabled.
+  # Small translations and scale changes are enabled (see translate and scale).
+  mosaic: 0.0                # mosaic crops elements at tile borders (looks like clipped_content)
+  close_mosaic: 0
+  mixup: 0.0
+  copy_paste: 0.0
+  hsv_h: 0.0
+  hsv_s: 0.0                 # low_contrast, style_inconsistency
+  hsv_v: 0.0
+  fliplr: 0.0
+  flipud: 0.0
+  degrees: 0.0               # misalignment includes rotations
+  shear: 0.0
+  perspective: 0.0
+  translate: 0.05
+  scale: 0.2

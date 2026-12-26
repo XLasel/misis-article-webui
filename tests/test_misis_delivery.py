@@ -1,0 +1,55 @@
+"""Check the article entry points, local references and offline demonstration."""
+import re
+import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from urllib.parse import unquote, urlsplit
+
+from scripts.build_demo import ROOT, build
+
+
+class DeliveryTests(unittest.TestCase):
+    def test_entry_points(self):
+        for name in ('paper/WebUI-MISIS.pdf', 'paper/journal/WebUI-journal.pdf'):
+            self.assertTrue((ROOT / name).read_bytes().startswith(b'%PDF-'))
+        title = (ROOT / 'paper/draft_ru.md').read_text(encoding='utf-8').splitlines()[0]
+        self.assertEqual((ROOT / 'README.md').read_text(encoding='utf-8').splitlines()[0], title)
+        self.assertTrue((ROOT / 'configs/yolo26n_baseline.yaml').is_file())
+
+    def test_local_references(self):
+        docs = [ROOT / 'README.md', ROOT / 'results/README.md', ROOT / 'data/README.md',
+                ROOT / 'docs/RESEARCH_HISTORY.md', ROOT / 'paper/draft_ru.md',
+                ROOT / 'paper/journal/draft_ru.md', *ROOT.glob('experiments/*/*.md')]
+        for source in docs:
+            for link in re.findall(r'\]\(([^)\s]+)\)', source.read_text(encoding='utf-8')):
+                url = urlsplit(link)
+                if url.scheme or url.netloc:
+                    continue
+                with self.subTest(source=source.name, link=link):
+                    target = source.parent / unquote(url.path) if url.path else source
+                    self.assertTrue(target.exists(), str(target))
+                    if not url.fragment:
+                        continue
+                    fragment = unquote(url.fragment)
+                    text = target.read_text(encoding='utf-8')
+                    if target.suffix == '.py':
+                        span = re.fullmatch(r'L(\d+)(?:-L(\d+))?', fragment)
+                        self.assertIsNotNone(span)
+                        first, last = span.groups()
+                        self.assertTrue(1 <= int(first) <= int(last or first) <= len(text.splitlines()))
+                    else:
+                        ids = re.findall(r'<a id="([^"]+)"', text)
+                        for heading in re.findall(r'^#+ (.+)$', text, flags=re.MULTILINE):
+                            ids.append(re.sub(r'[^\w -]', '', heading.lower()).replace(' ', '-'))
+                        self.assertIn(fragment, ids)
+
+    def test_demo(self):
+        with TemporaryDirectory() as folder:
+            page = Path(folder) / 'demo.html'
+            build(page)
+            html = page.read_text(encoding='utf-8')
+            self.assertIn('data:image/png;base64,', html)
+            self.assertNotIn('<script src=', html)
+            for section in ('bounds', 'sites', 'shift'):
+                self.assertIn(f'id="{section}"', html)
+                self.assertIn(f'data-panel="{section}"', html)
