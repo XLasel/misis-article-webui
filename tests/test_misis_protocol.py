@@ -7,6 +7,7 @@ from collections import Counter
 from pathlib import Path
 
 from scripts.ru_score import iou
+from scripts.score_phase import outcome
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
@@ -34,6 +35,14 @@ class TestEvaluationProtocol(unittest.TestCase):
         self.assertGreaterEqual(float(row["target"]), 0.03)
         self.assertGreaterEqual(float(row["benign"]), 0.03)
         self.assertIn("webui-shift.png", self.tex)
+
+    def test_shift_example_with_control(self):
+        case, = [r for r in read("shift-phase/cases.json") if r["id"] == "s020"]
+        for method, control in (("phase_disambiguate", 1), ("contours", 0)):
+            with self.subTest(method=method):
+                scores = outcome(case, method)
+                self.assertEqual((scores["H"], scores["C"], scores["J"]),
+                                 (1, control, 1 - control))
 
     def test_same_predictions_for_both_label_boxes(self):
         labels = {key for key, s in self.scenes.items() if s["role"] == "label"}

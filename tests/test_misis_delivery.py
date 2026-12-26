@@ -16,6 +16,17 @@ class DeliveryTests(unittest.TestCase):
         self.assertEqual((ROOT / 'README.md').read_text(encoding='utf-8').splitlines()[0], title)
         self.assertTrue((ROOT / 'configs/yolo26n_baseline.yaml').is_file())
 
+    def test_misis_abstract_and_references(self):
+        tex = (ROOT / 'article.tex').read_text(encoding='utf-8')
+        body, bibliography = tex.split(r'\begin{thebibliography}')
+        self.assertIn(r'\abstract{В работе ', body)
+        first_mentions = list(dict.fromkeys(re.findall(r'\\cite\{([^}]+)\}', body)))
+        self.assertEqual(first_mentions, re.findall(r'\\bibitem\{([^}]+)\}', bibliography))
+        for label in re.findall(r'\\label\{((?:fig|tab):\d+)\}', body):
+            with self.subTest(label=label):
+                self.assertLess(body.index(r'\ref{' + label + '}'),
+                                body.index(r'\label{' + label + '}'))
+
     def test_local_references(self):
         docs = [ROOT / 'README.md', ROOT / 'results/README.md', ROOT / 'data/README.md',
                 ROOT / 'docs/RESEARCH_HISTORY.md', ROOT / 'paper/draft_ru.md',
