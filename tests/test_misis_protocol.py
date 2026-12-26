@@ -2,6 +2,7 @@
 import csv
 import json
 import unittest
+import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
 
@@ -64,6 +65,43 @@ class TestEvaluationProtocol(unittest.TestCase):
                 totals[mode + "_alerts"] += float(row["benign"]) >= .15
         self.assertEqual([totals[k] / 3 for k in ("pair", "single", "pair_alerts")], [14, 4, 97])
         self.assertIn("при пороге 0,15", self.paper)
+
+    def test_line_net_validation(self):
+        run = read("line-net/run.json")
+        self.assertEqual((run["parameters"], run["settings"]["val"]), (61026, 2048))
+        best = max(run["history"], key=lambda row: row["validation"]["mean_f1"])
+        self.assertEqual(run["selected"], best["epoch"])
+        report = best["validation"]
+        scores = []
+        for kind in ("clip", "overlap"):
+            counts = report[kind]
+            value = 2 * counts["correct"] / (counts["alerts"] + counts["positive"])
+            self.assertAlmostEqual(value, counts["f1"])
+            scores.append(value)
+        self.assertAlmostEqual(sum(scores) / 2, report["mean_f1"])
+        for value in [*scores, report["mean_f1"]]:
+            self.assertIn(f"{value:.3f}".replace(".", ","), self.paper)
+
+    def test_hybrid_diagram(self):
+        svg = ET.parse(ROOT / "paper/figures/webui-hybrid.svg")
+        self.assertIn("webui-hybrid.png", self.tex)
+        labels = list(svg.getroot().itertext())
+        for series, case, alert in (("box-rank", "rb_structure", True),
+                                    ("text-overlap", "oa_kitchen", False)):
+            target, = [r for r in read(f"{series}/manifest.json") if r["id"] == case]
+            row, = [r for r in read(f"{series}/rows.json") if r["id"] == case]
+            views = row["views"]
+            box = views["first"]["ordered_light"][0]
+            for name, coords in (("target", target["box"]), ("first", box)):
+                rect = svg.find(f".//*[@id='{case}-{name}']")
+                self.assertIsNotNone(rect)
+                self.assertEqual([int(rect.get(k)) for k in ("x", "y", "width", "height")], coords)
+            overlap = iou(box, target["box"])
+            self.assertIn(f"Перекрытие {overlap:.3f}".replace(".", ","), labels)
+            # reverse runs from the widest readable view to the middle one.
+            self.assertEqual(bool(views["reverse"]["ordered_light"]), alert)
+            if case == "oa_kitchen":
+                self.assertEqual(views["first"]["match"][1], box)
 
     def test_paired_site_outcomes(self):
         targets = {s["id"]: s["box"] for s in read("box-rank/manifest.json")}

@@ -49,6 +49,8 @@ LOCAL_FIGURES = {"paper/figures/local-source.pdf", "paper/figures/local-predicti
 def escape(value: str) -> str:
     text = value.translate(ESCAPES).replace("1/√2", r"\ensuremath{1/\sqrt{2}}")
     text = re.sub(r"(?<=\d) (?=\d{3}\b|\\%)", r"\\,", text)
+    text = re.sub(r"\b(\d+) × (\d+)\b", r"\\ensuremath{\1\\times\2}", text)
+    text = re.sub(r"\bF1\b", r"\\ensuremath{F_1}", text)
     return re.sub(r"\b([HCJ])\b", r"\\ensuremath{\1}", text)
 
 
@@ -263,6 +265,9 @@ def render(markdown: str, bib: str, meta: dict, *, check: bool) -> str:
     if entries:
         lines.append(notes)
         refs = refs.replace(r"\end{thebibliography}", entries + "\n" + r"\end{thebibliography}")
+    # Balance the last two columns at a reference boundary in the print edition.
+    split = r"\bibitem{singh2025cocorem}"
+    refs = refs.replace(split, r"\newpage" + "\n" + split)
     lines.extend([r"\renewcommand{\refname}{ЛИТЕРАТУРА}", refs, r"\end{document}"])
     return "\n\n".join(lines) + "\n"
 
