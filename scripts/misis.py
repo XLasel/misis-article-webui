@@ -30,7 +30,7 @@ TABLES = {
     ("Класс", "Целей", "Средняя точность"):
         ("Локализация на 294 тестовых снимках WebUI v2.2", (57, 14, 21)),
     ("Запуск", "v2.1", "v2.2", "Разность"):
-        ("Средняя точность по девяти классам на общей валидационной выборке WebUI v2.2", (35, 17, 17, 21)),
+        ("Отбор моделей на графическом процессоре T4. Средняя точность по девяти классам на общей валидационной выборке", (35, 17, 17, 21)),
     ("Вход или метод", "Запуск", "Попадания", "Ложные срабатывания", "Успехи"):
         ("Сравнение методов в 120 сценариях Shift120", (32, 12, 16, 23, 12)),
     ("Метод", "H по элементу", "H по тексту", "J по элементу", "J по тексту"):
@@ -204,6 +204,16 @@ def render(markdown: str, bib: str, meta: dict, *, check: bool) -> str:
     import mistune
 
     markdown = strip_audit_links(manuscript_source(markdown))
+    # The Markdown edition shows the same numbers as the MISIS class.
+    # Leave numbering to LaTeX in print, including the references to tables.
+    markdown = re.sub(r"(?m)^## [IVX]+\. ", "## ", markdown)
+    markdown = re.sub(r"(?m)^### [A-Z]\. ", "### ", markdown)
+    captions = re.findall(r"(?m)^\*\*Таблица ([IVX]+)\. (.+)\*\*$", markdown)
+    numbers = "I II III IV V VI VII".split()
+    if [n for n, _ in captions] != numbers or re.findall(r"В таблице ([IVX]+) ", markdown) != numbers:
+        raise ValueError("Check Roman table numbering and references in draft_ru.md")
+    markdown = re.sub(r"(?m)^\*\*Таблица [IVX]+\. .+\*\*\n\n", "", markdown)
+    markdown = re.sub(r"В таблице [IVX]+ ", "В таблице ", markdown)
     parser = mistune.create_markdown(renderer="ast", plugins=["table"])
     nodes = [n for n in parser(markdown) if n["type"] != "blank_line"]
     doc = Manuscript(check)
@@ -230,6 +240,9 @@ def render(markdown: str, bib: str, meta: dict, *, check: bool) -> str:
     for node in body:
         block = doc.block(node)
         if node["type"] == "table":
+            header = tuple(cell["children"][0]["raw"] for cell in node["children"][0]["children"])
+            if captions[doc.table_count - 1][1] != TABLES[header][0]:
+                raise ValueError(f"Check caption for table {doc.table_count}")
             ref = rf"\ref{{tab:{doc.table_count}}}"
             if "В таблице " in lines[-1]:
                 lines[-1] = lines[-1].replace("В таблице ", rf"В таблице~{ref} ", 1)
