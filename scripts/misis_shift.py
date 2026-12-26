@@ -62,7 +62,7 @@ def triptych():
         # All three panels show the same viewport and scale. The JPEG itself
         # is never annotated in place. The first photograph starts below y=374.
         parts.extend([
-            label(left + width / 2, 25, title, 22, "middle", True),
+            label(left + width / 2, 25, title, "middle"),
             f'<clipPath id="{state}"><rect x="{left}" y="{top}" width="{width}" height="{height}"/></clipPath>',
             f'<g clip-path="url(#{state})"><image xlink:href="data:image/jpeg;base64,{data}" '
             f'x="{left}" y="{offset}" width="{width}" height="{scene["height"]*scale}"/></g>',
@@ -81,8 +81,8 @@ def triptych():
         label(74, y, "Эталон"),
         f'<path d="M165 {y-6}h52" stroke="{ACCENT}" stroke-width="4.5" stroke-dasharray="8 14"/>',
         label(227, y, "Прогноз"),
-        label(504, y, f"Перекрытие {overlap:.3f}".replace(".", ","), 21, "middle"),
-        label(844, y, "Ложное срабатывание", 21, "middle"),
+        label(504, y, f"Перекрытие {overlap:.3f}".replace(".", ","), "middle"),
+        label(844, y, "Ложное срабатывание", "middle"),
     ])
     return svg(1008, round(y + 9), parts)
 

@@ -27,9 +27,14 @@ def checked(path, expected):
     return data
 
 
-def label(x, y, text, size=21, anchor="start", bold=False, colour=INK):
+# MISIS uses an 8 pt caption on A4 with 15.7 mm margins. All three
+# figures have a 1008-unit viewBox and are printed at 0.95 of the text width.
+LABEL_SIZE = round(8 * 1008 / (0.95 * (210 - 2 * 15.7) * 72.27 / 25.4), 3)
+
+
+def label(x, y, text, anchor="start", colour=INK):
     return (f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="Times New Roman" '
-            f'font-size="{size}" font-weight="{"bold" if bold else "normal"}" fill="{colour}">{text}</text>')
+            f'font-size="{LABEL_SIZE}" font-weight="normal" fill="{colour}">{text}</text>')
 
 
 def svg(w, h, parts):
@@ -67,8 +72,8 @@ def examples():
         hashes = {r["path"]: r["sha256"] for r in csv.DictReader(file)}
     ann = json.loads(checked(root / "annotations/instances_val.json", run["annotations_sha256"]))
     images = {r["file_name"]: r for r in ann["images"]}
-    layers = [label(402, 25, "Исходный фрагмент", 22, "middle", True),
-              label(808, 25, "После изменения", 22, "middle", True)]
+    layers = [label(402, 25, "Исходный фрагмент", "middle"),
+              label(808, 25, "После изменения", "middle")]
     for i, (pair, kind, title, scale) in enumerate((
         ("p0098", 4, ("Изображение", "не загрузилось"), .65),
         ("p0045", 7, ("Искажены", "пропорции"), 1.24),
@@ -92,8 +97,8 @@ def examples():
                 f'x="{ox}" y="{oy}" width="{target["width"]*scale}" height="{target["height"]*scale}"/></g>',
                 f'<rect x="{left}" y="{top}" width="390" height="220" stroke="{RULE}" fill="none"/>'
             ])
-        layers.extend([label(7, top + 69, title[0], 23, bold=True),
-                       label(7, top + 95, title[1], 23, bold=True),
+        layers.extend([label(7, top + 69, title[0]),
+                       label(7, top + 95, title[1]),
                        f'<path d="M7 {top+113}h168" stroke="{RULE}" stroke-width="1.5"/>'])
         tx, ty = ox + scale*x, oy + scale*y
         layers.append(boundary(tx, ty, scale*w, scale*h))
@@ -106,13 +111,13 @@ def examples():
                 raise ValueError("Check prediction")
             layers.extend([boundary(ox+scale*x1, oy+scale*y1, (x2-x1)*scale, (y2-y1)*scale,
                                     prediction=True),
-                           label(7, top + 145, "Попадание", 23),
-                           label(7, top + 173, f"Перекрытие {100*iou:.1f} %".replace(".", ","), 20,
+                           label(7, top + 145, "Попадание"),
+                           label(7, top + 173, f"Перекрытие {100*iou:.1f} %".replace(".", ","),
                                  colour=MUTED)])
         else:
             if candidates:
                 raise ValueError("Expected no distortion detection")
-            layers.append(label(7, top + 145, "Пропуск", 23))
+            layers.append(label(7, top + 145, "Пропуск"))
     return svg(1008, 498, layers)
 
 
@@ -128,18 +133,18 @@ def ranking():
     parts = []
     for k, (ref, title) in enumerate((("remainder", "Видимая часть элемента"), ("whole", "Расширенная рамка"))):
         a = 125 + 495*k
-        parts.append(label(a+175, 27, title, 23, "middle", True))
+        parts.append(label(a+175, 27, title, "middle"))
         for tick in range(38, 49, 2):
             x = a + (tick - 38)*35
             parts.extend([f'<path d="M{x} 47v151" stroke="{RULE}" stroke-width="1.5"/>',
-                          label(x, 224, f"0,{tick}", 20, "middle", colour=MUTED)])
+                          label(x, 224, f"0,{tick}", "middle", colour=MUTED)])
         for seed in range(3):
             y = 71 + 54*seed
-            parts.append(label(a-27, y+7, f"Запуск {seed}", 21, "end"))
+            parts.append(label(a-22, y+6, f"Запуск {seed}", "end"))
             u, v = [a+(values[f"v2.{version}_s{seed}"][ref]["map50_95"] - .38)*3500 for version in [1, 2]]
             parts.extend([f'<path d="M{u} {y}H{v}" stroke="{MUTED}" stroke-width="2"/>',
                           circle(u, y), square(v, y)])
-    parts.extend([label(14, 270, "Средняя точность", 21),
+    parts.extend([label(14, 270, "Средняя точность"),
                   circle(253, 263), label(275, 270, "Обучение на версии 2.1"),
                   square(574, 263), label(596, 270, "Обучение на версии 2.2")])
     return svg(1008, 284, parts)
