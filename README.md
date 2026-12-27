@@ -62,9 +62,15 @@ python scripts/build_demo.py
 
 Первая команда повторно вычислит метрики по сохранённым рангам прогнозов. Вторая проверит результаты пяти вариантов локализации сдвига. Третья создаст **`build/WebUI-demo.html`**. Откройте его в браузере и переключите «Видимая часть» на «Весь элемент». Во вкладке «Сайты» можно добавить условие отсутствия сигнала на контрольном снимке. На вкладке «Сдвиг» сравните методы по числу попаданий и по числу попаданий без сигнала на контроле. Демонстрация работает без подключения к сети и использует сохранённые результаты.
 
+### Реализации и версии
+
+Для [фазовой корреляции](scripts/run_phase.py) использована готовая реализация из scikit-image 0.26.0. Для [поиска текстовых строк](scripts/local_pair.py) загружена модель обнаружения текста из rapidocr-onnxruntime 1.4.4 (RapidOCR). Символы не распознавали. Для [дообучения детекторов](requirements-train.txt) использована библиотека Ultralytics 8.4.207.
+
+В [таблице V](paper/draft_ru.md#c-локализация-сдвига-и-реакция-на-правку) попаданиям соответствует поле `H` в результатах, сигналам на контроле — `C`, совместным успехам — `J`. В каждом сценарии совместный успех означает попадание при отсутствии сигнала на контрольном снимке. [Код расчёта](scripts/score_phase.py) · [Результаты по сценариям](results/shift-phase/cases.json).
+
 ## Связанные материалы
 
-[Выпуск v1.5](https://github.com/XLasel/misis-article-webui/releases/tag/v1.5) · [Набор данных и разметка, ZIP](https://github.com/XLasel/misis-article-webui/releases/download/v1.0/WebUI-data.zip) · [История с октября 2026 года](docs/RESEARCH_HISTORY.md) · [Исходник TeX](article.tex) · [Сборка и проверки](https://github.com/XLasel/misis-article-webui/actions/workflows/build.yml)
+[Выпуск v1.6](https://github.com/XLasel/misis-article-webui/releases/tag/v1.6) · [Набор данных и разметка, ZIP](https://github.com/XLasel/misis-article-webui/releases/download/v1.0/WebUI-data.zip) · [История с октября 2026 года](docs/RESEARCH_HISTORY.md) · [Исходник TeX](article.tex) · [Сборка и проверки](https://github.com/XLasel/misis-article-webui/actions/workflows/build.yml)
 
 20 декабря для сдачи работы открыт отдельный репозиторий. [Хронология](docs/RESEARCH_HISTORY.md) связывает этапы исследования с коммитами рабочего проекта и контрольными суммами файлов.
 

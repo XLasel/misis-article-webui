@@ -27,6 +27,21 @@ class TestEvaluationProtocol(unittest.TestCase):
         cls.paper = (ROOT / "paper/draft_ru.md").read_text(encoding="utf-8")
         cls.tex = (ROOT / "article.tex").read_text(encoding="utf-8")
 
+    def test_alignment_groups_and_reverse_order(self):
+        rows = [r for r in self.rows if r["model"] == "movement"]
+        self.assertCountEqual([row["id"] for row in rows], self.scenes.keys())
+        groups = Counter()
+        for row in rows:
+            scene = self.scenes[row["id"]]
+            hit = float(row["target"]) >= .03
+            self.assertEqual(hit, float(row["reverse_hit"]) >= .03)
+            groups[scene["cue"], hit] += 1
+        for cue in ("low", "high"):
+            total = groups[cue, True] + groups[cue, False]
+            self.assertEqual((total, groups[cue, True]), (60, 44))
+            rate = 100 * groups[cue, True] / total
+            self.assertIn(f"{rate:.1f} % сдвигов".replace(".", ","), self.paper)
+
     def test_shift_example(self):
         scene = self.scenes["s020"]
         self.assertEqual((scene["role"], scene["axis"], scene["sign"], scene["px"],

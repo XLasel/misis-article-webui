@@ -49,6 +49,19 @@ class DeliveryTests(unittest.TestCase):
                 self.assertIn('университет "МИСИС"', entry)
                 self.assertRegex(entry, r'EDN~[A-Z]{6}\.$')
 
+    def test_article_terminology(self):
+        tex = (ROOT / 'article.tex').read_text(encoding='utf-8')
+        body, refs = tex.split(r'\begin{thebibliography}')
+        # Check rendered prose, captions and headings, excluding source keys.
+        visible = re.sub(r'\\cite\{[^}]+\}', '', body)
+        self.assertNotRegex(visible, r'(?i)scikit-image|rapidocr|ultralytics|WebUI-Anomaly-Synth')
+        self.assertNotRegex(visible, r'\b(?:[HCJ]|F_?1)\b')
+        for label in ('Попадания', 'Сигналы на контроле', 'Совместные успехи'):
+            self.assertIn(label, visible)
+        self.assertIn('среднее гармоническое точности и полноты', visible)
+        for package in ('scikit-image', 'RapidOCR', 'Ultralytics'):
+            self.assertIn(package, refs)
+
     def test_local_references(self):
         docs = [ROOT / 'README.md', ROOT / 'results/README.md', ROOT / 'data/README.md',
                 ROOT / 'docs/RESEARCH_HISTORY.md', ROOT / 'paper/draft_ru.md',

@@ -237,7 +237,7 @@ class SharedEvaluationTables(unittest.TestCase):
                     controls[method].extend(stats[k] for k in ("hit", "reverse", "aligned"))
         self.assertEqual(kinds, {"clip": 32, "overlap": 16})
         series.append(("Всего", len(hosts), totals["signal"], totals["hit"], totals["top3"]))
-        self.assert_table(series)
+        self.assert_table(series, study_labels={"Обрезки": "Обрывы"})
         self.assert_table(list(controls.values()), study_labels={
             "YOLO26s, один кадр": "Детектор YOLO26s, один кадр",
             "Гибрид без YOLO26s, два кадра": "Гибрид без детектора YOLO26s, два кадра",
