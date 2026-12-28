@@ -20,7 +20,7 @@
 | Корреляция контуров без проверки пика | 92 | 107 | 8 |
 | Корреляция контуров с проверкой пика | 88 | 0 | 88 |
 
-[Предложенный метод](scripts/shift_baseline.py) принимает ненулевой сдвиг, если максимум корреляции контуров не ниже 1/√2 и превосходит второе значение как минимум на 0,05. Без этих проверок метод нашёл сдвиг без ложной тревоги в 8 сценариях, с ними — в 88. Результат относится к проверенным синтетическим страницам. Одновременный сдвиг элемента и замену текста в этой серии не изучали.
+[Предложенный метод](scripts/shift_baseline.py) принимает ненулевой сдвиг, если максимум корреляции контуров не ниже 1/√2 и превосходит второе по величине значение карты как минимум на 0,05. Без этих проверок метод нашёл сдвиг без ложной тревоги в 8 сценариях, с ними — в 88. Результат относится к проверенным синтетическим страницам. Одновременный сдвиг элемента и замену текста в этой серии не изучали.
 
 [Все пять вариантов и протокол](results/shift-phase/README.md) · [Рамки 120 сценариев](results/shift-phase/cases.json) · [Запуск на изображениях](scripts/run_phase.py) · [Пересчёт по рамкам](scripts/score_phase.py)
 
@@ -70,7 +70,7 @@ python scripts/build_demo.py
 
 ## Связанные материалы
 
-[Выпуск v1.6](https://github.com/XLasel/misis-article-webui/releases/tag/v1.6) · [Набор данных и разметка, ZIP](https://github.com/XLasel/misis-article-webui/releases/download/v1.0/WebUI-data.zip) · [История с октября 2026 года](docs/RESEARCH_HISTORY.md) · [Исходник TeX](article.tex) · [Сборка и проверки](https://github.com/XLasel/misis-article-webui/actions/workflows/build.yml)
+[Выпуск v1.6.2](https://github.com/XLasel/misis-article-webui/releases/tag/v1.6.2) · [Набор данных и разметка, ZIP](https://github.com/XLasel/misis-article-webui/releases/download/v1.0/WebUI-data.zip) · [История с октября 2026 года](docs/RESEARCH_HISTORY.md) · [Исходник TeX](article.tex) · [Сборка и проверки](https://github.com/XLasel/misis-article-webui/actions/workflows/build.yml)
 
 20 декабря для сдачи работы открыт отдельный репозиторий. [Хронология](docs/RESEARCH_HISTORY.md) связывает этапы исследования с коммитами рабочего проекта и контрольными суммами файлов.
 
@@ -80,7 +80,7 @@ python scripts/build_demo.py
 
 ### Статья для МИСИС
 
-Выполните `make article` из корня репозитория. Результат появится в `build/article.pdf`. Без Make выполните `tectonic article.tex`, тогда файл `article.pdf` появится в корне. Нужны Tectonic, Times New Roman и Courier New. При первом запуске Tectonic скачивает пакеты TeX. Готовый TeX содержит библиографию, а все иллюстрации уже подготовлены.
+Для сборки PDF достаточно файлов из репозитория. Данные, веса моделей и Python для этого не нужны. Выполните `make article` из корня репозитория. Результат появится в `build/article.pdf`. Без Make выполните `tectonic article.tex`, тогда файл `article.pdf` появится в корне. Нужны Tectonic, Times New Roman и Courier New. При первом запуске Tectonic скачивает пакеты TeX. Готовый TeX содержит библиографию, а все иллюстрации уже подготовлены.
 
 Класс [misisarticle v1.1](https://github.com/sadekovlar/misis-article-latex/tree/7b16e2c99fc8e0eab64be02f10fd2077c956dc6f) сохранён без изменений. На класс распространяется [LPPL](paper/LICENSE.misisarticle). Сценарий сборки адаптирован из этого же шаблона.
 

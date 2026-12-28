@@ -46,6 +46,7 @@ jobs:
       - name: Recompute published results from saved predictions
         run: |
           python scripts/score_ranked.py --check
+          python scripts/score_phase.py --check
           python scripts/check_shift_tables.py
           python scripts/check_price_tables.py
           python scripts/factors_score.py --check
@@ -95,6 +96,7 @@ jobs:
         run: |
           mkdir -p build
           tectonic --keep-logs -o build article.tex
+          grep -F "Output written on article.xdv" build/article.log
           if grep -E 'Overfull \\[hv]box|Missing character:|There were undefined (references|citations)' build/article.log; then
             exit 1
           fi
@@ -106,13 +108,13 @@ jobs:
           if-no-files-found: error
           archive: false
 
-  publish-v1-6:
+  publish-v1-6-2:
     needs: latex
     if: >-
       github.repository == 'XLasel/misis-article-webui' &&
       github.event_name == 'push' && github.ref == 'refs/heads/main' &&
-      github.event.before == '3b1fdb61d98fa1d38f054f50ea03ce9aad71c76c' &&
-      github.event.head_commit.message == 'paper: clarify shift evaluation and report metrics in Russian for v1.6'
+      github.event.before == '5e4beeeab93f4051a48ba44efef870c9150708ae' &&
+      github.event.head_commit.message == 'paper: clarify contour matching and paired results for v1.6.2'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     permissions:
@@ -129,36 +131,38 @@ jobs:
           cp paper/WebUI-MISIS.pdf article.pdf
           cp paper/journal/WebUI-journal.pdf journal.pdf
           sha256sum article.pdf journal.pdf > SHA256SUMS
-          tags="$(git ls-remote --tags origin refs/tags/v1.6)"
+          echo "ae83250c480e19c7c615a8406da6ad84a881632ea83528e4b10f1d9c90cccc2a  article.pdf" | sha256sum -c -
+          echo "90ac178a4908b0777bd0d5a88b655bf1853ff74bc53d7eea8ac30eecaa8d68c8  journal.pdf" | sha256sum -c -
+          tags="$(git ls-remote --tags origin refs/tags/v1.6.2)"
           if [ -n "$tags" ]; then
-            echo "Tag v1.6 already exists. Leaving it unchanged."
+            echo "Tag v1.6.2 already exists. Leaving it unchanged."
             exit 1
           fi
-          test "$(gh release view --json tagName --jq .tagName)" = v1.5
+          test "$(gh release view --json tagName --jq .tagName)" = v1.6.1
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
-          gh release create v1.6 article.pdf journal.pdf SHA256SUMS \
-            --target "$GITHUB_SHA" --latest --notes-file docs/releases/v1.6.md \
+          gh release create v1.6.2 article.pdf journal.pdf SHA256SUMS \
+            --target "$GITHUB_SHA" --latest --notes-file docs/releases/v1.6.2.md \
             --title "$(head -n 1 README.md | sed 's/^# //')"
-      - name: Check public links and a clean update from v1.5
+      - name: Check public links and a clean update from v1.6.1
         run: |
           set -euo pipefail
           repo="https://github.com/$GITHUB_REPOSITORY"
           git clone -q "$repo.git" "$RUNNER_TEMP/reader"
           cd "$RUNNER_TEMP/reader"
-          git switch -q -c reader v1.5
+          git switch -q -c reader v1.6.1
           git pull --ff-only origin main
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          test "$(git rev-parse 'v1.6^{commit}')" = "$GITHUB_SHA"
+          test "$(git rev-parse 'v1.6.2^{commit}')" = "$GITHUB_SHA"
           download() {
             curl --fail --location --silent --show-error --retry 4 --retry-all-errors \
               --retry-delay 4 --max-time 40 --output "$2" "$1"
           }
-          download "$repo/releases/tag/v1.6" release.html
-          grep -q 'v1.6' release.html
+          download "$repo/releases/tag/v1.6.2" release.html
+          grep -Fq 'v1.6.2' release.html
           download "$repo/blob/main/paper/WebUI-MISIS.pdf" preview.html
           grep -q 'WebUI-MISIS.pdf' preview.html
           for name in article.pdf journal.pdf SHA256SUMS; do
-            download "$repo/releases/download/v1.6/$name" "$name"
+            download "$repo/releases/download/v1.6.2/$name" "$name"
           done
           sha256sum -c SHA256SUMS
           cmp article.pdf paper/WebUI-MISIS.pdf
