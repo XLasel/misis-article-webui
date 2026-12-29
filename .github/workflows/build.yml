@@ -108,13 +108,13 @@ jobs:
           if-no-files-found: error
           archive: false
 
-  publish-v1-6-2:
+  publish-v1-6-3:
     needs: latex
     if: >-
       github.repository == 'XLasel/misis-article-webui' &&
       github.event_name == 'push' && github.ref == 'refs/heads/main' &&
-      github.event.before == '5e4beeeab93f4051a48ba44efef870c9150708ae' &&
-      github.event.head_commit.message == 'paper: clarify contour matching and paired results for v1.6.2'
+      github.event.before == '34af3b6c4f7b631bc2813cbb4e32d2ab8ebaa9f3' &&
+      github.event.head_commit.message == 'paper: revise introduction and academic style for v1.6.3'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     permissions:
@@ -131,38 +131,38 @@ jobs:
           cp paper/WebUI-MISIS.pdf article.pdf
           cp paper/journal/WebUI-journal.pdf journal.pdf
           sha256sum article.pdf journal.pdf > SHA256SUMS
-          echo "ae83250c480e19c7c615a8406da6ad84a881632ea83528e4b10f1d9c90cccc2a  article.pdf" | sha256sum -c -
+          echo "614ea96f9be4381f03b7fcc30717479e088bb98832dfa4702d9b33903b77d02f  article.pdf" | sha256sum -c -
           echo "90ac178a4908b0777bd0d5a88b655bf1853ff74bc53d7eea8ac30eecaa8d68c8  journal.pdf" | sha256sum -c -
-          tags="$(git ls-remote --tags origin refs/tags/v1.6.2)"
+          tags="$(git ls-remote --tags origin refs/tags/v1.6.3)"
           if [ -n "$tags" ]; then
-            echo "Tag v1.6.2 already exists. Leaving it unchanged."
+            echo "Tag v1.6.3 already exists. Leaving it unchanged."
             exit 1
           fi
-          test "$(gh release view --json tagName --jq .tagName)" = v1.6.1
+          test "$(gh release view --json tagName --jq .tagName)" = v1.6.2
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
-          gh release create v1.6.2 article.pdf journal.pdf SHA256SUMS \
-            --target "$GITHUB_SHA" --latest --notes-file docs/releases/v1.6.2.md \
+          gh release create v1.6.3 article.pdf journal.pdf SHA256SUMS \
+            --target "$GITHUB_SHA" --latest --notes-file docs/releases/v1.6.3.md \
             --title "$(head -n 1 README.md | sed 's/^# //')"
-      - name: Check public links and a clean update from v1.6.1
+      - name: Check public links and a clean update from v1.6.2
         run: |
           set -euo pipefail
           repo="https://github.com/$GITHUB_REPOSITORY"
           git clone -q "$repo.git" "$RUNNER_TEMP/reader"
           cd "$RUNNER_TEMP/reader"
-          git switch -q -c reader v1.6.1
+          git switch -q -c reader v1.6.2
           git pull --ff-only origin main
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          test "$(git rev-parse 'v1.6.2^{commit}')" = "$GITHUB_SHA"
+          test "$(git rev-parse 'v1.6.3^{commit}')" = "$GITHUB_SHA"
           download() {
             curl --fail --location --silent --show-error --retry 4 --retry-all-errors \
               --retry-delay 4 --max-time 40 --output "$2" "$1"
           }
-          download "$repo/releases/tag/v1.6.2" release.html
-          grep -Fq 'v1.6.2' release.html
+          download "$repo/releases/tag/v1.6.3" release.html
+          grep -Fq 'v1.6.3' release.html
           download "$repo/blob/main/paper/WebUI-MISIS.pdf" preview.html
           grep -q 'WebUI-MISIS.pdf' preview.html
           for name in article.pdf journal.pdf SHA256SUMS; do
-            download "$repo/releases/download/v1.6.2/$name" "$name"
+            download "$repo/releases/download/v1.6.3/$name" "$name"
           done
           sha256sum -c SHA256SUMS
           cmp article.pdf paper/WebUI-MISIS.pdf

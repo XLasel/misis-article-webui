@@ -25,7 +25,7 @@ ESCAPES = str.maketrans({
 
 # Identify each table by its header so a reordered draft keeps the correct captions.
 TABLES = {
-    ("Набор", "Объём", "Что изменяли или отбирали", "Как задан эталон"):
+    ("Набор", "Объём", "Изменения и дефекты", "Как задан эталон"):
         ("Источники данных и единицы наблюдения", (17, 20, 29, 29)),
     ("Класс", "Целей", "Средняя точность"):
         ("Локализация на 294 тестовых снимках WebUI версии 2.2", (57, 14, 21)),
@@ -137,7 +137,7 @@ class Manuscript:
                     "(95%-й доверительный интервал от −6,39 до 1,39 процентного пункта).")
             lines.append(r"\par\smallskip\parbox{0.95\linewidth}{" + escape(note) + "}")
         if header[0] == "Класс":
-            note = ("Сигнал получили на 115 из 147 изменённых и на 13 из 147 исходных страниц. "
+            note = ("Детектор подал сигнал на 115 из 147 изменённых и на 13 из 147 исходных страниц. "
                     "Доверительные интервалы для долей по методу Уилсона при уровне 95 % составили "
                     "соответственно 70,89–84,14 % и 5,24–14,54 %.")
             lines.append(r"\par\smallskip\parbox{0.95\linewidth}{" + escape(note) + "}")
@@ -238,7 +238,7 @@ def render(markdown: str, bib: str, meta: dict, *, check: bool) -> str:
                      for k in ("name", "affiliation", "city", "email")))
     lines.extend([r"\abstract{" + doc.block(abstract) + "}",
                   r"\keywords{" + phrases.removeprefix(prefix) + "}",
-                  r"\begin{document}", r"\maketitle"])
+                  r"\begin{document}", r"\clubpenalties 2 10000 0", r"\widowpenalties 2 10000 0", r"\maketitle"])
     for node in body:
         block = doc.block(node)
         if node["type"] == "table":
