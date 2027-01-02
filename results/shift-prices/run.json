@@ -1,0 +1,133 @@
+{
+  "utc": "2027-01-02T08:27:55.931911+00:00",
+  "base_commit": "f78a2e1f523488a1f948e15694e558afd4abf585",
+  "method": "ea9fefc4d0bd042de9655f8b146620e5f7510590834ab5507f29c139767842eb",
+  "script": "b4a4356d7e34a9e0692e0e539cd41e5d9a661272dcc9660d30d2ebcfe755379b",
+  "manifest": "2d042ec29a72b125c32561dd61e9519184a375c180a217d8f515663e6b9913c8",
+  "cases": "a69c4643a1b0f704cab20a8b995c8d1616d6b10923ea9dfcf328cd969b977574",
+  "checkpoint": null,
+  "seed": null,
+  "settings": {
+    "delta": 24,
+    "support": 16,
+    "iou": 0.5,
+    "correlation": 0.7071067811865476,
+    "margin": 0.05,
+    "ablation": "disable each correlation threshold separately and both together"
+  },
+  "hardware": "arm64 CPU",
+  "system": "macOS-26.7.1-arm64-arm-64bit",
+  "python": "3.12.15",
+  "numpy": "2.5.4",
+  "pillow": "13.0.0",
+  "summary": {
+    "contours": {
+      "shift_signals": 300,
+      "edit_signals": 15,
+      "both_signals": 172,
+      "block": {
+        "shift": 142,
+        "both": 85,
+        "lost": 57,
+        "gained": 0
+      },
+      "line": {
+        "shift": 250,
+        "both": 132,
+        "lost": 118,
+        "gained": 0
+      },
+      "by_digits": {
+        "1": {
+          "shift": 71,
+          "both": 65
+        },
+        "3": {
+          "shift": 71,
+          "both": 20
+        }
+      }
+    },
+    "no_thresholds": {
+      "shift_signals": 304,
+      "edit_signals": 144,
+      "both_signals": 303,
+      "block": {
+        "shift": 144,
+        "both": 141,
+        "lost": 3,
+        "gained": 0
+      },
+      "line": {
+        "shift": 254,
+        "both": 245,
+        "lost": 9,
+        "gained": 0
+      },
+      "by_digits": {
+        "1": {
+          "shift": 72,
+          "both": 72
+        },
+        "3": {
+          "shift": 72,
+          "both": 69
+        }
+      }
+    },
+    "peak_only": {
+      "shift_signals": 300,
+      "edit_signals": 15,
+      "both_signals": 173,
+      "block": {
+        "shift": 142,
+        "both": 86,
+        "lost": 56,
+        "gained": 0
+      },
+      "line": {
+        "shift": 250,
+        "both": 133,
+        "lost": 117,
+        "gained": 0
+      },
+      "by_digits": {
+        "1": {
+          "shift": 71,
+          "both": 66
+        },
+        "3": {
+          "shift": 71,
+          "both": 20
+        }
+      }
+    },
+    "margin_only": {
+      "shift_signals": 304,
+      "edit_signals": 70,
+      "both_signals": 275,
+      "block": {
+        "shift": 144,
+        "both": 136,
+        "lost": 8,
+        "gained": 0
+      },
+      "line": {
+        "shift": 254,
+        "both": 222,
+        "lost": 32,
+        "gained": 0
+      },
+      "by_digits": {
+        "1": {
+          "shift": 72,
+          "both": 70
+        },
+        "3": {
+          "shift": 72,
+          "both": 66
+        }
+      }
+    }
+  }
+}

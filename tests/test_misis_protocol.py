@@ -7,6 +7,7 @@ from collections import Counter
 from pathlib import Path
 
 from scripts.ru_score import iou
+from scripts import shift_metrics, shift_prices
 from scripts.score_phase import outcome
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -81,26 +82,58 @@ class TestEvaluationProtocol(unittest.TestCase):
             self.assertIn("| " + " | ".join([title, *cells]) + " |", self.paper)
 
     def test_phase_table_and_comparisons(self):
-        data = read("shift-phase/summary.json")["all"]
+        data = shift_metrics.verify()
         labels = {
             "phase": "Фазовая корреляция",
             "phase_disambiguate": "Фазовая корреляция с уточнением",
-            "contours": "Корреляция контуров",
             "contours_no_thresholds": "Контуры без проверки пика",
+            "margin_only": "Только отрыв",
+            "peak_only": "Только высота",
+            "contours": "Высота и отрыв",
             "phase_disambiguate_verified": "Фазовая корреляция с уточнением и проверкой по контурам",
         }
-        section, = [s for s in self.paper.split("\n\n") if s.startswith("| Оценка сдвига |")]
+        section, = [s for s in self.paper.split("\n\n") if s.startswith("| Метод или проверка |")]
         expected = []
         for method, name in labels.items():
-            row = [name, *(str(data[method][key]) for key in ("H", "C", "J"))]
+            r = data[method]
+            row = [name, *(str(r[key]) for key in ("tp", "fp_shift", "fp_control", "fn")),
+                   *(f"{r[key]*100:.2f}".replace(".", ",") for key in ("precision", "recall")),
+                   str(r["joint"])]
             expected.append("| " + " | ".join(row) + " |")
             self.assertIn(" & ".join(row), self.tex)
         self.assertEqual(section.splitlines()[2:], expected)
         baseline, contours = data["phase_disambiguate"], data["contours"]
-        loss = 100 * (baseline["H"] - contours["H"]) / baseline["H"]
-        gain = 100 * (contours["J"] - baseline["J"]) / data["n"]
+        loss = 100 * (baseline["tp"] - contours["tp"]) / baseline["tp"]
+        gain = 100 * (contours["joint"] - baseline["joint"]) / len(self.scenes)
         self.assertIn(f"{loss:.1f} % меньше".replace(".", ","), self.paper)
         self.assertIn(f"{gain:.2f} процентного пункта".replace(".", ","), self.paper)
+        abstract = self.paper.split("## Аннотация")[1].split("**Ключевые слова")[0]
+        self.assertNotIn("107", abstract)
+        for key in ("contours", "contours_no_thresholds"):
+            for metric in ("precision", "recall"):
+                self.assertIn(f"{100*data[key][metric]:.2f} %".replace(".", ","), abstract)
+        self.assertIn("webui-method.png", self.tex)
+
+    def test_joint_edits_on_page_copies(self):
+        rows = read("shift-prices/cases.json")
+        data = shift_prices.summarize(rows)
+        self.assertEqual(data, read("shift-prices/run.json")["summary"])
+        labels = {"no_thresholds": "Без проверки", "margin_only": "Только отрыв",
+                  "peak_only": "Только высота", "contours": "Высота и отрыв"}
+        for key, label in labels.items():
+            row = data[key]
+            cells = [label, *(str(row[box][edit]) for edit in ("shift", "both")
+                              for box in ("block", "line")), str(row["edit_signals"])]
+            self.assertIn("| " + " | ".join(cells) + " |", self.paper)
+            self.assertIn(" & ".join(cells), self.tex)
+        for kind in ("shift", "both"):
+            rate = 100 * data["contours"]["block"][kind] / len(rows)
+            self.assertIn(f"{rate:.2f} %".replace(".", ","), self.paper)
+        for n in ("1", "3"):
+            hits = data["contours"]["by_digits"][n]["both"]
+            self.assertIn(f"{hits} из {len(rows)//2}", self.paper)
+        with self.assertRaisesRegex(ValueError, "Incomplete trial"):
+            shift_prices.summarize(rows[:-1] + [rows[0]])
 
     def test_secondary_threshold(self):
         totals = Counter()

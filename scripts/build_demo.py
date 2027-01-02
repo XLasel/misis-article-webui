@@ -186,7 +186,7 @@ img{display:block;width:100%;height:auto;margin:0 auto 8px}
 </div>
 <div id="finding" class="summary" aria-live="polite"></div>
 <p class="small">Гибрид без YOLO26s сопоставляет строки на двух снимках и использует нашу свёрточную сеть. Простое правило выбирает верхнюю строку у правого края на одном снимке. Сигнал в любом месте контрольного кадра исключает попадание из J. Он мог указывать на другой дефект. Эту пару методов выбрали после получения результатов.</p>
-<footer><span>Таблица VIII</span><a href="@@SRC@@results/box-rank/summary.json">Обрывы</a><a href="@@SRC@@results/text-overlap/summary.json">Наложения</a><a href="@@SRC@@scripts/line_net.py#L25-L32">Свёрточная сеть</a><a href="@@SRC@@scripts/local_order.py#L9-L30">Отбор рамок</a></footer>
+<footer><span>Таблица IX</span><a href="@@SRC@@results/box-rank/summary.json">Обрывы</a><a href="@@SRC@@results/text-overlap/summary.json">Наложения</a><a href="@@SRC@@scripts/line_net.py#L25-L32">Свёрточная сеть</a><a href="@@SRC@@scripts/local_order.py#L9-L30">Отбор рамок</a></footer>
 </section>
 <section id="shift" hidden>
 <h1>Почему одного попадания мало?</h1>
@@ -196,6 +196,10 @@ img{display:block;width:100%;height:auto;margin:0 auto 8px}
 <figcaption>Рис. 2 из статьи. Сплошная рамка — эталон, пунктирная — прогноз по двум снимкам. Перекрытие рамок кнопки равно 0,939. Запуск 2, порог уверенности 0,03.</figcaption>
 </figure>
 <div class="metric"><b>Попадание H = 1</b><b>Сигнал на контроле C = 1</b><b>J = H × (1 − C) = 0</b></div>
+<h2>Как работает проверка контуров?</h2>
+<figure class="box"><img alt="Проверка сдвига кнопки и отклонение замены заголовка" src="data:image/png;base64,@@METHOD@@">
+<figcaption>Рис. 3 из статьи. При смещении кнопки оба условия выполнены. При замене текста лучшее совпадение слабое.</figcaption></figure>
+<p class="lead">Точность по 240 сравнениям — <strong>75,86 %</strong> (88 верных рамок из 116), полнота — <strong>73,33 %</strong> (88 найденных сдвигов из 120). Неточные рамки на 28 сдвигах уменьшают оба показателя. Ещё в четырёх случаях рамки нет.</p>
 <h2>Как меняется лидер на Shift120?</h2>
 <p class="lead">Сравним пять способов найти сдвиг на всём наборе Shift120. Засчитываем рамку, которая перекрывает новое положение всего элемента с IoU ≥ 0,50. В режиме J снимаем попадание, если при допустимой замене текста на той же странице появилась любая рамка.</p>
 <div class="controls">
@@ -310,6 +314,7 @@ def build(destination):
     png = (ROOT / "paper/figures/webui-shift.png").read_bytes()
     html = (PAGE.replace("@@DATA@@", json.dumps(data, separators=(",", ":"), allow_nan=False))
             .replace("@@PNG@@", base64.b64encode(png).decode("ascii"))
+            .replace("@@METHOD@@", base64.b64encode((ROOT / "paper/figures/webui-method.png").read_bytes()).decode())
             .replace("@@REPO@@", REPO).replace("@@SRC@@", f"{REPO}/blob/{REVISION}/"))
     assert "@@" not in html
     destination.write_text(html, encoding="utf-8")

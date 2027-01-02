@@ -40,3 +40,12 @@ python scripts/verify_dataset.py --data build/webui/data/processed/webui-v2.2 --
 | flower.jpg | Vultilion, [A flower](https://www.flickr.com/photos/vultilion/6056698931/). При сверке в карточке указана [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), сведения в [описании scikit-learn](https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/sklearn/datasets/images/README.txt) отличаются. |
 
 К фотографиям применяются условия их правообладателей. Авторы не распространяют единую лицензию на все изображения набора.
+
+
+## Демонстрационное подмножество Shift120
+
+[249 изображений, разметка и программа проверки, ZIP](https://github.com/XLasel/misis-article-webui/releases/download/v1.7/Shift120-demo83.zip) · [Прогнозы на всех 120 сценариях](../results/shift-phase/cases.json)
+
+Отобраны все 83 сценария, для которых в исходных синтетических страницах нет сторонних фотографий. Результаты алгоритмов при отборе не учитывались. Каждый сценарий содержит исходный кадр, версию со сдвигом и контрольную версию с изменением текста. Для просмотра откройте `index.html` из распакованного архива. Для запуска пяти методов на изображениях следуйте инструкции в архиве. Показатели этого подмножества отличаются от показателей статьи на всех 120 сценариях.
+
+SHA-256 архива `Shift120-demo83.zip` — `9526a49b5ef49215c269b13e2c24ee3ad73da6d0be61ec9faf01df113672b17e`.

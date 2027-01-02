@@ -1,0 +1,69 @@
+{
+  "experiment": "Shift120 localization and post hoc threshold checks",
+  "recorded_utc": "2027-01-02T08:25:44+00:00",
+  "base_commit": "f78a2e1f523488a1f948e15694e558afd4abf585",
+  "environment": {
+    "python": "3.12.15",
+    "platform": "macOS-26.7.1-arm64-arm-64bit",
+    "hardware": "arm64",
+    "device": "CPU",
+    "packages": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "scikit-image": "0.26.0",
+      "opencv-python": "5.0.0.93",
+      "imageio": "2.38.2",
+      "lazy-loader": "0.6",
+      "networkx": "3.7",
+      "packaging": "26.4",
+      "pillow": "13.0.0",
+      "tifffile": "2026.11.26"
+    }
+  },
+  "checkpoint": null,
+  "random_seed": null,
+  "protocol": {
+    "iou": 0.5,
+    "input_sha256": {
+      "shift120-v1.zip": "b1842d50549b3cd3dbc0ff27ea041ac0b711dd7d0ca74c9d5eaa4cbea0c70c00",
+      "manifest.json": "ebfc811935f92842b5791b1bfd191b8490f3c4b88788bd6e69830f312203c0d1",
+      "generation.json": "53dcf1e0dca99b5fad8f77033665ce5c5aeb70cdbf56bed3019b7fafd2d8ece2"
+    },
+    "thresholds": {
+      "peak_only": [
+        0.7071067811865476,
+        null
+      ],
+      "margin_only": [
+        null,
+        0.05
+      ],
+      "peak_060": [
+        0.6,
+        0.05
+      ],
+      "peak_080": [
+        0.8,
+        0.05
+      ],
+      "margin_025": [
+        0.7071067811865476,
+        0.025
+      ],
+      "margin_100": [
+        0.7071067811865476,
+        0.1
+      ]
+    },
+    "source_sha256_lf": {
+      "shift_metrics.py": "0d2d6496de6f22fda89576bc5bfc74619e5e683870f8b15e4ad81f0411dd6fa7",
+      "challenge.csv": "c006032a422942ce03b327318c4b447a233a54de5556028d7f1df68f84e39da3",
+      "cases.json": "4f16a0796823ebffcec7c9f28a96bc1379ecfc55882c95a9feae569c504d52c8",
+      "run.json": "58aef49bcc80f7f9f8669b0058be9117d528170780d7247a9a11c441cea672c2"
+    }
+  },
+  "output_sha256_lf": {
+    "decisions.csv": "70fa8c9541d88fdb13e465721f812ea6425f340498eb9d4278eaa06012433e2a",
+    "summary.json": "392ce727605faebcfe647a01c35a5a49871ddcda36878bae9b46b06effa4e611"
+  }
+}

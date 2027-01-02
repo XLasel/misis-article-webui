@@ -106,3 +106,6 @@ docs/history.csv text eol=lf
 results/shift-phase/*.json -text
 scripts/*_phase.py text eol=lf
 requirements-phase.txt text eol=lf
+
+scripts/shift_prices.py text eol=lf
+results/shift-prices/*.json -text

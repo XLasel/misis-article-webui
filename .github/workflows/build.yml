@@ -47,6 +47,8 @@ jobs:
         run: |
           python scripts/score_ranked.py --check
           python scripts/score_phase.py --check
+          python scripts/shift_metrics.py --check
+          python scripts/shift_prices.py --check
           python scripts/check_shift_tables.py
           python scripts/check_price_tables.py
           python scripts/factors_score.py --check

@@ -13,3 +13,7 @@ checked = "2026-12-20"
 [code]
 url = "https://github.com/XLasel/misis-article-webui"
 checked = "2026-12-20"
+
+[demo]
+url = "https://github.com/XLasel/misis-article-webui/releases/download/v1.7/Shift120-demo83.zip"
+checked = "2027-01-02"
